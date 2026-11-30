@@ -1,0 +1,31 @@
+split	type	question	evidence (symbol@first-last, all required)
+dev	symbol	What does chunked do with a short final group when strict is true?	chunked@176-178
+dev	symbol	How can I limit the cache size of seekable?	seekable@2870-2872
+dev	symbol	Can unique_everseen handle unhashable items and what is the cost?	unique_everseen@492-493
+dev	behavior	How do I look ahead at the first few elements and keep an iterator with the same items?	spy@1085-1088
+dev	behavior	How do I compress an iterable with run-length encoding?	run_length@2950-2952
+dev	behavior	Which helper yields batches limited by combined size?	constrained_batches@4682-4683
+dev	behavior	How do I alternate between inputs and skip the ones that are exhausted?	interleave_longest@1142-1143
+dev	behavior	How can I tag each item so I know whether it is first or last?	mark_ends@2337-2337
+dev	absent	Which database stores the billing history for each subscriber?	-
+dev	absent	What cloud region runs the nightly backup?	-
+test	symbol	What happens to strings inside collapse?	collapse@1231-1232
+test	symbol	What does repeat_last yield forever for an empty sequence?	repeat_last@1645-1645
+test	symbol	When does sliding_window yield nothing?	sliding_window@835-835
+test	symbol	Which exception does filter_except propagate from the validator?	filter_except@3596-3597
+test	symbol	How can interleave_evenly accept inputs without a known length?	interleave_evenly@1170-1171
+test	symbol	Why can unzip still require significant storage?	unzip@1881-1883
+test	symbol	What does padded do when next_multiple is true?	padded@1592-1593
+test	symbol	What is the difference in nesting depth between flatten and collapse?	flatten@277-277,collapse@1224-1225
+test	behavior	How can I remove only serial duplicates and preserve order?	unique_justseen@529-529
+test	behavior	How do I flatten a list of lists by a single level?	flatten@277-277
+test	behavior	Which utility divides input into parts while maintaining order?	divide@1916-1917
+test	behavior	Which helper returns the first true value in an iterable?	first_true@595-595
+test	behavior	How can I generate distinct permutations without generating duplicates and throwing them away?	distinct_permutations@667-669
+test	behavior	How do I break a stream into lists whose lengths differ by at most one item?	chunked_even@4378-4380
+test	behavior	How can I include the element that fails the takewhile predicate?	takewhile_inclusive@4797-4797
+test	behavior	How do I find groups of consecutive items with a custom ordering function?	consecutive_groups@2653-2655
+test	absent	What is the email address of the on-call maintainer?	-
+test	absent	What is the largest production batch size used by your customers?	-
+test	absent	Which operating system runs the release pipeline?	-
+test	absent	How long does the company retain its cache backups?	-
