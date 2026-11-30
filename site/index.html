@@ -5,8 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#122a29" />
     <title>Shanaya · Code retrieval lab</title>
-    <link rel="stylesheet" href="./style.css?v=1.1.0" />
-    <script type="module" src="./app.mjs?v=1.1.0"></script>
+    <link rel="stylesheet" href="./style.css?v=1.2.0" />
+    <script type="importmap">
+      {"imports":{"./passages.mjs":"./passages.mjs?v=1.2.0"}}
+    </script>
+    <script type="module" src="./app.mjs?v=1.2.0"></script>
   </head>
   <body>
     <header>
@@ -34,7 +37,7 @@
           <form id="query">
             <label for="q">Maintainer question</label
             ><textarea required maxlength="600" rows="3" id="q">
-When does sliding_window yield nothing?</textarea
+How do I yield the indexes of items satisfying a predicate?</textarea
             ><label for="mode">Retrieval method</label
             ><select id="mode">
               <option value="bm25">BM25</option>
@@ -71,13 +74,14 @@ When does sliding_window yield nothing?</textarea
       <section class="report" id="bench">
         <div class="kicker">Retrieval benchmark</div>
         <h2>Which answers improved?</h2>
+        <p class="note" id="versions"></p>
         <p class="lede" id="finding">
           Comparing retrieval and answer quality on the same labeled questions.
         </p>
         <div class="filters">
           <label
             >Benchmark set<select id="benchSplit">
-              <option value="fresh">Fresh questions</option>
+              <option value="fresh">v1.1 question set</option>
               <option value="test">Original test questions</option>
               <option value="dev">Development questions</option>
             </select></label
@@ -124,8 +128,8 @@ When does sliding_window yield nothing?</textarea
           <label>Retrieval method<select id="caseMode"></select></label
           ><label
             >Question set<select id="split">
-              <option value="misses">Original six BM25 misses</option>
-              <option value="fresh">Fresh questions</option>
+              <option value="misses">Three v1.1 BM25 behavior misses</option>
+              <option value="fresh">v1.1 question set</option>
               <option value="test">All original test questions</option>
               <option value="dev">Development</option>
             </select></label
@@ -145,8 +149,8 @@ When does sliding_window yield nothing?</textarea
       <div class="shell foot">
         <span>Medvedgrad / Shanaya</span>
         <div>
-          <a href="./before.json">Before JSON</a
-          ><a href="./results.json">After JSON</a
+          <a id="beforeFile" href="./behavior-before.json">Before JSON</a
+          ><a id="afterFile" href="./behavior-after.json">After JSON</a
           ><a href="./UPSTREAM-LICENSE.txt">Corpus license</a
           ><a href="https://github.com/dwallener/shanaya-rag#reproduce"
             >Reproduce</a

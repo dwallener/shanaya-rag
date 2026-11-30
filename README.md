@@ -2,7 +2,19 @@
 
 Ask a question about Python’s more-itertools, inspect the five retrieved symbols, and open the exact source lines behind the answer. The same retrieval engine runs in the browser, the command-line assistant and the evaluation harness.
 
-[Live lab](https://medvedgrad.dev/shanaya/) · [Build diary for all three projects](DIARY.md) · [Question-by-question casebook](https://medvedgrad.dev/shanaya/#cases) · [Recorded results](site/results.json)
+[Live lab](https://medvedgrad.dev/shanaya/) · [Build diary for all three projects](DIARY.md) · [Question-by-question casebook](https://medvedgrad.dev/shanaya/#cases) · [Current paired results](site/behavior-after.json)
+
+## Behavior questions, v1.2
+
+BM25 found the required symbol in its first two results on all three v1.1 behavior misses. The rank-one confidence check blocked two answers. On the third, a definition outranked the condition that the question asked about. The revised assistant can admit strong evidence from any shortlisted passage and gives a condition more weight in questions phrased as “What … when …?”.
+
+| BM25 outcome | v1.1 | v1.2 |
+|---|---:|---:|
+| Supported answers on the eight diagnostic behavior questions | 5/8 | 8/8 |
+| Supported answers on 18 new behavior questions | 11/18 | 11/18 |
+| Correct abstentions on four new outside-corpus controls | 4/4 | 4/4 |
+
+The fresh comparison retained the same eleven successes and seven misses. Three required symbols were missing from the candidate lists. Four were available, with two incorrect answers and two abstentions. Both releases use the same corpus, top-five retrieval and citation scorer. The v1.2 diary includes the three original traces and the intermediate change that regressed a previously correct answer. [New questions and source spans](eval/behavior-v12.tsv) · [v1.1 baseline](site/behavior-before.json) · [v1.2 results](site/behavior-after.json) · [Historical passage comparison](https://medvedgrad.dev/shanaya/?comparison=1.1#bench)
 
 ## Passage selection, v1.1
 
@@ -33,7 +45,7 @@ node scripts/evaluate.mjs --check
 python3 -m http.server 8000 --directory site --bind 127.0.0.1
 ```
 
-Open <http://127.0.0.1:8000/>. The check reads the original engine from the v1.0.0 Git tag. Use a full clone with tags. It replays 208 paired trials, verifies all original records, checks identical before/after retrieval lists, and compares the recorded answers, labels, metrics and transitions. Run `node scripts/evaluate.mjs` to replace the report with fresh timings. Search times include retrieval and extractive answer selection. The public table reads its timings from the report.
+Open <http://127.0.0.1:8000/>. The check reads the original engine from the v1.1.0 Git tag. Use a full clone with tags. It replays 296 paired trials, verifies the 208 historical v1.1 records, checks identical before/after retrieval lists, and compares the recorded answers, labels, metrics and transitions. Run `node scripts/evaluate.mjs` to replace the report with fresh timings. Search times include retrieval and extractive answer selection. The public table reads its timings from the report.
 
 To rebuild the index, use Git, Node and Python 3.11 with NumPy. The builder checks HEAD and reads committed blobs at the pinned revision. It fits the projection using only upstream source.
 
@@ -62,6 +74,6 @@ MODEL_BASE_URL=http://127.0.0.1:8080/v1 MODEL_NAME=your-model \
 |---|---|---|
 | Codebase assistant | AST-based index builder, browser and CLI | Immutable source links, original snippets, optional generated claims |
 | Hybrid search | BM25, corpus-trained 48-dimensional latent semantic analysis, reciprocal rank fusion and feature-based reranking | Four methods on identical inputs, per-type scores and p50/p95 timings |
-| RAG evaluation | Frozen development/test TSV, line-span scorer and replay command | All 208 paired method/question records, answer-support and abstention outcomes |
+| RAG evaluation | Frozen development/test TSV, line-span scorer and replay command | All 296 paired method/question records, answer-support and abstention outcomes |
 
 The source corpus is distributed under the upstream MIT license. [Corpus notice](site/UPSTREAM-LICENSE.txt)

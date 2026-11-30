@@ -327,4 +327,181 @@ href="https://medvedgrad.dev/shanaya/results.json">After records</a> ·
 <a
 href="https://github.com/dwallener/shanaya-rag/releases/tag/v1.1.0">Release
 verification</a></p>
+<h2 id="v12--behavior-questions">v1.2 · Behavior questions</h2>
+<p><strong>Reproduce the 5/8.</strong> The starting point was release
+v1.1.0, commit cf33813. We replayed its 208 records and traced the three
+BM25 behavior misses back to their top five symbols, the admission
+decision and the cited paragraph. The answer stage used two different
+scores. First, it decided whether to answer using overlap with the
+leading symbol alone. Only after admission did it rank the individual
+passages across the shortlist.</p>
+<table>
+<thead>
+<tr>
+<th>Behavior requested</th>
+<th>What v1.1 did</th>
+<th>What changed in v1.2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Yield the indexes of items satisfying a predicate</td>
+<td>The top hit was substrings_indexes. Its leading passage had 0.12953
+weighted coverage, below the 0.24 gate. The engine abstained before
+considering locate at rank two.</td>
+<td>Normalizing index/indexes and pred/predicate lets the selector
+recognize the output and condition in locate. The selected paragraph
+clears the new evidence check. <a
+href="https://github.com/more-itertools/more-itertools/blob/4998a257373f36e91edef7324572ed8df10f39d1/more_itertools/more.py#L2374-L2375">more.py
+2374–2375</a></td>
+</tr>
+<tr>
+<td>Fill a sliding window when it exceeds the input length</td>
+<td>Windowed ranked first and passed the gate. The phrase “sliding
+window” favored the opening definition at line 871. It omitted what
+fills the missing values.</td>
+<td>Giving the condition after “when” its own weight selects the
+fillvalue rule. <a
+href="https://github.com/more-itertools/more-itertools/blob/4998a257373f36e91edef7324572ed8df10f39d1/more_itertools/more.py#L877-L878">more.py
+877–878</a></td>
+</tr>
+<tr>
+<td>Return the nth item, falling back to the last available item</td>
+<td>The correct function and paragraph led retrieval. Its coverage was
+0.23990352, just below the 0.24 threshold. Extra query words diluted the
+match.</td>
+<td>The passage tokenizer recognizes “falling back to” as an
+alternative. The paragraph qualifies on its own evidence and states both
+choices. <a
+href="https://github.com/more-itertools/more-itertools/blob/4998a257373f36e91edef7324572ed8df10f39d1/more_itertools/more.py#L254-L255">more.py
+254–255</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Freeze fresh questions before editing.</strong> We authored
+18 questions describing desired behavior without naming the target API
+and four outside-corpus controls. Each answerable question has one
+labeled symbol and an inclusive source range. The labels cover 18
+distinct helpers and were checked into Git before the engine changed.
+They come from the same authoring process and library as earlier
+evaluations. <a
+href="https://github.com/dwallener/shanaya-rag/commit/ea40004">Label
+checkpoint</a></p>
+<p><strong>Try a second admission path.</strong> We kept the old gate
+for already-admitted queries and allowed a previously declined query
+through if every selected passage matches at least two distinct
+normalized query terms and reaches 0.38 weighted term coverage. The
+number is a heuristic on the passage selector's vocabulary; the old 0.24
+threshold uses a different vocabulary and weights. The first prototype
+chose adjacent for the index question, fixed windowed, and still
+abstained on nth_or_last. It also broke an existing split_at answer by
+emphasizing the condition following “when” in a question whose main
+request was to keep delimiters.</p>
+<p><strong>Correct the prototype on the diagnostic data.</strong> We
+normalized short predicate expressions, alternatives, inclusion wording
+and size comparisons. We limited the extra condition emphasis to
+questions starting with “what” that contain a subsequent “when”. In
+those questions the passage score adds 0.65 times coverage of the
+condition. The revised engine recovered all three misses, restored
+split_at and retained all other previously correct BM25 outcomes on the
+old cohorts. We froze the engine at 2667993 before scoring the fresh
+questions. <a
+href="https://github.com/dwallener/shanaya-rag/commit/2667993">Engine
+checkpoint</a></p>
+<p><strong>Run the paired test.</strong> The evaluator loaded both the
+engine and its passage selector from the v1.1.0 tag. The same four
+retrieval methods, pinned corpus, and strict line-span scorer ran
+against 74 questions per version. Historical replays reproduced all 208
+v1.1 records. Every ranked list matched between versions across 296
+pairs.</p>
+<table>
+<thead>
+<tr>
+<th>Method on the fresh cohort</th>
+<th style="text-align: right;">Supported before</th>
+<th style="text-align: right;">Supported after</th>
+<th style="text-align: right;">Correct abstentions before / after</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>BM25</td>
+<td style="text-align: right;">11/18</td>
+<td style="text-align: right;">11/18</td>
+<td style="text-align: right;">4/4 · 4/4</td>
+</tr>
+<tr>
+<td>LSA vector</td>
+<td style="text-align: right;">8/18</td>
+<td style="text-align: right;">8/18</td>
+<td style="text-align: right;">4/4 · 4/4</td>
+</tr>
+<tr>
+<td>Hybrid</td>
+<td style="text-align: right;">9/18</td>
+<td style="text-align: right;">9/18</td>
+<td style="text-align: right;">4/4 · 4/4</td>
+</tr>
+<tr>
+<td>Hybrid + reranker</td>
+<td style="text-align: right;">9/18</td>
+<td style="text-align: right;">9/18</td>
+<td style="text-align: right;">3/4 · 3/4</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Locate the fresh failures.</strong> The BM25 success set was
+identical in both versions. Fifteen of 18 questions retrieved the
+required symbol in the top five. Nine had it first. The seven remaining
+misses divide into three observable failure modes.</p>
+<table>
+<thead>
+<tr>
+<th>Failure on the fresh questions</th>
+<th>Required helpers</th>
+<th>Observed result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Required symbol absent from the top five</td>
+<td>adjacent, exactly_n, partition</td>
+<td>Both versions abstained. The selector had no labeled passage to
+choose.</td>
+</tr>
+<tr>
+<td>Required symbol retrieved, different helper cited</td>
+<td>strip, consume</td>
+<td>Both targets ranked second. The assistant cited windowed_complete
+for trimming matching endpoints and numeric_range for advancing an
+iterator.</td>
+</tr>
+<tr>
+<td>Required symbol retrieved, assistant abstained</td>
+<td>only, unique_to_each</td>
+<td>The targets ranked fifth and second. Neither version admitted an
+answer.</td>
+</tr>
+</tbody>
+</table>
+<p>The revised behavior rules repaired the three examples used to design
+them. This fresh evaluation did not demonstrate a broader gain. The
+recorded outcomes retain all failures, controls, and method-specific
+citations. The new engine was left frozen after inspecting them. <a
+href="https://medvedgrad.dev/shanaya/behavior-before.json">Before</a> ·
+<a href="https://medvedgrad.dev/shanaya/behavior-after.json">After</a> ·
+<a href="https://medvedgrad.dev/shanaya/#cases">Casebook</a></p>
+<p><strong>Reconstruct the comparison.</strong> Use a full clone with
+release tags. The replay checks every per-question outcome and all
+quality aggregates. Timings are measured again on the local machine. The
+site retains the earlier before/after JSON under its original filenames
+and offers both historical and current comparisons.</p>
+<pre class="sh"><code>git checkout --detach v1.2.0
+node scripts/evaluate.mjs --check
+node scripts/ask.mjs &#39;How do I yield the indexes of items satisfying a predicate?&#39;
+node scripts/ask.mjs &#39;What does the sliding window helper with a fillvalue do when the window exceeds the length of the input?&#39;
+node scripts/ask.mjs &#39;Which utility returns the nth item, falling back to the last available item?&#39;</code></pre>
+<p><a
+href="https://github.com/dwallener/shanaya-rag/releases/tag/v1.2.0">Public
+release and verification</a></p>
 </main></body></html>

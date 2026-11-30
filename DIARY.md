@@ -113,3 +113,50 @@ node scripts/ask.mjs 'When does sliding_window yield nothing?'
 ```
 
 [Before records](https://medvedgrad.dev/shanaya/before.json) · [After records](https://medvedgrad.dev/shanaya/results.json) · [Release verification](https://github.com/dwallener/shanaya-rag/releases/tag/v1.1.0)
+
+## v1.2 · Behavior questions
+
+**Reproduce the 5/8.** The starting point was release v1.1.0, commit cf33813. We replayed its 208 records and traced the three BM25 behavior misses back to their top five symbols, the admission decision and the cited paragraph. The answer stage used two different scores. First, it decided whether to answer using overlap with the leading symbol alone. Only after admission did it rank the individual passages across the shortlist.
+
+| Behavior requested | What v1.1 did | What changed in v1.2 |
+|---|---|---|
+| Yield the indexes of items satisfying a predicate | The top hit was substrings_indexes. Its leading passage had 0.12953 weighted coverage, below the 0.24 gate. The engine abstained before considering locate at rank two. | Normalizing index/indexes and pred/predicate lets the selector recognize the output and condition in locate. The selected paragraph clears the new evidence check. [more.py 2374–2375](https://github.com/more-itertools/more-itertools/blob/4998a257373f36e91edef7324572ed8df10f39d1/more_itertools/more.py#L2374-L2375) |
+| Fill a sliding window when it exceeds the input length | Windowed ranked first and passed the gate. The phrase “sliding window” favored the opening definition at line 871. It omitted what fills the missing values. | Giving the condition after “when” its own weight selects the fillvalue rule. [more.py 877–878](https://github.com/more-itertools/more-itertools/blob/4998a257373f36e91edef7324572ed8df10f39d1/more_itertools/more.py#L877-L878) |
+| Return the nth item, falling back to the last available item | The correct function and paragraph led retrieval. Its coverage was 0.23990352, just below the 0.24 threshold. Extra query words diluted the match. | The passage tokenizer recognizes “falling back to” as an alternative. The paragraph qualifies on its own evidence and states both choices. [more.py 254–255](https://github.com/more-itertools/more-itertools/blob/4998a257373f36e91edef7324572ed8df10f39d1/more_itertools/more.py#L254-L255) |
+
+**Freeze fresh questions before editing.** We authored 18 questions describing desired behavior without naming the target API and four outside-corpus controls. Each answerable question has one labeled symbol and an inclusive source range. The labels cover 18 distinct helpers and were checked into Git before the engine changed. They come from the same authoring process and library as earlier evaluations. [Label checkpoint](https://github.com/dwallener/shanaya-rag/commit/ea40004)
+
+**Try a second admission path.** We kept the old gate for already-admitted queries and allowed a previously declined query through if every selected passage matches at least two distinct normalized query terms and reaches 0.38 weighted term coverage. The number is a heuristic on the passage selector's vocabulary; the old 0.24 threshold uses a different vocabulary and weights. The first prototype chose adjacent for the index question, fixed windowed, and still abstained on nth_or_last. It also broke an existing split_at answer by emphasizing the condition following “when” in a question whose main request was to keep delimiters.
+
+**Correct the prototype on the diagnostic data.** We normalized short predicate expressions, alternatives, inclusion wording and size comparisons. We limited the extra condition emphasis to questions starting with “what” that contain a subsequent “when”. In those questions the passage score adds 0.65 times coverage of the condition. The revised engine recovered all three misses, restored split_at and retained all other previously correct BM25 outcomes on the old cohorts. We froze the engine at 2667993 before scoring the fresh questions. [Engine checkpoint](https://github.com/dwallener/shanaya-rag/commit/2667993)
+
+**Run the paired test.** The evaluator loaded both the engine and its passage selector from the v1.1.0 tag. The same four retrieval methods, pinned corpus, and strict line-span scorer ran against 74 questions per version. Historical replays reproduced all 208 v1.1 records. Every ranked list matched between versions across 296 pairs.
+
+| Method on the fresh cohort | Supported before | Supported after | Correct abstentions before / after |
+|---|---:|---:|---:|
+| BM25 | 11/18 | 11/18 | 4/4 · 4/4 |
+| LSA vector | 8/18 | 8/18 | 4/4 · 4/4 |
+| Hybrid | 9/18 | 9/18 | 4/4 · 4/4 |
+| Hybrid + reranker | 9/18 | 9/18 | 3/4 · 3/4 |
+
+**Locate the fresh failures.** The BM25 success set was identical in both versions. Fifteen of 18 questions retrieved the required symbol in the top five. Nine had it first. The seven remaining misses divide into three observable failure modes.
+
+| Failure on the fresh questions | Required helpers | Observed result |
+|---|---|---|
+| Required symbol absent from the top five | adjacent, exactly_n, partition | Both versions abstained. The selector had no labeled passage to choose. |
+| Required symbol retrieved, different helper cited | strip, consume | Both targets ranked second. The assistant cited windowed_complete for trimming matching endpoints and numeric_range for advancing an iterator. |
+| Required symbol retrieved, assistant abstained | only, unique_to_each | The targets ranked fifth and second. Neither version admitted an answer. |
+
+The revised behavior rules repaired the three examples used to design them. This fresh evaluation did not demonstrate a broader gain. The recorded outcomes retain all failures, controls, and method-specific citations. The new engine was left frozen after inspecting them. [Before](https://medvedgrad.dev/shanaya/behavior-before.json) · [After](https://medvedgrad.dev/shanaya/behavior-after.json) · [Casebook](https://medvedgrad.dev/shanaya/#cases)
+
+**Reconstruct the comparison.** Use a full clone with release tags. The replay checks every per-question outcome and all quality aggregates. Timings are measured again on the local machine. The site retains the earlier before/after JSON under its original filenames and offers both historical and current comparisons.
+
+```sh
+git checkout --detach v1.2.0
+node scripts/evaluate.mjs --check
+node scripts/ask.mjs 'How do I yield the indexes of items satisfying a predicate?'
+node scripts/ask.mjs 'What does the sliding window helper with a fillvalue do when the window exceeds the length of the input?'
+node scripts/ask.mjs 'Which utility returns the nth item, falling back to the last available item?'
+```
+
+[Public release and verification](https://github.com/dwallener/shanaya-rag/releases/tag/v1.2.0)

@@ -10,14 +10,20 @@ const data = JSON.parse(fs.readFileSync(file("site/index.json")));
 // Use the immutable release as the baseline. Read tracked content without
 // changing the working tree or loading a second copy of the corpus.
 const gitShow = (path) =>
-  execFileSync("git", ["show", "v1.0.0:" + path], {
+  execFileSync("git", ["show", "v1.1.0:" + path], {
     cwd: file("."),
     maxBuffer: 4 * 1024 * 1024,
   });
-const old = await import(
-  "data:text/javascript;base64," + gitShow("site/engine.mjs").toString("base64")
-);
-const trials = ["eval/questions.tsv", "eval/fresh.tsv"]
+// Resolve the baseline engine's relative import against the same tag.
+const moduleURL = (source) =>
+  "data:text/javascript;base64," + Buffer.from(source).toString("base64");
+const baselineSelector = moduleURL(gitShow("site/passages.mjs"));
+const baselineSource = gitShow("site/engine.mjs")
+  .toString()
+  .replace('"./passages.mjs"', JSON.stringify(baselineSelector));
+const old = await import(moduleURL(baselineSource));
+const splits = ["dev", "test", "fresh", "behavior12"];
+const trials = ["eval/questions.tsv", "eval/fresh.tsv", "eval/behavior-v12.tsv"]
   .flatMap((path) =>
     fs.readFileSync(file(path), "utf8").trim().split("\n").slice(1),
   )
@@ -107,7 +113,7 @@ function run(engine) {
         if (pass > 0) row.times.push(performance.now() - start);
       }
     summary[mode] = {};
-    for (const split of ["dev", "test", "fresh"]) {
+    for (const split of splits) {
       const subset = batch.filter((r) => r.split === split);
       summary[mode][split] = summarize(subset);
       summary[mode][split].byType = Object.fromEntries(
@@ -134,13 +140,13 @@ const before = run(old.createEngine(data)),
   after = run(createEngine(data));
 const original = JSON.parse(gitShow("site/results.json"));
 deepStrictEqual(
-  before.rows.filter((r) => r.split !== "fresh"),
+  before.rows.filter((r) => r.split !== "behavior12"),
   original.rows,
 );
 after.transitions = {};
 for (const mode of Object.keys(modes)) {
   after.transitions[mode] = {};
-  for (const split of ["dev", "test", "fresh"]) {
+  for (const split of splits) {
     const subset = (r) => r.split === split && r.mode === mode;
     const a = before.rows.filter(subset),
       b = after.rows.filter(subset);
@@ -183,8 +189,8 @@ const quality = (s) =>
     ),
   );
 for (const [path, report] of [
-  ["site/before.json", before],
-  ["site/results.json", after],
+  ["site/behavior-before.json", before],
+  ["site/behavior-after.json", after],
 ]) {
   if (process.argv.includes("--check")) {
     deepStrictEqual(
@@ -195,6 +201,6 @@ for (const [path, report] of [
 }
 console.log(
   before.rows.length +
-    " paired trials; all v1.0 records reproduced and all candidate rankings identical.",
+    " paired trials; all v1.1 records reproduced and all candidate rankings identical.",
 );
 console.table(after.transitions.bm25);
