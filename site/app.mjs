@@ -1,4 +1,4 @@
-import { createEngine, modes } from "./engine.mjs";
+import { createEngine, modes } from "./engine.mjs?v=1.1.0";
 const $ = (id) => document.getElementById(id);
 function el(tag, text, cls) {
   const node = document.createElement(tag);
@@ -7,15 +7,16 @@ function el(tag, text, cls) {
   return node;
 }
 async function json(name) {
-  const res = await fetch("./" + name);
+  const res = await fetch("./" + name + "?v=1.1.0");
   if (!res.ok) throw new Error("Could not load " + name);
   return res.json();
 }
 const pct = (value) => (value * 100).toFixed(1).replace(/\.0$/, "") + "%";
 try {
-  const [data, report] = await Promise.all([
+  const [data, report, before] = await Promise.all([
     json("index.json"),
     json("results.json"),
+    json("before.json"),
   ]);
   if (data.rev !== report.revision)
     throw new Error("Mismatched research artifacts");
@@ -94,40 +95,79 @@ try {
   );
   $("submit").disabled = false;
   showAnswer();
-  $("caption").textContent =
-    "Held-out set · 16 answerable questions + 4 outside the corpus";
-  const bm = report.summary.bm25.test;
-  $("finding").textContent =
-    "All four methods retrieved every labeled symbol in the top five. BM25 ranked a relevant symbol first on " +
-    Math.round(bm.hit1 * 16) +
-    " of 16 answerable questions. Its answers cited all required evidence on " +
-    Math.round(bm.supported * 16) +
-    ".";
-  for (const [key, label] of Object.entries(modes)) {
-    const r = report.summary[key].test,
-      tr = el("tr");
-    for (const v of [
-      label,
-      pct(r.recall5),
-      pct(r.hit1),
-      pct(r.supported),
-      r.p95.toFixed(2) + " ms",
-    ])
-      tr.append(el("td", v));
-    $("metrics").append(tr);
-    const option = el("option", label);
-    option.value = key;
-    $("caseMode").append(option);
+  const splitNames = {
+    fresh: "Fresh questions",
+    test: "Original test questions",
+    dev: "Development questions",
+  };
+  const rowKey = (r) => JSON.stringify([r.mode, r.split, r.question]);
+  const prior = new Map(before.rows.map((r) => [rowKey(r), r]));
+  const originalMisses = new Set(
+    before.rows
+      .filter(
+        (r) =>
+          r.mode === "bm25" &&
+          r.split === "test" &&
+          r.gold.length &&
+          !r.complete,
+      )
+      .map((r) => r.question),
+  );
+  function renderBench() {
+    const split = $("benchSplit").value;
+    const sample = report.transitions.bm25[split];
+    const total =
+      sample.retained + sample.gained + sample.lost + sample.stillMissed;
+    $("caption").textContent =
+      splitNames[split] +
+      " · " +
+      total +
+      " answerable + " +
+      sample.absentTotal +
+      " outside the corpus";
+    $("metrics").replaceChildren();
+    for (const [mode, label] of Object.entries(modes)) {
+      const c = report.transitions[mode][split],
+        a = before.summary[mode][split],
+        b = report.summary[mode][split];
+      const tr = el("tr");
+      for (const value of [
+        label,
+        pct(b.recall5),
+        pct(b.hit1),
+        c.retained + c.lost + "/" + total,
+        c.retained + c.gained + "/" + total,
+        c.absentBefore +
+          "/" +
+          c.absentTotal +
+          " · " +
+          c.absentAfter +
+          "/" +
+          c.absentTotal,
+        a.p95.toFixed(2) + " · " + b.p95.toFixed(2),
+      ])
+        tr.append(el("td", value));
+      $("metrics").append(tr);
+    }
   }
+  $("finding").textContent =
+    "BM25 recovered all six original misses. On fresh questions, supported answers rose from 7 of 18 to 12 of 18. All five fresh gains were on named-symbol questions. Behavior questions stayed at 5 of 8. Both versions answered one out-of-scope question about a production memory budget.";
+  for (const [mode, label] of Object.entries(modes)) {
+    const opt = el("option", label);
+    opt.value = mode;
+    $("caseMode").append(opt);
+  }
+  $("benchSplit").addEventListener("change", renderBench);
+  renderBench();
   const methods = $("methods");
   for (const t of [
     "Corpus. " +
       report.symbols +
       " Python functions, classes and methods from more-itertools v10.5.0. The assistant extracts a source paragraph and links directly to its lines. Expand a retrieved symbol to inspect its implementation.",
     "Search. BM25 scores token matches. The vector baseline projects queries into 48 latent dimensions learned from the corpus. Hybrid combines both lists by reciprocal rank. The reranker scores the leading hybrid candidates using identifier and passage matches.",
-    "What broke. Asked why unzip can still require significant storage, vector search selected always_reversible. Its source describes caching items to reverse their order. BM25 found unzip and its warning about itertools.tee. The citation on the vector answer was genuine, but it explained the wrong function.",
-    "A remaining miss. BM25 found sliding_window when asked when it yields nothing. The answer quoted the opening definition. The next paragraph gives the missing condition. The input has fewer than n items.",
-    "Scoring. Each question has manually labeled symbols and required line spans. An answer passes when its citations cover every required span and each citation matches a label. Equivalent evidence elsewhere can score as a miss. Four out-of-scope questions test abstention. This small, author-labeled set measures this corpus.",
+    "Passage selection. The revised selector scores query words and adjacent word pairs in individual paragraphs across up to five retrieved symbols. A named API anchors the search. Cross-references receive a penalty. Both versions use the same confidence gate.",
+    "Experiment. The original six misses informed the design. We committed 22 fresh questions and their required line spans before changing the engine, then froze the selector before scoring them. The corpus, retrieval order and evidence-scoring rule stayed fixed.",
+    "Scoring. A supported answer must cover all required line spans and contain no citation outside the labels. Equivalent evidence elsewhere can score as a miss. Abstentions are scored separately on questions outside the corpus. The samples were authored for this one library.",
     "Timing. " +
       report.runtime +
       " on " +
@@ -139,29 +179,46 @@ try {
     const rows = report.rows.filter(
       (r) =>
         r.mode === $("caseMode").value &&
-        r.split === $("split").value &&
+        ($("split").value === "misses"
+          ? r.split === "test" && originalMisses.has(r.question)
+          : r.split === $("split").value) &&
         ($("type").value === "all" || r.type === $("type").value),
     );
     $("records").replaceChildren();
     for (const row of rows) {
       const box = el("details", undefined, "case"),
         heading = el("summary");
-      const ok = row.gold.length ? row.complete : !row.answers.length;
+      const old = prior.get(rowKey(row));
+      const verdict = (r) => (r.gold.length ? r.complete : !r.answers.length);
+      const ok = verdict(row),
+        was = verdict(old);
+      const status = ok
+        ? was
+          ? row.gold.length
+            ? "Retained"
+            : "Abstained"
+          : "Recovered"
+        : was
+          ? "Regressed"
+          : "Still missed";
       heading.append(
-        el(
-          "span",
-          ok ? (row.gold.length ? "Supported" : "Abstained") : "Miss",
-          "verdict" + (ok ? "" : " miss"),
-        ),
-        document.createTextNode(row.question),
+        el("span", status, "verdict" + (ok ? "" : " miss")),
+        document.createTextNode(" " + row.question),
       );
       box.append(heading);
-      for (const a of row.answers) {
-        const line = el("p", a.text + " ");
-        line.append(cite(a.path, a.start, a.end));
-        box.append(line);
+      for (const [label, trial] of [
+        ["Before · v1.0", old],
+        ["After · v1.1", row],
+      ]) {
+        box.append(el("h3", label));
+        for (const a of trial.answers) {
+          const line = el("p", a.symbol + " — " + a.text + " ");
+          line.append(cite(a.path, a.start, a.end));
+          box.append(line);
+        }
+        if (!trial.answers.length)
+          box.append(el("p", "The assistant abstained."));
       }
-      if (!row.answers.length) box.append(el("p", "The assistant abstained."));
       const labels = el("p", "Required evidence · ");
       if (!row.gold.length) labels.append("Outside the indexed corpus.");
       for (const g of row.gold) {

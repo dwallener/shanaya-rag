@@ -4,22 +4,21 @@ Ask a question about Python’s more-itertools, inspect the five retrieved symbo
 
 [Live lab](https://medvedgrad.dev/shanaya/) · [Build diary for all three projects](DIARY.md) · [Question-by-question casebook](https://medvedgrad.dev/shanaya/#cases) · [Recorded results](site/results.json)
 
-## What broke
+## Passage selection, v1.1
 
-“Why can unzip still require significant storage?” The vector baseline retrieved `always_reversible` and quoted a genuine warning about storing items to reverse them. The relevant warning belongs to `unzip` and describes buffering by `itertools.tee`. BM25 found it. Even the best first-result ranking left six questions without a fully supported answer. [Wrong passage](https://github.com/more-itertools/more-itertools/blob/4998a257373f36e91edef7324572ed8df10f39d1/more_itertools/more.py#L2641-L2644) · [Required passage](https://github.com/more-itertools/more-itertools/blob/4998a257373f36e91edef7324572ed8df10f39d1/more_itertools/more.py#L1881-L1883)
+One system implements the codebase assistant (#3), compares retrieval methods (#2), and scores cited evidence (#7). In v1.0 the public BM25 path missed six of 16 answerable test questions. Five already had the right symbol first. The sixth had the right symbol second. We kept the same index, retrievers, confidence gate and gold-span scoring rule, and changed how the assistant selects evidence from the retrieved symbols.
 
-## Results
+| BM25 question set | Fully supported before | Fully supported after | Newly supported | Regressions |
+|---|---:|---:|---:|---:|
+| Original test, used for diagnosis | 10/16 | 16/16 | 6 | 0 |
+| Fresh named-symbol questions | 2/10 | 7/10 | 5 | 0 |
+| Fresh behavior questions | 5/8 | 5/8 | 0 | 0 |
 
-Twenty held-out questions include eight named-symbol lookups, eight behavior questions and four unanswerable questions. Ten separate development questions are also published. Recall@5 is the mean fraction of each answerable question’s labeled symbols retrieved. Top 1 counts a first result matching any required symbol. Complete support requires coverage of every labeled span and no unmatched citations.
+On four fresh out-of-scope questions, both versions abstained three times. Both gave a library-level answer to a question about a team's production memory budget. On the fresh behavior questions the very same five answers passed in each version.
 
-| Method | Recall@5 | Top 1, named | Top 1, behavior | Fully supported | Unmatched citation among answered | Correct abstentions on absent |
-|---|---:|---:|---:|---:|---:|---:|
-| BM25 | 100% | 8/8 | 7/8 | 10/16 | 6/16 | 4/4 |
-| LSA vector | 100% | 5/8 | 5/8 | 7/16 | 4/11 | 4/4 |
-| Hybrid | 100% | 7/8 | 6/8 | 10/16 | 4/14 | 4/4 |
-| Hybrid + reranker | 100% | 8/8 | 5/8 | 8/16 | 8/16 | 4/4 |
+The 22 fresh questions and their required source spans were committed before the selector changed. The selector was frozen before the first fresh scoring run. The two cohorts were written in-house using the same pinned library. Full support means every required span is covered and every returned citation matches a label. Other valid passages can score as misses. [Original labels](eval/questions.tsv) · [Fresh labels](eval/fresh.tsv) · [Before](site/before.json) · [After](site/results.json)
 
-BM25 is the public default after comparing these results. Its top result matched a label on 15 of 16 answerable questions. Hybrid tied it on complete support and abstained on two additional answerable questions. Each recorded row includes the returned evidence, labels and five candidates. An unmatched citation is a proxy for an unsupported answer. Other passages can sometimes support the same conclusion. This evaluation concerns one small corpus and a hand-authored test set.
+For example, asked when `sliding_window` yields nothing, the baseline cited the general definition at line 830. The new selector cites the short-input condition at line 835. The casebook pairs both answers and the required evidence for every question under all four retrieval methods. [Source](https://github.com/more-itertools/more-itertools/blob/4998a257373f36e91edef7324572ed8df10f39d1/more_itertools/recipes.py#L829-L836)
 
 ## Reproduce
 
@@ -34,7 +33,7 @@ node scripts/evaluate.mjs --check
 python3 -m http.server 8000 --directory site --bind 127.0.0.1
 ```
 
-Open <http://127.0.0.1:8000/>. The check replays every trial and compares quality metrics and row contents to the recorded run. Run `node scripts/evaluate.mjs` to replace the report with fresh timings. Search times include retrieval and extractive answer selection. The public table reads its timings from the report.
+Open <http://127.0.0.1:8000/>. The check reads the original engine from the v1.0.0 Git tag. Use a full clone with tags. It replays 208 paired trials, verifies all original records, checks identical before/after retrieval lists, and compares the recorded answers, labels, metrics and transitions. Run `node scripts/evaluate.mjs` to replace the report with fresh timings. Search times include retrieval and extractive answer selection. The public table reads its timings from the report.
 
 To rebuild the index, use Git, Node and Python 3.11 with NumPy. The builder checks HEAD and reads committed blobs at the pinned revision. It fits the projection using only upstream source.
 
@@ -63,6 +62,6 @@ MODEL_BASE_URL=http://127.0.0.1:8080/v1 MODEL_NAME=your-model \
 |---|---|---|
 | Codebase assistant | AST-based index builder, browser and CLI | Immutable source links, original snippets, optional generated claims |
 | Hybrid search | BM25, corpus-trained 48-dimensional latent semantic analysis, reciprocal rank fusion and feature-based reranking | Four methods on identical inputs, per-type scores and p50/p95 timings |
-| RAG evaluation | Frozen development/test TSV, line-span scorer and replay command | All 120 method/question records, answer-support and abstention outcomes |
+| RAG evaluation | Frozen development/test TSV, line-span scorer and replay command | All 208 paired method/question records, answer-support and abstention outcomes |
 
 The source corpus is distributed under the upstream MIT license. [Corpus notice](site/UPSTREAM-LICENSE.txt)

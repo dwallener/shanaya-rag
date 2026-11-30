@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#122a29" />
     <title>Shanaya · Code retrieval lab</title>
-    <link rel="stylesheet" href="./style.css" />
-    <script type="module" src="./app.mjs"></script>
+    <link rel="stylesheet" href="./style.css?v=1.1.0" />
+    <script type="module" src="./app.mjs?v=1.1.0"></script>
   </head>
   <body>
     <header>
@@ -34,7 +34,7 @@
           <form id="query">
             <label for="q">Maintainer question</label
             ><textarea required maxlength="600" rows="3" id="q">
-What happens to strings inside collapse?</textarea
+When does sliding_window yield nothing?</textarea
             ><label for="mode">Retrieval method</label
             ><select id="mode">
               <option value="bm25">BM25</option>
@@ -70,10 +70,19 @@ What happens to strings inside collapse?</textarea
       </section>
       <section class="report" id="bench">
         <div class="kicker">Retrieval benchmark</div>
-        <h2>Finding the code was the easy part.</h2>
+        <h2>Which answers improved?</h2>
         <p class="lede" id="finding">
           Comparing retrieval and answer quality on the same labeled questions.
         </p>
+        <div class="filters">
+          <label
+            >Benchmark set<select id="benchSplit">
+              <option value="fresh">Fresh questions</option>
+              <option value="test">Original test questions</option>
+              <option value="dev">Development questions</option>
+            </select></label
+          >
+        </div>
         <div class="tablewrap">
           <table>
             <caption id="caption">
@@ -84,8 +93,10 @@ What happens to strings inside collapse?</textarea
                 <th>Method</th>
                 <th>Recall@5</th>
                 <th>Top 1</th>
-                <th>Supported answers</th>
-                <th>p95 time</th>
+                <th>Supported · before</th>
+                <th>Supported · after</th>
+                <th>Out-of-scope abstentions · before / after</th>
+                <th>p95 ms · before / after</th>
               </tr>
             </thead>
             <tbody id="metrics"></tbody>
@@ -93,8 +104,9 @@ What happens to strings inside collapse?</textarea
         </div>
         <p class="note">
           Recall@5 measures the share of labeled symbols in the first five
-          results. A supported answer must cite every required passage. Warm
-          search times exclude loading the index.
+          results. Top 1 measures how often the first symbol is relevant. These
+          rankings were identical in both versions. A supported answer must cite
+          every required passage. Warm search times exclude loading the index.
         </p>
         <details class="methods">
           <summary>Method, limits and failure analysis</summary>
@@ -103,16 +115,18 @@ What happens to strings inside collapse?</textarea
       </section>
       <section class="report" id="cases">
         <div class="kicker">Evaluation casebook</div>
-        <h2>Read the misses.</h2>
+        <h2>Compare the evidence.</h2>
         <p class="lede">
-          Inspect each recorded answer alongside the evidence the question
-          requires.
+          Open a question to compare both answers, their citations and the
+          required evidence.
         </p>
         <div class="filters">
           <label>Retrieval method<select id="caseMode"></select></label
           ><label
             >Question set<select id="split">
-              <option value="test">Held-out</option>
+              <option value="misses">Original six BM25 misses</option>
+              <option value="fresh">Fresh questions</option>
+              <option value="test">All original test questions</option>
               <option value="dev">Development</option>
             </select></label
           ><label
@@ -131,7 +145,8 @@ What happens to strings inside collapse?</textarea
       <div class="shell foot">
         <span>Medvedgrad / Shanaya</span>
         <div>
-          <a href="./results.json">Raw results</a
+          <a href="./before.json">Before JSON</a
+          ><a href="./results.json">After JSON</a
           ><a href="./UPSTREAM-LICENSE.txt">Corpus license</a
           ><a href="https://github.com/dwallener/shanaya-rag#reproduce"
             >Reproduce</a

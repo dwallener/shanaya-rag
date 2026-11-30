@@ -170,4 +170,161 @@ digests.</p>
 <pre class="sh"><code>git checkout --detach v1.0.0
 shasum -a 256 eval/questions.tsv site/index.json site/results.json
 node scripts/evaluate.mjs --check</code></pre>
+<h2 id="v11--revising-the-passage-selector">v1.1 · Revising the passage
+selector</h2>
+<p><strong>Reconstruct the starting point.</strong> On November 30,
+2026, we replayed v1.0.0 before editing the engine. All 120 original
+records matched. BM25 missed six of the 16 answerable original test
+questions. Its first candidate already contained the required evidence
+on five misses. On the sixth, first_true ranked second behind a private
+bucket helper. The two-symbol question also needed a passage from the
+second candidate. These observations made the selection of evidence
+inside the first five results the scope of the change.</p>
+<p><strong>Freeze the next test.</strong> We inspected the same pinned
+upstream corpus and wrote 22 new questions, including ten named-symbol
+questions, eight behavior questions and four out-of-scope questions.
+Each answerable question specified the minimum source span, including
+both spans for a comparison. The fresh labels were committed before
+editing the engine. The original test set became a diagnostic and
+regression set for this release. <a
+href="https://github.com/dwallener/shanaya-rag/commit/34ae506">Fresh-label
+checkpoint</a></p>
+<p><strong>Build the change using the old misses.</strong> v1.0 usually
+selected a paragraph from the first symbol and scored it by overlap with
+the entire question. The new selector keeps the existing
+answer-or-abstain decision. Once the gate opens, it scores paragraphs by
+terms weighted by their rarity across paragraphs, adjacent query-word
+pairs and a modest symbol-rank prior. It removes named target
+identifiers from the passage query, normalizes word endings and a small
+number of expressions, and penalizes introductory cross-references such
+as “See also.” An explicitly named API can anchor the selection.
+Comparisons can return evidence for two named APIs. The design and
+wording rules were informed by the old misses. We froze the selector
+before running the fresh labels and kept it frozen after seeing their
+scores. <a
+href="https://github.com/dwallener/shanaya-rag/commit/035f72f">Selector
+checkpoint</a></p>
+<table>
+<thead>
+<tr>
+<th>Original BM25 miss</th>
+<th>Before</th>
+<th>After</th>
+<th>Evidence selected</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>When does sliding_window yield nothing?</td>
+<td>recipes.py 830</td>
+<td>recipes.py 835</td>
+<td>The size condition replaces the general definition.</td>
+</tr>
+<tr>
+<td>Which exceptions does filter_except propagate?</td>
+<td>more.py 3585–3586</td>
+<td>more.py 3596–3597</td>
+<td>The paragraph describes exceptions outside the supplied list.</td>
+</tr>
+<tr>
+<td>How do flatten and collapse differ in nesting depth?</td>
+<td>recipes.py 282 and more.py 1224–1225</td>
+<td>recipes.py 277 and more.py 1224–1225</td>
+<td>Each definition now explains its own depth.</td>
+</tr>
+<tr>
+<td>How do I flatten a single level?</td>
+<td>recipes.py 282</td>
+<td>recipes.py 277</td>
+<td>The answer cites the one-level definition.</td>
+</tr>
+<tr>
+<td>Which helper returns the first true value?</td>
+<td>more.py 1045–1047</td>
+<td>recipes.py 595</td>
+<td>The second-ranked function contains the matching phrase.</td>
+</tr>
+<tr>
+<td>Can I avoid generating and discarding duplicate permutations?</td>
+<td>more.py 671–675</td>
+<td>more.py 667–669</td>
+<td>The answer explains duplicate avoidance rather than counting
+permutations.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Run the paired experiment.</strong> The harness loaded the
+baseline implementation directly from the v1.0.0 tag and used the same
+index and questions for each engine. It verified all 120 historical
+rows, identical ranked candidates on all 208 method/question pairs, and
+recorded both answer texts and line spans. Each engine ran 52 questions
+in four modes. Complete support and abstention use the original scoring
+rule. Warm p95 timings include search and answer selection, with
+separate warm-up and ten timed repetitions for each engine. Absolute
+timings depend on run order and machine load.</p>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th style="text-align: right;">Original supported, before → after</th>
+<th style="text-align: right;">Fresh supported, before → after</th>
+<th style="text-align: right;">Fresh correct abstentions, before →
+after</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>BM25</td>
+<td style="text-align: right;">10 → 16 of 16</td>
+<td style="text-align: right;">7 → 12 of 18</td>
+<td style="text-align: right;">3 → 3 of 4</td>
+</tr>
+<tr>
+<td>LSA vector</td>
+<td style="text-align: right;">7 → 10 of 16</td>
+<td style="text-align: right;">6 → 9 of 18</td>
+<td style="text-align: right;">3 → 3 of 4</td>
+</tr>
+<tr>
+<td>Hybrid</td>
+<td style="text-align: right;">10 → 14 of 16</td>
+<td style="text-align: right;">7 → 11 of 18</td>
+<td style="text-align: right;">2 → 2 of 4</td>
+</tr>
+<tr>
+<td>Hybrid + reranker</td>
+<td style="text-align: right;">8 → 13 of 16</td>
+<td style="text-align: right;">7 → 12 of 18</td>
+<td style="text-align: right;">2 → 2 of 4</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Interpret the new evidence.</strong> BM25 gained five fresh
+named-symbol questions, rising from 2/10 to 7/10. Behavior questions
+stayed at 5/8, with identical successes. One gain was sort_together: the
+definition describes trimming inputs, while the later strict-mode
+paragraph names UnequalIterablesError. The six remaining answerable
+misses were take, grouper, the iequals/all_equal comparison, locate,
+windowed and nth_or_last. The gate abstained on take, locate and
+nth_or_last. The other three returned incomplete or mismatched passages.
+One fresh negative asked for a team's production memory budget. Both
+versions quoted bucket documentation, which can describe caching but
+cannot establish that team's budget. The paired casebook preserves every
+miss and every regression count. <a
+href="https://medvedgrad.dev/shanaya/#cases">Casebook</a></p>
+<p><strong>Replay this release.</strong> A full tagged clone provides
+the baseline implementation; the checked-in index supplies its exact
+corpus and vector model. The check verifies question-level results and
+quality aggregates. To record new timings, run the same evaluator
+without the check flag. The JSON files contain the timing environment
+and split-by-type metrics.</p>
+<pre class="sh"><code>git checkout --detach v1.1.0
+node scripts/evaluate.mjs --check
+node scripts/ask.mjs &#39;When does sliding_window yield nothing?&#39;</code></pre>
+<p><a href="https://medvedgrad.dev/shanaya/before.json">Before
+records</a> · <a
+href="https://medvedgrad.dev/shanaya/results.json">After records</a> ·
+<a
+href="https://github.com/dwallener/shanaya-rag/releases/tag/v1.1.0">Release
+verification</a></p>
 </main></body></html>

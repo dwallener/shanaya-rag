@@ -13,8 +13,8 @@
         "supported": 0.75,
         "unsupported": 0,
         "abstention": 1,
-        "p50": 0.09541699999999764,
-        "p95": 0.14233300000000781,
+        "p50": 0.11149999999997817,
+        "p95": 0.2362910000000511,
         "byType": {
           "symbol": {
             "n": 3,
@@ -23,8 +23,8 @@
             "supported": 1,
             "unsupported": 0,
             "abstention": null,
-            "p50": 0.10004200000000196,
-            "p95": 0.12116700000001401
+            "p50": 0.12141699999995126,
+            "p95": 0.24270899999999074
           },
           "behavior": {
             "n": 5,
@@ -33,8 +33,8 @@
             "supported": 0.6,
             "unsupported": 0,
             "abstention": null,
-            "p50": 0.09779199999999832,
-            "p95": 0.17475000000001728
+            "p50": 0.11929099999997561,
+            "p95": 0.2570840000000203
           },
           "absent": {
             "n": 2,
@@ -43,8 +43,8 @@
             "supported": null,
             "unsupported": null,
             "abstention": 1,
-            "p50": 0.08533299999999144,
-            "p95": 0.11116699999999469
+            "p50": 0.08604199999996354,
+            "p95": 0.14108299999998053
           }
         }
       },
@@ -52,31 +52,31 @@
         "n": 20,
         "recall5": 1,
         "hit1": 0.9375,
-        "supported": 0.625,
-        "unsupported": 0.375,
+        "supported": 1,
+        "unsupported": 0,
         "abstention": 1,
-        "p50": 0.08745799999999804,
-        "p95": 0.15204199999999446,
+        "p50": 0.11275000000000546,
+        "p95": 0.3983339999999771,
         "byType": {
           "symbol": {
             "n": 8,
             "recall5": 1,
             "hit1": 1,
-            "supported": 0.625,
-            "unsupported": 0.375,
+            "supported": 1,
+            "unsupported": 0,
             "abstention": null,
-            "p50": 0.08799999999999386,
-            "p95": 0.14724999999998545
+            "p50": 0.11275000000000546,
+            "p95": 0.3983339999999771
           },
           "behavior": {
             "n": 8,
             "recall5": 1,
             "hit1": 0.875,
-            "supported": 0.625,
-            "unsupported": 0.375,
+            "supported": 1,
+            "unsupported": 0,
             "abstention": null,
-            "p50": 0.09595800000002441,
-            "p95": 0.19045899999997573
+            "p50": 0.12979100000001154,
+            "p95": 0.46358299999997143
           },
           "absent": {
             "n": 4,
@@ -85,8 +85,50 @@
             "supported": null,
             "unsupported": null,
             "abstention": 1,
-            "p50": 0.0751250000000141,
-            "p95": 0.08808300000001168
+            "p50": 0.07937500000002728,
+            "p95": 0.13483300000001464
+          }
+        }
+      },
+      "fresh": {
+        "n": 22,
+        "recall5": 0.9444444444444444,
+        "hit1": 0.8888888888888888,
+        "supported": 0.6666666666666666,
+        "unsupported": 0.25,
+        "abstention": 0.75,
+        "p50": 0.1268339999999739,
+        "p95": 0.2890830000000051,
+        "byType": {
+          "symbol": {
+            "n": 10,
+            "recall5": 0.9,
+            "hit1": 0.9,
+            "supported": 0.7,
+            "unsupported": 0.2222222222222222,
+            "abstention": null,
+            "p50": 0.12808300000000372,
+            "p95": 0.2890830000000051
+          },
+          "behavior": {
+            "n": 8,
+            "recall5": 1,
+            "hit1": 0.875,
+            "supported": 0.625,
+            "unsupported": 0.16666666666666666,
+            "abstention": null,
+            "p50": 0.1305409999999938,
+            "p95": 0.20737499999995634
+          },
+          "absent": {
+            "n": 4,
+            "recall5": null,
+            "hit1": null,
+            "supported": null,
+            "unsupported": 1,
+            "abstention": 0.75,
+            "p50": 0.1103329999999687,
+            "p95": 0.2902080000000069
           }
         }
       }
@@ -99,8 +141,8 @@
         "supported": 0.5,
         "unsupported": 0,
         "abstention": 1,
-        "p50": 0.057165999999995165,
-        "p95": 0.13695800000002123,
+        "p50": 0.06266699999991943,
+        "p95": 0.0815420000000131,
         "byType": {
           "symbol": {
             "n": 3,
@@ -109,8 +151,8 @@
             "supported": 0.6666666666666666,
             "unsupported": 0,
             "abstention": null,
-            "p50": 0.05700000000001637,
-            "p95": 0.135832999999991
+            "p50": 0.06616699999995035,
+            "p95": 0.0750829999999496
           },
           "behavior": {
             "n": 5,
@@ -119,8 +161,8 @@
             "supported": 0.4,
             "unsupported": 0,
             "abstention": null,
-            "p50": 0.05854199999998855,
-            "p95": 0.14154099999998948
+            "p50": 0.06670900000005986,
+            "p95": 0.09366699999998218
           },
           "absent": {
             "n": 2,
@@ -129,8 +171,8 @@
             "supported": null,
             "unsupported": null,
             "abstention": 1,
-            "p50": 0.05562499999999204,
-            "p95": 0.13358299999998735
+            "p50": 0.05683299999998326,
+            "p95": 0.07087500000000091
           }
         }
       },
@@ -138,31 +180,31 @@
         "n": 20,
         "recall5": 1,
         "hit1": 0.625,
-        "supported": 0.4375,
-        "unsupported": 0.36363636363636365,
+        "supported": 0.625,
+        "unsupported": 0.09090909090909091,
         "abstention": 1,
-        "p50": 0.05666599999997857,
-        "p95": 0.13854200000000105,
+        "p50": 0.06504100000006474,
+        "p95": 0.08020799999997053,
         "byType": {
           "symbol": {
             "n": 8,
             "recall5": 1,
             "hit1": 0.625,
-            "supported": 0.375,
-            "unsupported": 0.5,
+            "supported": 0.625,
+            "unsupported": 0.16666666666666666,
             "abstention": null,
-            "p50": 0.05708300000000577,
-            "p95": 0.14208300000001373
+            "p50": 0.066208999999958,
+            "p95": 0.07533300000000054
           },
           "behavior": {
             "n": 8,
             "recall5": 1,
             "hit1": 0.625,
-            "supported": 0.5,
-            "unsupported": 0.2,
+            "supported": 0.625,
+            "unsupported": 0,
             "abstention": null,
-            "p50": 0.0573750000000075,
-            "p95": 0.11495899999999892
+            "p50": 0.0675420000000031,
+            "p95": 0.0830829999999878
           },
           "absent": {
             "n": 4,
@@ -171,8 +213,50 @@
             "supported": null,
             "unsupported": null,
             "abstention": 1,
-            "p50": 0.054500000000018645,
-            "p95": 0.06008400000001757
+            "p50": 0.05737499999997908,
+            "p95": 0.06687499999998181
+          }
+        }
+      },
+      "fresh": {
+        "n": 22,
+        "recall5": 0.9444444444444444,
+        "hit1": 0.6666666666666666,
+        "supported": 0.5,
+        "unsupported": 0.4,
+        "abstention": 0.75,
+        "p50": 0.06841699999995399,
+        "p95": 0.14770899999996345,
+        "byType": {
+          "symbol": {
+            "n": 10,
+            "recall5": 0.9,
+            "hit1": 0.8,
+            "supported": 0.5,
+            "unsupported": 0.375,
+            "abstention": null,
+            "p50": 0.06912499999998545,
+            "p95": 0.09695800000008603
+          },
+          "behavior": {
+            "n": 8,
+            "recall5": 1,
+            "hit1": 0.5,
+            "supported": 0.5,
+            "unsupported": 0.3333333333333333,
+            "abstention": null,
+            "p50": 0.07008299999995415,
+            "p95": 0.15058300000009694
+          },
+          "absent": {
+            "n": 4,
+            "recall5": null,
+            "hit1": null,
+            "supported": null,
+            "unsupported": 1,
+            "abstention": 0.75,
+            "p50": 0.06104200000004312,
+            "p95": 0.14770899999996345
           }
         }
       }
@@ -185,8 +269,8 @@
         "supported": 0.75,
         "unsupported": 0,
         "abstention": 1,
-        "p50": 0.1509590000000003,
-        "p95": 0.21750000000000114,
+        "p50": 0.15658399999995254,
+        "p95": 0.2151249999999436,
         "byType": {
           "symbol": {
             "n": 3,
@@ -195,8 +279,8 @@
             "supported": 1,
             "unsupported": 0,
             "abstention": null,
-            "p50": 0.15279200000000515,
-            "p95": 0.24529200000000628
+            "p50": 0.1634999999999991,
+            "p95": 0.1811249999999518
           },
           "behavior": {
             "n": 5,
@@ -205,8 +289,8 @@
             "supported": 0.6,
             "unsupported": 0,
             "abstention": null,
-            "p50": 0.1584580000000244,
-            "p95": 0.21750000000000114
+            "p50": 0.16104200000006585,
+            "p95": 0.21979099999998652
           },
           "absent": {
             "n": 2,
@@ -215,8 +299,8 @@
             "supported": null,
             "unsupported": null,
             "abstention": 1,
-            "p50": 0.13583400000001689,
-            "p95": 0.14774999999997362
+            "p50": 0.1354590000000826,
+            "p95": 0.15095799999994597
           }
         }
       },
@@ -224,31 +308,31 @@
         "n": 20,
         "recall5": 1,
         "hit1": 0.8125,
-        "supported": 0.625,
-        "unsupported": 0.2857142857142857,
+        "supported": 0.875,
+        "unsupported": 0,
         "abstention": 1,
-        "p50": 0.143416000000002,
-        "p95": 0.1907500000000084,
+        "p50": 0.15066600000000108,
+        "p95": 0.20795899999995981,
         "byType": {
           "symbol": {
             "n": 8,
             "recall5": 1,
             "hit1": 0.875,
-            "supported": 0.625,
-            "unsupported": 0.2857142857142857,
+            "supported": 0.875,
+            "unsupported": 0,
             "abstention": null,
-            "p50": 0.14416700000001015,
-            "p95": 0.17566699999997581
+            "p50": 0.14916600000003655,
+            "p95": 0.18966599999998834
           },
           "behavior": {
             "n": 8,
             "recall5": 1,
             "hit1": 0.75,
-            "supported": 0.625,
-            "unsupported": 0.2857142857142857,
+            "supported": 0.875,
+            "unsupported": 0,
             "abstention": null,
-            "p50": 0.149249999999995,
-            "p95": 0.20179200000001174
+            "p50": 0.15962500000000546,
+            "p95": 0.21891699999991943
           },
           "absent": {
             "n": 4,
@@ -257,8 +341,50 @@
             "supported": null,
             "unsupported": null,
             "abstention": 1,
-            "p50": 0.13120900000001257,
-            "p95": 0.15483300000002487
+            "p50": 0.12662499999999,
+            "p95": 0.15091700000004948
+          }
+        }
+      },
+      "fresh": {
+        "n": 22,
+        "recall5": 0.9444444444444444,
+        "hit1": 0.7777777777777778,
+        "supported": 0.6111111111111112,
+        "unsupported": 0.3125,
+        "abstention": 0.5,
+        "p50": 0.16979200000002947,
+        "p95": 0.22945800000002237,
+        "byType": {
+          "symbol": {
+            "n": 10,
+            "recall5": 0.9,
+            "hit1": 0.8,
+            "supported": 0.6,
+            "unsupported": 0.25,
+            "abstention": null,
+            "p50": 0.17525000000000546,
+            "p95": 0.23279100000002018
+          },
+          "behavior": {
+            "n": 8,
+            "recall5": 1,
+            "hit1": 0.75,
+            "supported": 0.625,
+            "unsupported": 0.16666666666666666,
+            "abstention": null,
+            "p50": 0.17195800000001782,
+            "p95": 0.19170800000006238
+          },
+          "absent": {
+            "n": 4,
+            "recall5": null,
+            "hit1": null,
+            "supported": null,
+            "unsupported": 1,
+            "abstention": 0.5,
+            "p50": 0.15791699999999764,
+            "p95": 0.1755830000000742
           }
         }
       }
@@ -271,8 +397,8 @@
         "supported": 0.75,
         "unsupported": 0.14285714285714285,
         "abstention": 1,
-        "p50": 0.1617909999999938,
-        "p95": 0.2123749999999518,
+        "p50": 0.1709169999999176,
+        "p95": 0.23712499999999181,
         "byType": {
           "symbol": {
             "n": 3,
@@ -281,8 +407,8 @@
             "supported": 1,
             "unsupported": 0,
             "abstention": null,
-            "p50": 0.165916999999979,
-            "p95": 0.24145899999996345
+            "p50": 0.17462499999999181,
+            "p95": 0.22212500000000546
           },
           "behavior": {
             "n": 5,
@@ -291,8 +417,8 @@
             "supported": 0.6,
             "unsupported": 0.25,
             "abstention": null,
-            "p50": 0.17016699999999219,
-            "p95": 0.21670899999998028
+            "p50": 0.1783340000000635,
+            "p95": 0.2512090000000171
           },
           "absent": {
             "n": 2,
@@ -301,8 +427,8 @@
             "supported": null,
             "unsupported": null,
             "abstention": 1,
-            "p50": 0.14858300000003055,
-            "p95": 0.1649590000000103
+            "p50": 0.14874999999994998,
+            "p95": 0.16075000000000728
           }
         }
       },
@@ -310,31 +436,31 @@
         "n": 20,
         "recall5": 1,
         "hit1": 0.8125,
-        "supported": 0.5,
-        "unsupported": 0.5,
+        "supported": 0.8125,
+        "unsupported": 0.1875,
         "abstention": 1,
-        "p50": 0.15691699999996445,
-        "p95": 0.21537499999999454,
+        "p50": 0.1668329999999969,
+        "p95": 0.22520800000006602,
         "byType": {
           "symbol": {
             "n": 8,
             "recall5": 1,
             "hit1": 1,
-            "supported": 0.625,
-            "unsupported": 0.375,
+            "supported": 1,
+            "unsupported": 0,
             "abstention": null,
-            "p50": 0.1564170000000331,
-            "p95": 0.2205839999999739
+            "p50": 0.16408300000000509,
+            "p95": 0.21604100000001836
           },
           "behavior": {
             "n": 8,
             "recall5": 1,
             "hit1": 0.625,
-            "supported": 0.375,
-            "unsupported": 0.625,
+            "supported": 0.625,
+            "unsupported": 0.375,
             "abstention": null,
-            "p50": 0.16575000000000273,
-            "p95": 0.21537499999999454
+            "p50": 0.17729099999996834,
+            "p95": 0.24404199999992215
           },
           "absent": {
             "n": 4,
@@ -343,8 +469,50 @@
             "supported": null,
             "unsupported": null,
             "abstention": 1,
-            "p50": 0.138541000000032,
-            "p95": 0.16379200000000083
+            "p50": 0.14112499999998818,
+            "p95": 0.1978750000000673
+          }
+        }
+      },
+      "fresh": {
+        "n": 22,
+        "recall5": 1,
+        "hit1": 0.8333333333333334,
+        "supported": 0.6666666666666666,
+        "unsupported": 0.4,
+        "abstention": 0.5,
+        "p50": 0.18733300000008057,
+        "p95": 0.2544589999999971,
+        "byType": {
+          "symbol": {
+            "n": 10,
+            "recall5": 1,
+            "hit1": 1,
+            "supported": 0.7,
+            "unsupported": 0.3,
+            "abstention": null,
+            "p50": 0.19141700000000128,
+            "p95": 0.26445799999999053
+          },
+          "behavior": {
+            "n": 8,
+            "recall5": 1,
+            "hit1": 0.625,
+            "supported": 0.625,
+            "unsupported": 0.375,
+            "abstention": null,
+            "p50": 0.19083399999999529,
+            "p95": 0.2175409999999829
+          },
+          "absent": {
+            "n": 4,
+            "recall5": null,
+            "hit1": null,
+            "supported": null,
+            "unsupported": 1,
+            "abstention": 0.5,
+            "p50": 0.1652080000000069,
+            "p95": 0.19074999999998
           }
         }
       }
@@ -1037,15 +1205,15 @@
       "answers": [
         {
           "symbol": "sliding_window",
-          "start": 830,
-          "end": 830,
-          "text": "Return a sliding window of width n over iterable.",
+          "start": 835,
+          "end": 835,
+          "text": "If iterable has fewer than n items, then nothing is yielded.",
           "path": "more_itertools/recipes.py"
         }
       ],
       "recall": 1,
-      "complete": false,
-      "allSupported": false
+      "complete": true,
+      "allSupported": true
     },
     {
       "question": "Which exception does filter_except propagate from the validator?",
@@ -1095,15 +1263,15 @@
       "answers": [
         {
           "symbol": "filter_except",
-          "start": 3585,
-          "end": 3586,
-          "text": "Yield the items from iterable for which the validator function does not raise one of the specified exceptions.",
+          "start": 3596,
+          "end": 3597,
+          "text": "If an exception other than one given by exceptions is raised by validator, it is raised like normal.",
           "path": "more_itertools/more.py"
         }
       ],
       "recall": 1,
-      "complete": false,
-      "allSupported": false
+      "complete": true,
+      "allSupported": true
     },
     {
       "question": "How can interleave_evenly accept inputs without a known length?",
@@ -1333,9 +1501,9 @@
       "answers": [
         {
           "symbol": "flatten",
-          "start": 282,
-          "end": 282,
-          "text": "See also collapse, which can flatten multiple levels of nesting.",
+          "start": 277,
+          "end": 277,
+          "text": "Return an iterator flattening one level of nesting in a list of lists.",
           "path": "more_itertools/recipes.py"
         },
         {
@@ -1347,8 +1515,8 @@
         }
       ],
       "recall": 1,
-      "complete": false,
-      "allSupported": false
+      "complete": true,
+      "allSupported": true
     },
     {
       "question": "How can I remove only serial duplicates and preserve order?",
@@ -1456,15 +1624,15 @@
       "answers": [
         {
           "symbol": "flatten",
-          "start": 282,
-          "end": 282,
-          "text": "See also collapse, which can flatten multiple levels of nesting.",
+          "start": 277,
+          "end": 277,
+          "text": "Return an iterator flattening one level of nesting in a list of lists.",
           "path": "more_itertools/recipes.py"
         }
       ],
       "recall": 1,
-      "complete": false,
-      "allSupported": false
+      "complete": true,
+      "allSupported": true
     },
     {
       "question": "Which utility divides input into parts while maintaining order?",
@@ -1571,16 +1739,16 @@
       ],
       "answers": [
         {
-          "symbol": "bucket._get_values",
-          "start": 1045,
-          "end": 1047,
-          "text": "Helper to yield items from the parent iterator that match value. Items that don't match are stored in the local cache as they are encountered.",
-          "path": "more_itertools/more.py"
+          "symbol": "first_true",
+          "start": 595,
+          "end": 595,
+          "text": "Returns the first true value in the iterable.",
+          "path": "more_itertools/recipes.py"
         }
       ],
       "recall": 1,
-      "complete": false,
-      "allSupported": false
+      "complete": true,
+      "allSupported": true
     },
     {
       "question": "How can I generate distinct permutations without generating duplicates and throwing them away?",
@@ -1630,15 +1798,15 @@
       "answers": [
         {
           "symbol": "distinct_permutations",
-          "start": 671,
-          "end": 675,
-          "text": "Duplicate permutations arise when there are duplicated elements in the input iterable. The number of items returned is n! / (x_1! * x_2! * ... * x_n!), where n is the total number of items input, and each x_i is the count of a distinct item in the input sequence.",
+          "start": 667,
+          "end": 669,
+          "text": "Equivalent to yielding from set(permutations(iterable)), except duplicates are not generated and thrown away. For larger input sequences this is much more efficient.",
           "path": "more_itertools/more.py"
         }
       ],
       "recall": 1,
-      "complete": false,
-      "allSupported": false
+      "complete": true,
+      "allSupported": true
     },
     {
       "question": "How do I break a stream into lists whose lengths differ by at most one item?",
@@ -1973,6 +2141,1219 @@
           "path": "more_itertools/more.py",
           "start": 422,
           "end": 432
+        }
+      ],
+      "answers": [],
+      "recall": null,
+      "complete": false,
+      "allSupported": true
+    },
+    {
+      "question": "If take runs out before filling the requested count, what comes back?",
+      "type": "symbol",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "take",
+          "start": 104,
+          "end": 105,
+          "path": "more_itertools/recipes.py"
+        }
+      ],
+      "mode": "bm25",
+      "hits": [
+        {
+          "symbol": "time_limited",
+          "path": "more_itertools/more.py",
+          "start": 3363,
+          "end": 3389
+        },
+        {
+          "symbol": "seekable",
+          "path": "more_itertools/more.py",
+          "start": 2787,
+          "end": 2887
+        },
+        {
+          "symbol": "spy",
+          "path": "more_itertools/more.py",
+          "start": 1084,
+          "end": 1124
+        },
+        {
+          "symbol": "_zip_equal",
+          "path": "more_itertools/recipes.py",
+          "start": 360,
+          "end": 373
+        },
+        {
+          "symbol": "side_effect",
+          "path": "more_itertools/more.py",
+          "start": 1283,
+          "end": 1341
+        }
+      ],
+      "answers": [],
+      "recall": 0,
+      "complete": false,
+      "allSupported": true
+    },
+    {
+      "question": "What does split_into do with trailing items when the requested sizes add up to less than the input length?",
+      "type": "symbol",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "split_into",
+          "start": 1547,
+          "end": 1548,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "bm25",
+      "hits": [
+        {
+          "symbol": "split_into",
+          "path": "more_itertools/more.py",
+          "start": 1540,
+          "end": 1582
+        },
+        {
+          "symbol": "distinct_permutations",
+          "path": "more_itertools/more.py",
+          "start": 661,
+          "end": 808
+        },
+        {
+          "symbol": "spy",
+          "path": "more_itertools/more.py",
+          "start": 1084,
+          "end": 1124
+        },
+        {
+          "symbol": "replace",
+          "path": "more_itertools/more.py",
+          "start": 3201,
+          "end": 3259
+        },
+        {
+          "symbol": "split_when",
+          "path": "more_itertools/more.py",
+          "start": 1495,
+          "end": 1537
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "split_into",
+          "start": 1547,
+          "end": 1548,
+          "text": "If the sum of sizes is smaller than the length of iterable, then the remaining items of iterable will not be returned.",
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "recall": 1,
+      "complete": true,
+      "allSupported": true
+    },
+    {
+      "question": "How does bucket behave if I ask for a key that has no members and omit the validator?",
+      "type": "symbol",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "bucket",
+          "start": 1007,
+          "end": 1010,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "bm25",
+      "hits": [
+        {
+          "symbol": "bucket",
+          "path": "more_itertools/more.py",
+          "start": 988,
+          "end": 1023
+        },
+        {
+          "symbol": "bucket.__init__",
+          "path": "more_itertools/more.py",
+          "start": 1024,
+          "end": 1028
+        },
+        {
+          "symbol": "bucket.__iter__",
+          "path": "more_itertools/more.py",
+          "start": 1069,
+          "end": 1075
+        },
+        {
+          "symbol": "bucket.__getitem__",
+          "path": "more_itertools/more.py",
+          "start": 1077,
+          "end": 1081
+        },
+        {
+          "symbol": "bucket.__contains__",
+          "path": "more_itertools/more.py",
+          "start": 1030,
+          "end": 1041
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "bucket",
+          "start": 1007,
+          "end": 1010,
+          "text": "By default, attempting to select a bucket to which no items belong  will exhaust the iterable and cache all values. If you specify a validator function, selected buckets will instead be checked against it.",
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "recall": 1,
+      "complete": true,
+      "allSupported": true
+    },
+    {
+      "question": "What happens to the callback's return value in side_effect?",
+      "type": "symbol",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "side_effect",
+          "start": 1287,
+          "end": 1288,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "bm25",
+      "hits": [
+        {
+          "symbol": "side_effect",
+          "path": "more_itertools/more.py",
+          "start": 1283,
+          "end": 1341
+        },
+        {
+          "symbol": "callback_iter",
+          "path": "more_itertools/more.py",
+          "start": 3839,
+          "end": 3889
+        },
+        {
+          "symbol": "callback_iter.__exit__",
+          "path": "more_itertools/more.py",
+          "start": 3905,
+          "end": 3907
+        },
+        {
+          "symbol": "callback_iter.__init__",
+          "path": "more_itertools/more.py",
+          "start": 3890,
+          "end": 3900
+        },
+        {
+          "symbol": "grouper",
+          "path": "more_itertools/recipes.py",
+          "start": 376,
+          "end": 413
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "side_effect",
+          "start": 1287,
+          "end": 1288,
+          "text": "func must be a function that takes a single argument. Its return value will be discarded.",
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "recall": 1,
+      "complete": true,
+      "allSupported": true
+    },
+    {
+      "question": "What exception does sort_together raise if strict mode sees unequal lengths?",
+      "type": "symbol",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "sort_together",
+          "start": 1834,
+          "end": 1836,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "bm25",
+      "hits": [
+        {
+          "symbol": "sort_together",
+          "path": "more_itertools/more.py",
+          "start": 1793,
+          "end": 1863
+        },
+        {
+          "symbol": "zip_equal",
+          "path": "more_itertools/more.py",
+          "start": 1723,
+          "end": 1751
+        },
+        {
+          "symbol": "chunked",
+          "path": "more_itertools/more.py",
+          "start": 162,
+          "end": 194
+        },
+        {
+          "symbol": "grouper",
+          "path": "more_itertools/recipes.py",
+          "start": 376,
+          "end": 413
+        },
+        {
+          "symbol": "_batched",
+          "path": "more_itertools/recipes.py",
+          "start": 940,
+          "end": 957
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "sort_together",
+          "start": 1834,
+          "end": 1836,
+          "text": "If the strict keyword argument is True, then UnequalIterablesError will be raised if any of the iterables have different lengths.",
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "recall": 1,
+      "complete": true,
+      "allSupported": true
+    },
+    {
+      "question": "What causes is_sorted to reject neighboring equal items?",
+      "type": "symbol",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "is_sorted",
+          "start": 3814,
+          "end": 3815,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "bm25",
+      "hits": [
+        {
+          "symbol": "is_sorted",
+          "path": "more_itertools/more.py",
+          "start": 3804,
+          "end": 3832
+        },
+        {
+          "symbol": "sort_together",
+          "path": "more_itertools/more.py",
+          "start": 1793,
+          "end": 1863
+        },
+        {
+          "symbol": "distinct_permutations",
+          "path": "more_itertools/more.py",
+          "start": 661,
+          "end": 808
+        },
+        {
+          "symbol": "all_equal",
+          "path": "more_itertools/recipes.py",
+          "start": 203,
+          "end": 226
+        },
+        {
+          "symbol": "map_reduce",
+          "path": "more_itertools/more.py",
+          "start": 3091,
+          "end": 3155
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "is_sorted",
+          "start": 3814,
+          "end": 3815,
+          "text": "If strict, tests for strict sorting, that is, returns False if equal elements are found.",
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "recall": 1,
+      "complete": true,
+      "allSupported": true
+    },
+    {
+      "question": "Which direction do circular_shifts rotate for negative steps?",
+      "type": "symbol",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "circular_shifts",
+          "start": 3001,
+          "end": 3002,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "bm25",
+      "hits": [
+        {
+          "symbol": "circular_shifts",
+          "path": "more_itertools/more.py",
+          "start": 2995,
+          "end": 3022
+        },
+        {
+          "symbol": "islice_extended",
+          "path": "more_itertools/more.py",
+          "start": 2492,
+          "end": 2517
+        },
+        {
+          "symbol": "_islice_helper",
+          "path": "more_itertools/more.py",
+          "start": 2538,
+          "end": 2631
+        },
+        {
+          "symbol": "numeric_range",
+          "path": "more_itertools/more.py",
+          "start": 2103,
+          "end": 2156
+        },
+        {
+          "symbol": "peekable._get_slice",
+          "path": "more_itertools/more.py",
+          "start": 396,
+          "end": 420
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "circular_shifts",
+          "start": 3001,
+          "end": 3002,
+          "text": "Set steps to the number of places to rotate to the left (or to the right if negative).  Defaults to 1.",
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "recall": 1,
+      "complete": true,
+      "allSupported": true
+    },
+    {
+      "question": "What happens in grouper if incomplete is set to ignore?",
+      "type": "symbol",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "grouper",
+          "start": 391,
+          "end": 391,
+          "path": "more_itertools/recipes.py"
+        }
+      ],
+      "mode": "bm25",
+      "hits": [
+        {
+          "symbol": "grouper",
+          "path": "more_itertools/recipes.py",
+          "start": 376,
+          "end": 413
+        },
+        {
+          "symbol": "chunked",
+          "path": "more_itertools/more.py",
+          "start": 162,
+          "end": 194
+        },
+        {
+          "symbol": "_batched",
+          "path": "more_itertools/recipes.py",
+          "start": 940,
+          "end": 957
+        },
+        {
+          "symbol": "one",
+          "path": "more_itertools/more.py",
+          "start": 513,
+          "end": 577
+        },
+        {
+          "symbol": "groupby_transform",
+          "path": "more_itertools/more.py",
+          "start": 2058,
+          "end": 2100
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "grouper",
+          "start": 382,
+          "end": 383,
+          "text": "The keyword arguments incomplete and fillvalue control what happens for iterables whose length is not a multiple of n.",
+          "path": "more_itertools/recipes.py"
+        }
+      ],
+      "recall": 1,
+      "complete": false,
+      "allSupported": false
+    },
+    {
+      "question": "Why can map_reduce need significant storage before producing a summary?",
+      "type": "symbol",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "map_reduce",
+          "start": 3134,
+          "end": 3135,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "bm25",
+      "hits": [
+        {
+          "symbol": "map_reduce",
+          "path": "more_itertools/more.py",
+          "start": 3091,
+          "end": 3155
+        },
+        {
+          "symbol": "distribute",
+          "path": "more_itertools/more.py",
+          "start": 1658,
+          "end": 1692
+        },
+        {
+          "symbol": "windowed_complete",
+          "path": "more_itertools/more.py",
+          "start": 3966,
+          "end": 4003
+        },
+        {
+          "symbol": "always_reversible",
+          "path": "more_itertools/more.py",
+          "start": 2634,
+          "end": 2649
+        },
+        {
+          "symbol": "unzip",
+          "path": "more_itertools/more.py",
+          "start": 1866,
+          "end": 1912
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "map_reduce",
+          "start": 3134,
+          "end": 3135,
+          "text": "Note that all items in the iterable are gathered into a list before the summarization step, which may require significant storage.",
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "recall": 1,
+      "complete": true,
+      "allSupported": true
+    },
+    {
+      "question": "How do iequals and all_equal differ in what they compare?",
+      "type": "symbol",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "iequals",
+          "start": 3525,
+          "end": 3526,
+          "path": "more_itertools/more.py"
+        },
+        {
+          "symbol": "all_equal",
+          "start": 205,
+          "end": 205,
+          "path": "more_itertools/recipes.py"
+        }
+      ],
+      "mode": "bm25",
+      "hits": [
+        {
+          "symbol": "iequals",
+          "path": "more_itertools/more.py",
+          "start": 3524,
+          "end": 3541
+        },
+        {
+          "symbol": "all_equal",
+          "path": "more_itertools/recipes.py",
+          "start": 203,
+          "end": 226
+        },
+        {
+          "symbol": "is_sorted",
+          "path": "more_itertools/more.py",
+          "start": 3804,
+          "end": 3832
+        },
+        {
+          "symbol": "longest_common_prefix",
+          "path": "more_itertools/more.py",
+          "start": 2421,
+          "end": 2428
+        },
+        {
+          "symbol": "zip_equal",
+          "path": "more_itertools/more.py",
+          "start": 1723,
+          "end": 1751
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "iequals",
+          "start": 3528,
+          "end": 3529,
+          "text": "The function is useful for comparing iterables of different data types or iterables that do not support equality checks.",
+          "path": "more_itertools/more.py"
+        },
+        {
+          "symbol": "all_equal",
+          "start": 205,
+          "end": 205,
+          "text": "Returns True if all the elements are equal to each other.",
+          "path": "more_itertools/recipes.py"
+        }
+      ],
+      "recall": 1,
+      "complete": false,
+      "allSupported": false
+    },
+    {
+      "question": "How can I insert a filler element after every n original items?",
+      "type": "behavior",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "intersperse",
+          "start": 812,
+          "end": 813,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "bm25",
+      "hits": [
+        {
+          "symbol": "intersperse",
+          "path": "more_itertools/more.py",
+          "start": 811,
+          "end": 834
+        },
+        {
+          "symbol": "peekable",
+          "path": "more_itertools/more.py",
+          "start": 270,
+          "end": 328
+        },
+        {
+          "symbol": "windowed",
+          "path": "more_itertools/more.py",
+          "start": 870,
+          "end": 925
+        },
+        {
+          "symbol": "filter_map",
+          "path": "more_itertools/more.py",
+          "start": 4866,
+          "end": 4877
+        },
+        {
+          "symbol": "_pairwise",
+          "path": "more_itertools/recipes.py",
+          "start": 315,
+          "end": 326
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "intersperse",
+          "start": 812,
+          "end": 813,
+          "text": "Intersperse filler element e among the items in iterable, leaving n items between each filler element.",
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "recall": 1,
+      "complete": true,
+      "allSupported": true
+    },
+    {
+      "question": "Which helper generates every possible subset of my input?",
+      "type": "behavior",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "powerset",
+          "start": 463,
+          "end": 463,
+          "path": "more_itertools/recipes.py"
+        }
+      ],
+      "mode": "bm25",
+      "hits": [
+        {
+          "symbol": "powerset",
+          "path": "more_itertools/recipes.py",
+          "start": 462,
+          "end": 480
+        },
+        {
+          "symbol": "powerset_of_sets",
+          "path": "more_itertools/more.py",
+          "start": 4880,
+          "end": 4893
+        },
+        {
+          "symbol": "partial_product",
+          "path": "more_itertools/more.py",
+          "start": 4771,
+          "end": 4793
+        },
+        {
+          "symbol": "set_partitions",
+          "path": "more_itertools/more.py",
+          "start": 3282,
+          "end": 3360
+        },
+        {
+          "symbol": "filter_map",
+          "path": "more_itertools/more.py",
+          "start": 4866,
+          "end": 4877
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "powerset",
+          "start": 463,
+          "end": 463,
+          "text": "Yields all possible subsets of the iterable.",
+          "path": "more_itertools/recipes.py"
+        }
+      ],
+      "recall": 1,
+      "complete": true,
+      "allSupported": true
+    },
+    {
+      "question": "How do I yield the indexes of items satisfying a predicate?",
+      "type": "behavior",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "locate",
+          "start": 2374,
+          "end": 2375,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "bm25",
+      "hits": [
+        {
+          "symbol": "substrings_indexes",
+          "path": "more_itertools/more.py",
+          "start": 954,
+          "end": 985
+        },
+        {
+          "symbol": "locate",
+          "path": "more_itertools/more.py",
+          "start": 2373,
+          "end": 2418
+        },
+        {
+          "symbol": "exactly_n",
+          "path": "more_itertools/more.py",
+          "start": 2977,
+          "end": 2992
+        },
+        {
+          "symbol": "takewhile_inclusive",
+          "path": "more_itertools/more.py",
+          "start": 4796,
+          "end": 4807
+        },
+        {
+          "symbol": "adjacent",
+          "path": "more_itertools/more.py",
+          "start": 2019,
+          "end": 2055
+        }
+      ],
+      "answers": [],
+      "recall": 1,
+      "complete": false,
+      "allSupported": true
+    },
+    {
+      "question": "How can I repeat each element a fixed number of times before moving on?",
+      "type": "behavior",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "repeat_each",
+          "start": 1631,
+          "end": 1631,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "bm25",
+      "hits": [
+        {
+          "symbol": "repeat_each",
+          "path": "more_itertools/more.py",
+          "start": 1630,
+          "end": 1636
+        },
+        {
+          "symbol": "count_cycle",
+          "path": "more_itertools/more.py",
+          "start": 2320,
+          "end": 2333
+        },
+        {
+          "symbol": "time_limited",
+          "path": "more_itertools/more.py",
+          "start": 3363,
+          "end": 3389
+        },
+        {
+          "symbol": "ncycles",
+          "path": "more_itertools/recipes.py",
+          "start": 256,
+          "end": 263
+        },
+        {
+          "symbol": "split_before",
+          "path": "more_itertools/more.py",
+          "start": 1422,
+          "end": 1454
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "repeat_each",
+          "start": 1631,
+          "end": 1631,
+          "text": "Repeat each element in iterable n times.",
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "recall": 1,
+      "complete": true,
+      "allSupported": true
+    },
+    {
+      "question": "How can I keep the delimiting items when splitting wherever a predicate matches?",
+      "type": "behavior",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "split_at",
+          "start": 1394,
+          "end": 1395,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "bm25",
+      "hits": [
+        {
+          "symbol": "split_at",
+          "path": "more_itertools/more.py",
+          "start": 1378,
+          "end": 1419
+        },
+        {
+          "symbol": "replace",
+          "path": "more_itertools/more.py",
+          "start": 3201,
+          "end": 3259
+        },
+        {
+          "symbol": "countable",
+          "path": "more_itertools/more.py",
+          "start": 4345,
+          "end": 4362
+        },
+        {
+          "symbol": "repeat_last",
+          "path": "more_itertools/more.py",
+          "start": 1639,
+          "end": 1655
+        },
+        {
+          "symbol": "exactly_n",
+          "path": "more_itertools/more.py",
+          "start": 2977,
+          "end": 2992
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "split_at",
+          "start": 1394,
+          "end": 1395,
+          "text": "By default, the delimiting items are not included in the output. To include them, set keep_separator to True.",
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "recall": 1,
+      "complete": true,
+      "allSupported": true
+    },
+    {
+      "question": "What does the sliding window helper with a fillvalue do when the window exceeds the length of the input?",
+      "type": "behavior",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "windowed",
+          "start": 877,
+          "end": 878,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "bm25",
+      "hits": [
+        {
+          "symbol": "windowed",
+          "path": "more_itertools/more.py",
+          "start": 870,
+          "end": 925
+        },
+        {
+          "symbol": "sliding_window",
+          "path": "more_itertools/recipes.py",
+          "start": 829,
+          "end": 851
+        },
+        {
+          "symbol": "_sliding_window_deque",
+          "path": "more_itertools/recipes.py",
+          "start": 820,
+          "end": 826
+        },
+        {
+          "symbol": "_sliding_window_islice",
+          "path": "more_itertools/recipes.py",
+          "start": 812,
+          "end": 817
+        },
+        {
+          "symbol": "convolve",
+          "path": "more_itertools/recipes.py",
+          "start": 741,
+          "end": 760
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "windowed",
+          "start": 871,
+          "end": 871,
+          "text": "Return a sliding window of width n over the given iterable.",
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "recall": 1,
+      "complete": false,
+      "allSupported": false
+    },
+    {
+      "question": "Which extended slicing helper supports a negative start, stop and step?",
+      "type": "behavior",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "islice_extended",
+          "start": 2493,
+          "end": 2494,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "bm25",
+      "hits": [
+        {
+          "symbol": "islice_extended",
+          "path": "more_itertools/more.py",
+          "start": 2492,
+          "end": 2517
+        },
+        {
+          "symbol": "_islice_helper",
+          "path": "more_itertools/more.py",
+          "start": 2538,
+          "end": 2631
+        },
+        {
+          "symbol": "numeric_range",
+          "path": "more_itertools/more.py",
+          "start": 2103,
+          "end": 2156
+        },
+        {
+          "symbol": "peekable._get_slice",
+          "path": "more_itertools/more.py",
+          "start": 396,
+          "end": 420
+        },
+        {
+          "symbol": "numeric_range._len",
+          "path": "more_itertools/more.py",
+          "start": 2259,
+          "end": 2273
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "islice_extended",
+          "start": 2493,
+          "end": 2494,
+          "text": "An extension of itertools.islice that supports negative values for stop, start, and step.",
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "recall": 1,
+      "complete": true,
+      "allSupported": true
+    },
+    {
+      "question": "Which utility returns the nth item, falling back to the last available item?",
+      "type": "behavior",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "nth_or_last",
+          "start": 254,
+          "end": 255,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "bm25",
+      "hits": [
+        {
+          "symbol": "nth_or_last",
+          "path": "more_itertools/more.py",
+          "start": 253,
+          "end": 267
+        },
+        {
+          "symbol": "nth",
+          "path": "more_itertools/recipes.py",
+          "start": 190,
+          "end": 200
+        },
+        {
+          "symbol": "seekable",
+          "path": "more_itertools/more.py",
+          "start": 2787,
+          "end": 2887
+        },
+        {
+          "symbol": "consecutive_groups",
+          "path": "more_itertools/more.py",
+          "start": 2652,
+          "end": 2697
+        },
+        {
+          "symbol": "nth_combination",
+          "path": "more_itertools/recipes.py",
+          "start": 684,
+          "end": 723
+        }
+      ],
+      "answers": [],
+      "recall": 1,
+      "complete": false,
+      "allSupported": true
+    },
+    {
+      "question": "What production memory budget does our team allocate to bucket caches?",
+      "type": "absent",
+      "split": "fresh",
+      "gold": [],
+      "mode": "bm25",
+      "hits": [
+        {
+          "symbol": "bucket",
+          "path": "more_itertools/more.py",
+          "start": 988,
+          "end": 1023
+        },
+        {
+          "symbol": "bucket.__iter__",
+          "path": "more_itertools/more.py",
+          "start": 1069,
+          "end": 1075
+        },
+        {
+          "symbol": "bucket.__init__",
+          "path": "more_itertools/more.py",
+          "start": 1024,
+          "end": 1028
+        },
+        {
+          "symbol": "bucket.__contains__",
+          "path": "more_itertools/more.py",
+          "start": 1030,
+          "end": 1041
+        },
+        {
+          "symbol": "bucket._get_values",
+          "path": "more_itertools/more.py",
+          "start": 1043,
+          "end": 1067
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "bucket",
+          "start": 1004,
+          "end": 1005,
+          "text": "The original iterable will be advanced and its items will be cached until they are used by the child iterables. This may require significant storage.",
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "recall": null,
+      "complete": false,
+      "allSupported": false
+    },
+    {
+      "question": "Which release engineer approved the new sorting behavior?",
+      "type": "absent",
+      "split": "fresh",
+      "gold": [],
+      "mode": "bm25",
+      "hits": [
+        {
+          "symbol": "pad_none",
+          "path": "more_itertools/recipes.py",
+          "start": 239,
+          "end": 250
+        },
+        {
+          "symbol": "unique",
+          "path": "more_itertools/recipes.py",
+          "start": 543,
+          "end": 559
+        },
+        {
+          "symbol": "sort_together",
+          "path": "more_itertools/more.py",
+          "start": 1793,
+          "end": 1863
+        },
+        {
+          "symbol": "interleave",
+          "path": "more_itertools/more.py",
+          "start": 1127,
+          "end": 1138
+        },
+        {
+          "symbol": "interleave_longest",
+          "path": "more_itertools/more.py",
+          "start": 1141,
+          "end": 1154
+        }
+      ],
+      "answers": [],
+      "recall": null,
+      "complete": false,
+      "allSupported": true
+    },
+    {
+      "question": "How many downloads did the Python package receive last month?",
+      "type": "absent",
+      "split": "fresh",
+      "gold": [],
+      "mode": "bm25",
+      "hits": [
+        {
+          "symbol": "_batched",
+          "path": "more_itertools/recipes.py",
+          "start": 940,
+          "end": 957
+        },
+        {
+          "symbol": "last",
+          "path": "more_itertools/more.py",
+          "start": 224,
+          "end": 250
+        },
+        {
+          "symbol": "unique_to_each",
+          "path": "more_itertools/more.py",
+          "start": 837,
+          "end": 867
+        },
+        {
+          "symbol": "one",
+          "path": "more_itertools/more.py",
+          "start": 513,
+          "end": 577
+        },
+        {
+          "symbol": "_pairwise",
+          "path": "more_itertools/recipes.py",
+          "start": 315,
+          "end": 326
+        }
+      ],
+      "answers": [],
+      "recall": null,
+      "complete": false,
+      "allSupported": true
+    },
+    {
+      "question": "What latency guarantee do paying customers get for subset generation?",
+      "type": "absent",
+      "split": "fresh",
+      "gold": [],
+      "mode": "bm25",
+      "hits": [
+        {
+          "symbol": "powerset_of_sets",
+          "path": "more_itertools/more.py",
+          "start": 4880,
+          "end": 4893
+        },
+        {
+          "symbol": "powerset",
+          "path": "more_itertools/recipes.py",
+          "start": 462,
+          "end": 480
+        },
+        {
+          "symbol": "partial_product",
+          "path": "more_itertools/more.py",
+          "start": 4771,
+          "end": 4793
+        },
+        {
+          "symbol": "numeric_range._get_by_index",
+          "path": "more_itertools/more.py",
+          "start": 2312,
+          "end": 2317
+        },
+        {
+          "symbol": "bucket._get_values",
+          "path": "more_itertools/more.py",
+          "start": 1043,
+          "end": 1067
         }
       ],
       "answers": [],
@@ -2712,15 +4093,15 @@
       "answers": [
         {
           "symbol": "filter_except",
-          "start": 3585,
-          "end": 3586,
-          "text": "Yield the items from iterable for which the validator function does not raise one of the specified exceptions.",
+          "start": 3596,
+          "end": 3597,
+          "text": "If an exception other than one given by exceptions is raised by validator, it is raised like normal.",
           "path": "more_itertools/more.py"
         }
       ],
       "recall": 1,
-      "complete": false,
-      "allSupported": false
+      "complete": true,
+      "allSupported": true
     },
     {
       "question": "How can interleave_evenly accept inputs without a known length?",
@@ -2942,9 +4323,9 @@
       "answers": [
         {
           "symbol": "flatten",
-          "start": 282,
-          "end": 282,
-          "text": "See also collapse, which can flatten multiple levels of nesting.",
+          "start": 277,
+          "end": 277,
+          "text": "Return an iterator flattening one level of nesting in a list of lists.",
           "path": "more_itertools/recipes.py"
         },
         {
@@ -2956,8 +4337,8 @@
         }
       ],
       "recall": 1,
-      "complete": false,
-      "allSupported": false
+      "complete": true,
+      "allSupported": true
     },
     {
       "question": "How can I remove only serial duplicates and preserve order?",
@@ -3057,15 +4438,15 @@
       "answers": [
         {
           "symbol": "flatten",
-          "start": 282,
-          "end": 282,
-          "text": "See also collapse, which can flatten multiple levels of nesting.",
+          "start": 277,
+          "end": 277,
+          "text": "Return an iterator flattening one level of nesting in a list of lists.",
           "path": "more_itertools/recipes.py"
         }
       ],
       "recall": 1,
-      "complete": false,
-      "allSupported": false
+      "complete": true,
+      "allSupported": true
     },
     {
       "question": "Which utility divides input into parts while maintaining order?",
@@ -3564,6 +4945,1211 @@
           "path": "more_itertools/more.py",
           "start": 584,
           "end": 658
+        }
+      ],
+      "answers": [],
+      "recall": null,
+      "complete": false,
+      "allSupported": true
+    },
+    {
+      "question": "If take runs out before filling the requested count, what comes back?",
+      "type": "symbol",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "take",
+          "start": 104,
+          "end": 105,
+          "path": "more_itertools/recipes.py"
+        }
+      ],
+      "mode": "vector",
+      "hits": [
+        {
+          "symbol": "take",
+          "path": "more_itertools/recipes.py",
+          "start": 98,
+          "end": 111
+        },
+        {
+          "symbol": "spy",
+          "path": "more_itertools/more.py",
+          "start": 1084,
+          "end": 1124
+        },
+        {
+          "symbol": "time_limited",
+          "path": "more_itertools/more.py",
+          "start": 3363,
+          "end": 3389
+        },
+        {
+          "symbol": "split_into",
+          "path": "more_itertools/more.py",
+          "start": 1540,
+          "end": 1582
+        },
+        {
+          "symbol": "side_effect",
+          "path": "more_itertools/more.py",
+          "start": 1283,
+          "end": 1341
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "take",
+          "start": 99,
+          "end": 99,
+          "text": "Return first n items of the iterable as a list.",
+          "path": "more_itertools/recipes.py"
+        }
+      ],
+      "recall": 1,
+      "complete": false,
+      "allSupported": false
+    },
+    {
+      "question": "What does split_into do with trailing items when the requested sizes add up to less than the input length?",
+      "type": "symbol",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "split_into",
+          "start": 1547,
+          "end": 1548,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "vector",
+      "hits": [
+        {
+          "symbol": "split_into",
+          "path": "more_itertools/more.py",
+          "start": 1540,
+          "end": 1582
+        },
+        {
+          "symbol": "distinct_permutations",
+          "path": "more_itertools/more.py",
+          "start": 661,
+          "end": 808
+        },
+        {
+          "symbol": "split_when",
+          "path": "more_itertools/more.py",
+          "start": 1495,
+          "end": 1537
+        },
+        {
+          "symbol": "split_before",
+          "path": "more_itertools/more.py",
+          "start": 1422,
+          "end": 1454
+        },
+        {
+          "symbol": "constrained_batches",
+          "path": "more_itertools/more.py",
+          "start": 4679,
+          "end": 4726
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "split_into",
+          "start": 1547,
+          "end": 1548,
+          "text": "If the sum of sizes is smaller than the length of iterable, then the remaining items of iterable will not be returned.",
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "recall": 1,
+      "complete": true,
+      "allSupported": true
+    },
+    {
+      "question": "How does bucket behave if I ask for a key that has no members and omit the validator?",
+      "type": "symbol",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "bucket",
+          "start": 1007,
+          "end": 1010,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "vector",
+      "hits": [
+        {
+          "symbol": "bucket",
+          "path": "more_itertools/more.py",
+          "start": 988,
+          "end": 1023
+        },
+        {
+          "symbol": "bucket.__contains__",
+          "path": "more_itertools/more.py",
+          "start": 1030,
+          "end": 1041
+        },
+        {
+          "symbol": "bucket._get_values",
+          "path": "more_itertools/more.py",
+          "start": 1043,
+          "end": 1067
+        },
+        {
+          "symbol": "bucket.__getitem__",
+          "path": "more_itertools/more.py",
+          "start": 1077,
+          "end": 1081
+        },
+        {
+          "symbol": "bucket.__iter__",
+          "path": "more_itertools/more.py",
+          "start": 1069,
+          "end": 1075
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "bucket",
+          "start": 1007,
+          "end": 1010,
+          "text": "By default, attempting to select a bucket to which no items belong  will exhaust the iterable and cache all values. If you specify a validator function, selected buckets will instead be checked against it.",
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "recall": 1,
+      "complete": true,
+      "allSupported": true
+    },
+    {
+      "question": "What happens to the callback's return value in side_effect?",
+      "type": "symbol",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "side_effect",
+          "start": 1287,
+          "end": 1288,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "vector",
+      "hits": [
+        {
+          "symbol": "callback_iter.__exit__",
+          "path": "more_itertools/more.py",
+          "start": 3905,
+          "end": 3907
+        },
+        {
+          "symbol": "callback_iter.__enter__",
+          "path": "more_itertools/more.py",
+          "start": 3902,
+          "end": 3903
+        },
+        {
+          "symbol": "callback_iter.done",
+          "path": "more_itertools/more.py",
+          "start": 3916,
+          "end": 3919
+        },
+        {
+          "symbol": "callback_iter.result",
+          "path": "more_itertools/more.py",
+          "start": 3922,
+          "end": 3926
+        },
+        {
+          "symbol": "callback_iter._reader",
+          "path": "more_itertools/more.py",
+          "start": 3928,
+          "end": 3963
+        }
+      ],
+      "answers": [],
+      "recall": 0,
+      "complete": false,
+      "allSupported": true
+    },
+    {
+      "question": "What exception does sort_together raise if strict mode sees unequal lengths?",
+      "type": "symbol",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "sort_together",
+          "start": 1834,
+          "end": 1836,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "vector",
+      "hits": [
+        {
+          "symbol": "grouper",
+          "path": "more_itertools/recipes.py",
+          "start": 376,
+          "end": 413
+        },
+        {
+          "symbol": "sort_together",
+          "path": "more_itertools/more.py",
+          "start": 1793,
+          "end": 1863
+        },
+        {
+          "symbol": "_batched",
+          "path": "more_itertools/recipes.py",
+          "start": 940,
+          "end": 957
+        },
+        {
+          "symbol": "chunked",
+          "path": "more_itertools/more.py",
+          "start": 162,
+          "end": 194
+        },
+        {
+          "symbol": "raise_",
+          "path": "more_itertools/more.py",
+          "start": 580,
+          "end": 581
+        }
+      ],
+      "answers": [],
+      "recall": 1,
+      "complete": false,
+      "allSupported": true
+    },
+    {
+      "question": "What causes is_sorted to reject neighboring equal items?",
+      "type": "symbol",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "is_sorted",
+          "start": 3814,
+          "end": 3815,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "vector",
+      "hits": [
+        {
+          "symbol": "is_sorted",
+          "path": "more_itertools/more.py",
+          "start": 3804,
+          "end": 3832
+        },
+        {
+          "symbol": "all_equal",
+          "path": "more_itertools/recipes.py",
+          "start": 203,
+          "end": 226
+        },
+        {
+          "symbol": "iequals",
+          "path": "more_itertools/more.py",
+          "start": 3524,
+          "end": 3541
+        },
+        {
+          "symbol": "sort_together",
+          "path": "more_itertools/more.py",
+          "start": 1793,
+          "end": 1863
+        },
+        {
+          "symbol": "zip_equal",
+          "path": "more_itertools/more.py",
+          "start": 1723,
+          "end": 1751
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "is_sorted",
+          "start": 3814,
+          "end": 3815,
+          "text": "If strict, tests for strict sorting, that is, returns False if equal elements are found.",
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "recall": 1,
+      "complete": true,
+      "allSupported": true
+    },
+    {
+      "question": "Which direction do circular_shifts rotate for negative steps?",
+      "type": "symbol",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "circular_shifts",
+          "start": 3001,
+          "end": 3002,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "vector",
+      "hits": [
+        {
+          "symbol": "circular_shifts",
+          "path": "more_itertools/more.py",
+          "start": 2995,
+          "end": 3022
+        },
+        {
+          "symbol": "_islice_helper",
+          "path": "more_itertools/more.py",
+          "start": 2538,
+          "end": 2631
+        },
+        {
+          "symbol": "numeric_range",
+          "path": "more_itertools/more.py",
+          "start": 2103,
+          "end": 2156
+        },
+        {
+          "symbol": "peekable._get_slice",
+          "path": "more_itertools/more.py",
+          "start": 396,
+          "end": 420
+        },
+        {
+          "symbol": "numeric_range._len",
+          "path": "more_itertools/more.py",
+          "start": 2259,
+          "end": 2273
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "circular_shifts",
+          "start": 3001,
+          "end": 3002,
+          "text": "Set steps to the number of places to rotate to the left (or to the right if negative).  Defaults to 1.",
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "recall": 1,
+      "complete": true,
+      "allSupported": true
+    },
+    {
+      "question": "What happens in grouper if incomplete is set to ignore?",
+      "type": "symbol",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "grouper",
+          "start": 391,
+          "end": 391,
+          "path": "more_itertools/recipes.py"
+        }
+      ],
+      "mode": "vector",
+      "hits": [
+        {
+          "symbol": "grouper",
+          "path": "more_itertools/recipes.py",
+          "start": 376,
+          "end": 413
+        },
+        {
+          "symbol": "_batched",
+          "path": "more_itertools/recipes.py",
+          "start": 940,
+          "end": 957
+        },
+        {
+          "symbol": "chunked",
+          "path": "more_itertools/more.py",
+          "start": 162,
+          "end": 194
+        },
+        {
+          "symbol": "UnequalIterablesError",
+          "path": "more_itertools/recipes.py",
+          "start": 341,
+          "end": 341
+        },
+        {
+          "symbol": "sort_together",
+          "path": "more_itertools/more.py",
+          "start": 1793,
+          "end": 1863
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "grouper",
+          "start": 382,
+          "end": 383,
+          "text": "The keyword arguments incomplete and fillvalue control what happens for iterables whose length is not a multiple of n.",
+          "path": "more_itertools/recipes.py"
+        }
+      ],
+      "recall": 1,
+      "complete": false,
+      "allSupported": false
+    },
+    {
+      "question": "Why can map_reduce need significant storage before producing a summary?",
+      "type": "symbol",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "map_reduce",
+          "start": 3134,
+          "end": 3135,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "vector",
+      "hits": [
+        {
+          "symbol": "map_reduce",
+          "path": "more_itertools/more.py",
+          "start": 3091,
+          "end": 3155
+        },
+        {
+          "symbol": "groupby_transform",
+          "path": "more_itertools/more.py",
+          "start": 2058,
+          "end": 2100
+        },
+        {
+          "symbol": "consecutive_groups",
+          "path": "more_itertools/more.py",
+          "start": 2652,
+          "end": 2697
+        },
+        {
+          "symbol": "distribute",
+          "path": "more_itertools/more.py",
+          "start": 1658,
+          "end": 1692
+        },
+        {
+          "symbol": "always_reversible",
+          "path": "more_itertools/more.py",
+          "start": 2634,
+          "end": 2649
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "map_reduce",
+          "start": 3134,
+          "end": 3135,
+          "text": "Note that all items in the iterable are gathered into a list before the summarization step, which may require significant storage.",
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "recall": 1,
+      "complete": true,
+      "allSupported": true
+    },
+    {
+      "question": "How do iequals and all_equal differ in what they compare?",
+      "type": "symbol",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "iequals",
+          "start": 3525,
+          "end": 3526,
+          "path": "more_itertools/more.py"
+        },
+        {
+          "symbol": "all_equal",
+          "start": 205,
+          "end": 205,
+          "path": "more_itertools/recipes.py"
+        }
+      ],
+      "mode": "vector",
+      "hits": [
+        {
+          "symbol": "iequals",
+          "path": "more_itertools/more.py",
+          "start": 3524,
+          "end": 3541
+        },
+        {
+          "symbol": "all_equal",
+          "path": "more_itertools/recipes.py",
+          "start": 203,
+          "end": 226
+        },
+        {
+          "symbol": "longest_common_prefix",
+          "path": "more_itertools/more.py",
+          "start": 2421,
+          "end": 2428
+        },
+        {
+          "symbol": "zip_equal",
+          "path": "more_itertools/more.py",
+          "start": 1723,
+          "end": 1751
+        },
+        {
+          "symbol": "is_sorted",
+          "path": "more_itertools/more.py",
+          "start": 3804,
+          "end": 3832
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "iequals",
+          "start": 3528,
+          "end": 3529,
+          "text": "The function is useful for comparing iterables of different data types or iterables that do not support equality checks.",
+          "path": "more_itertools/more.py"
+        },
+        {
+          "symbol": "all_equal",
+          "start": 205,
+          "end": 205,
+          "text": "Returns True if all the elements are equal to each other.",
+          "path": "more_itertools/recipes.py"
+        }
+      ],
+      "recall": 1,
+      "complete": false,
+      "allSupported": false
+    },
+    {
+      "question": "How can I insert a filler element after every n original items?",
+      "type": "behavior",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "intersperse",
+          "start": 812,
+          "end": 813,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "vector",
+      "hits": [
+        {
+          "symbol": "intersperse",
+          "path": "more_itertools/more.py",
+          "start": 811,
+          "end": 834
+        },
+        {
+          "symbol": "filter_map",
+          "path": "more_itertools/more.py",
+          "start": 4866,
+          "end": 4877
+        },
+        {
+          "symbol": "repeat_last",
+          "path": "more_itertools/more.py",
+          "start": 1639,
+          "end": 1655
+        },
+        {
+          "symbol": "doublestarmap",
+          "path": "more_itertools/more.py",
+          "start": 4965,
+          "end": 4980
+        },
+        {
+          "symbol": "count_cycle",
+          "path": "more_itertools/more.py",
+          "start": 2320,
+          "end": 2333
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "intersperse",
+          "start": 812,
+          "end": 813,
+          "text": "Intersperse filler element e among the items in iterable, leaving n items between each filler element.",
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "recall": 1,
+      "complete": true,
+      "allSupported": true
+    },
+    {
+      "question": "Which helper generates every possible subset of my input?",
+      "type": "behavior",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "powerset",
+          "start": 463,
+          "end": 463,
+          "path": "more_itertools/recipes.py"
+        }
+      ],
+      "mode": "vector",
+      "hits": [
+        {
+          "symbol": "powerset",
+          "path": "more_itertools/recipes.py",
+          "start": 462,
+          "end": 480
+        },
+        {
+          "symbol": "powerset_of_sets",
+          "path": "more_itertools/more.py",
+          "start": 4880,
+          "end": 4893
+        },
+        {
+          "symbol": "partitions",
+          "path": "more_itertools/more.py",
+          "start": 3262,
+          "end": 3279
+        },
+        {
+          "symbol": "set_partitions",
+          "path": "more_itertools/more.py",
+          "start": 3282,
+          "end": 3360
+        },
+        {
+          "symbol": "partial_product",
+          "path": "more_itertools/more.py",
+          "start": 4771,
+          "end": 4793
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "powerset",
+          "start": 463,
+          "end": 463,
+          "text": "Yields all possible subsets of the iterable.",
+          "path": "more_itertools/recipes.py"
+        }
+      ],
+      "recall": 1,
+      "complete": true,
+      "allSupported": true
+    },
+    {
+      "question": "How do I yield the indexes of items satisfying a predicate?",
+      "type": "behavior",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "locate",
+          "start": 2374,
+          "end": 2375,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "vector",
+      "hits": [
+        {
+          "symbol": "exactly_n",
+          "path": "more_itertools/more.py",
+          "start": 2977,
+          "end": 2992
+        },
+        {
+          "symbol": "takewhile_inclusive",
+          "path": "more_itertools/more.py",
+          "start": 4796,
+          "end": 4807
+        },
+        {
+          "symbol": "adjacent",
+          "path": "more_itertools/more.py",
+          "start": 2019,
+          "end": 2055
+        },
+        {
+          "symbol": "replace",
+          "path": "more_itertools/more.py",
+          "start": 3201,
+          "end": 3259
+        },
+        {
+          "symbol": "locate",
+          "path": "more_itertools/more.py",
+          "start": 2373,
+          "end": 2418
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "adjacent",
+          "start": 2020,
+          "end": 2022,
+          "text": "Return an iterable over (bool, item) tuples where the item is drawn from iterable and the bool indicates whether that item satisfies the predicate or is adjacent to an item that does.",
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "recall": 1,
+      "complete": false,
+      "allSupported": false
+    },
+    {
+      "question": "How can I repeat each element a fixed number of times before moving on?",
+      "type": "behavior",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "repeat_each",
+          "start": 1631,
+          "end": 1631,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "vector",
+      "hits": [
+        {
+          "symbol": "repeat_each",
+          "path": "more_itertools/more.py",
+          "start": 1630,
+          "end": 1636
+        },
+        {
+          "symbol": "ncycles",
+          "path": "more_itertools/recipes.py",
+          "start": 256,
+          "end": 263
+        },
+        {
+          "symbol": "count_cycle",
+          "path": "more_itertools/more.py",
+          "start": 2320,
+          "end": 2333
+        },
+        {
+          "symbol": "repeatfunc",
+          "path": "more_itertools/recipes.py",
+          "start": 288,
+          "end": 312
+        },
+        {
+          "symbol": "pad_none",
+          "path": "more_itertools/recipes.py",
+          "start": 239,
+          "end": 250
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "repeat_each",
+          "start": 1631,
+          "end": 1631,
+          "text": "Repeat each element in iterable n times.",
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "recall": 1,
+      "complete": true,
+      "allSupported": true
+    },
+    {
+      "question": "How can I keep the delimiting items when splitting wherever a predicate matches?",
+      "type": "behavior",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "split_at",
+          "start": 1394,
+          "end": 1395,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "vector",
+      "hits": [
+        {
+          "symbol": "exactly_n",
+          "path": "more_itertools/more.py",
+          "start": 2977,
+          "end": 2992
+        },
+        {
+          "symbol": "countable",
+          "path": "more_itertools/more.py",
+          "start": 4345,
+          "end": 4362
+        },
+        {
+          "symbol": "quantify",
+          "path": "more_itertools/recipes.py",
+          "start": 229,
+          "end": 236
+        },
+        {
+          "symbol": "split_at",
+          "path": "more_itertools/more.py",
+          "start": 1378,
+          "end": 1419
+        },
+        {
+          "symbol": "adjacent",
+          "path": "more_itertools/more.py",
+          "start": 2019,
+          "end": 2055
+        }
+      ],
+      "answers": [],
+      "recall": 1,
+      "complete": false,
+      "allSupported": true
+    },
+    {
+      "question": "What does the sliding window helper with a fillvalue do when the window exceeds the length of the input?",
+      "type": "behavior",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "windowed",
+          "start": 877,
+          "end": 878,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "vector",
+      "hits": [
+        {
+          "symbol": "_sliding_window_deque",
+          "path": "more_itertools/recipes.py",
+          "start": 820,
+          "end": 826
+        },
+        {
+          "symbol": "sliding_window",
+          "path": "more_itertools/recipes.py",
+          "start": 829,
+          "end": 851
+        },
+        {
+          "symbol": "_sliding_window_islice",
+          "path": "more_itertools/recipes.py",
+          "start": 812,
+          "end": 817
+        },
+        {
+          "symbol": "windowed",
+          "path": "more_itertools/more.py",
+          "start": 870,
+          "end": 925
+        },
+        {
+          "symbol": "convolve",
+          "path": "more_itertools/recipes.py",
+          "start": 741,
+          "end": 760
+        }
+      ],
+      "answers": [],
+      "recall": 1,
+      "complete": false,
+      "allSupported": true
+    },
+    {
+      "question": "Which extended slicing helper supports a negative start, stop and step?",
+      "type": "behavior",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "islice_extended",
+          "start": 2493,
+          "end": 2494,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "vector",
+      "hits": [
+        {
+          "symbol": "islice_extended",
+          "path": "more_itertools/more.py",
+          "start": 2492,
+          "end": 2517
+        },
+        {
+          "symbol": "_islice_helper",
+          "path": "more_itertools/more.py",
+          "start": 2538,
+          "end": 2631
+        },
+        {
+          "symbol": "numeric_range",
+          "path": "more_itertools/more.py",
+          "start": 2103,
+          "end": 2156
+        },
+        {
+          "symbol": "numeric_range._len",
+          "path": "more_itertools/more.py",
+          "start": 2259,
+          "end": 2273
+        },
+        {
+          "symbol": "iterate",
+          "path": "more_itertools/more.py",
+          "start": 482,
+          "end": 495
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "islice_extended",
+          "start": 2493,
+          "end": 2494,
+          "text": "An extension of itertools.islice that supports negative values for stop, start, and step.",
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "recall": 1,
+      "complete": true,
+      "allSupported": true
+    },
+    {
+      "question": "Which utility returns the nth item, falling back to the last available item?",
+      "type": "behavior",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "nth_or_last",
+          "start": 254,
+          "end": 255,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "vector",
+      "hits": [
+        {
+          "symbol": "nth",
+          "path": "more_itertools/recipes.py",
+          "start": 190,
+          "end": 200
+        },
+        {
+          "symbol": "nth_or_last",
+          "path": "more_itertools/more.py",
+          "start": 253,
+          "end": 267
+        },
+        {
+          "symbol": "repeat_last",
+          "path": "more_itertools/more.py",
+          "start": 1639,
+          "end": 1655
+        },
+        {
+          "symbol": "last",
+          "path": "more_itertools/more.py",
+          "start": 224,
+          "end": 250
+        },
+        {
+          "symbol": "nth_permutation",
+          "path": "more_itertools/more.py",
+          "start": 4072,
+          "end": 4113
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "nth",
+          "start": 191,
+          "end": 191,
+          "text": "Returns the nth item or a default value.",
+          "path": "more_itertools/recipes.py"
+        }
+      ],
+      "recall": 1,
+      "complete": false,
+      "allSupported": false
+    },
+    {
+      "question": "What production memory budget does our team allocate to bucket caches?",
+      "type": "absent",
+      "split": "fresh",
+      "gold": [],
+      "mode": "vector",
+      "hits": [
+        {
+          "symbol": "bucket._get_values",
+          "path": "more_itertools/more.py",
+          "start": 1043,
+          "end": 1067
+        },
+        {
+          "symbol": "bucket.__contains__",
+          "path": "more_itertools/more.py",
+          "start": 1030,
+          "end": 1041
+        },
+        {
+          "symbol": "bucket",
+          "path": "more_itertools/more.py",
+          "start": 988,
+          "end": 1023
+        },
+        {
+          "symbol": "bucket.__iter__",
+          "path": "more_itertools/more.py",
+          "start": 1069,
+          "end": 1075
+        },
+        {
+          "symbol": "bucket.__init__",
+          "path": "more_itertools/more.py",
+          "start": 1024,
+          "end": 1028
+        }
+      ],
+      "answers": [],
+      "recall": null,
+      "complete": false,
+      "allSupported": true
+    },
+    {
+      "question": "Which release engineer approved the new sorting behavior?",
+      "type": "absent",
+      "split": "fresh",
+      "gold": [],
+      "mode": "vector",
+      "hits": [
+        {
+          "symbol": "is_sorted",
+          "path": "more_itertools/more.py",
+          "start": 3804,
+          "end": 3832
+        },
+        {
+          "symbol": "interleave",
+          "path": "more_itertools/more.py",
+          "start": 1127,
+          "end": 1138
+        },
+        {
+          "symbol": "interleave_longest",
+          "path": "more_itertools/more.py",
+          "start": 1141,
+          "end": 1154
+        },
+        {
+          "symbol": "roundrobin",
+          "path": "more_itertools/recipes.py",
+          "start": 416,
+          "end": 431
+        },
+        {
+          "symbol": "unique",
+          "path": "more_itertools/recipes.py",
+          "start": 543,
+          "end": 559
+        }
+      ],
+      "answers": [],
+      "recall": null,
+      "complete": false,
+      "allSupported": true
+    },
+    {
+      "question": "How many downloads did the Python package receive last month?",
+      "type": "absent",
+      "split": "fresh",
+      "gold": [],
+      "mode": "vector",
+      "hits": [
+        {
+          "symbol": "last",
+          "path": "more_itertools/more.py",
+          "start": 224,
+          "end": 250
+        },
+        {
+          "symbol": "repeat_last",
+          "path": "more_itertools/more.py",
+          "start": 1639,
+          "end": 1655
+        },
+        {
+          "symbol": "_batched",
+          "path": "more_itertools/recipes.py",
+          "start": 940,
+          "end": 957
+        },
+        {
+          "symbol": "nth_or_last",
+          "path": "more_itertools/more.py",
+          "start": 253,
+          "end": 267
+        },
+        {
+          "symbol": "chunked",
+          "path": "more_itertools/more.py",
+          "start": 162,
+          "end": 194
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "last",
+          "start": 225,
+          "end": 226,
+          "text": "Return the last item of iterable, or default if iterable is empty.",
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "recall": null,
+      "complete": false,
+      "allSupported": false
+    },
+    {
+      "question": "What latency guarantee do paying customers get for subset generation?",
+      "type": "absent",
+      "split": "fresh",
+      "gold": [],
+      "mode": "vector",
+      "hits": [
+        {
+          "symbol": "powerset_of_sets",
+          "path": "more_itertools/more.py",
+          "start": 4880,
+          "end": 4893
+        },
+        {
+          "symbol": "powerset",
+          "path": "more_itertools/recipes.py",
+          "start": 462,
+          "end": 480
+        },
+        {
+          "symbol": "numeric_range.__hash__",
+          "path": "more_itertools/more.py",
+          "start": 2242,
+          "end": 2246
+        },
+        {
+          "symbol": "numeric_range._get_by_index",
+          "path": "more_itertools/more.py",
+          "start": 2312,
+          "end": 2317
+        },
+        {
+          "symbol": "peekable.__getitem__",
+          "path": "more_itertools/more.py",
+          "start": 422,
+          "end": 432
         }
       ],
       "answers": [],
@@ -4319,15 +6905,15 @@
       "answers": [
         {
           "symbol": "filter_except",
-          "start": 3585,
-          "end": 3586,
-          "text": "Yield the items from iterable for which the validator function does not raise one of the specified exceptions.",
+          "start": 3596,
+          "end": 3597,
+          "text": "If an exception other than one given by exceptions is raised by validator, it is raised like normal.",
           "path": "more_itertools/more.py"
         }
       ],
       "recall": 1,
-      "complete": false,
-      "allSupported": false
+      "complete": true,
+      "allSupported": true
     },
     {
       "question": "How can interleave_evenly accept inputs without a known length?",
@@ -4557,9 +7143,9 @@
       "answers": [
         {
           "symbol": "flatten",
-          "start": 282,
-          "end": 282,
-          "text": "See also collapse, which can flatten multiple levels of nesting.",
+          "start": 277,
+          "end": 277,
+          "text": "Return an iterator flattening one level of nesting in a list of lists.",
           "path": "more_itertools/recipes.py"
         },
         {
@@ -4571,8 +7157,8 @@
         }
       ],
       "recall": 1,
-      "complete": false,
-      "allSupported": false
+      "complete": true,
+      "allSupported": true
     },
     {
       "question": "How can I remove only serial duplicates and preserve order?",
@@ -4680,15 +7266,15 @@
       "answers": [
         {
           "symbol": "flatten",
-          "start": 282,
-          "end": 282,
-          "text": "See also collapse, which can flatten multiple levels of nesting.",
+          "start": 277,
+          "end": 277,
+          "text": "Return an iterator flattening one level of nesting in a list of lists.",
           "path": "more_itertools/recipes.py"
         }
       ],
       "recall": 1,
-      "complete": false,
-      "allSupported": false
+      "complete": true,
+      "allSupported": true
     },
     {
       "question": "Which utility divides input into parts while maintaining order?",
@@ -4795,16 +7381,16 @@
       ],
       "answers": [
         {
-          "symbol": "bucket._get_values",
-          "start": 1045,
-          "end": 1047,
-          "text": "Helper to yield items from the parent iterator that match value. Items that don't match are stored in the local cache as they are encountered.",
-          "path": "more_itertools/more.py"
+          "symbol": "first_true",
+          "start": 595,
+          "end": 595,
+          "text": "Returns the first true value in the iterable.",
+          "path": "more_itertools/recipes.py"
         }
       ],
       "recall": 1,
-      "complete": false,
-      "allSupported": false
+      "complete": true,
+      "allSupported": true
     },
     {
       "question": "How can I generate distinct permutations without generating duplicates and throwing them away?",
@@ -5195,6 +7781,1219 @@
           "path": "more_itertools/more.py",
           "start": 396,
           "end": 420
+        }
+      ],
+      "answers": [],
+      "recall": null,
+      "complete": false,
+      "allSupported": true
+    },
+    {
+      "question": "If take runs out before filling the requested count, what comes back?",
+      "type": "symbol",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "take",
+          "start": 104,
+          "end": 105,
+          "path": "more_itertools/recipes.py"
+        }
+      ],
+      "mode": "hybrid",
+      "hits": [
+        {
+          "symbol": "time_limited",
+          "path": "more_itertools/more.py",
+          "start": 3363,
+          "end": 3389
+        },
+        {
+          "symbol": "spy",
+          "path": "more_itertools/more.py",
+          "start": 1084,
+          "end": 1124
+        },
+        {
+          "symbol": "seekable",
+          "path": "more_itertools/more.py",
+          "start": 2787,
+          "end": 2887
+        },
+        {
+          "symbol": "side_effect",
+          "path": "more_itertools/more.py",
+          "start": 1283,
+          "end": 1341
+        },
+        {
+          "symbol": "take",
+          "path": "more_itertools/recipes.py",
+          "start": 98,
+          "end": 111
+        }
+      ],
+      "answers": [],
+      "recall": 1,
+      "complete": false,
+      "allSupported": true
+    },
+    {
+      "question": "What does split_into do with trailing items when the requested sizes add up to less than the input length?",
+      "type": "symbol",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "split_into",
+          "start": 1547,
+          "end": 1548,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "hybrid",
+      "hits": [
+        {
+          "symbol": "split_into",
+          "path": "more_itertools/more.py",
+          "start": 1540,
+          "end": 1582
+        },
+        {
+          "symbol": "distinct_permutations",
+          "path": "more_itertools/more.py",
+          "start": 661,
+          "end": 808
+        },
+        {
+          "symbol": "split_when",
+          "path": "more_itertools/more.py",
+          "start": 1495,
+          "end": 1537
+        },
+        {
+          "symbol": "spy",
+          "path": "more_itertools/more.py",
+          "start": 1084,
+          "end": 1124
+        },
+        {
+          "symbol": "split_before",
+          "path": "more_itertools/more.py",
+          "start": 1422,
+          "end": 1454
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "split_into",
+          "start": 1547,
+          "end": 1548,
+          "text": "If the sum of sizes is smaller than the length of iterable, then the remaining items of iterable will not be returned.",
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "recall": 1,
+      "complete": true,
+      "allSupported": true
+    },
+    {
+      "question": "How does bucket behave if I ask for a key that has no members and omit the validator?",
+      "type": "symbol",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "bucket",
+          "start": 1007,
+          "end": 1010,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "hybrid",
+      "hits": [
+        {
+          "symbol": "bucket",
+          "path": "more_itertools/more.py",
+          "start": 988,
+          "end": 1023
+        },
+        {
+          "symbol": "bucket.__contains__",
+          "path": "more_itertools/more.py",
+          "start": 1030,
+          "end": 1041
+        },
+        {
+          "symbol": "bucket.__init__",
+          "path": "more_itertools/more.py",
+          "start": 1024,
+          "end": 1028
+        },
+        {
+          "symbol": "bucket.__iter__",
+          "path": "more_itertools/more.py",
+          "start": 1069,
+          "end": 1075
+        },
+        {
+          "symbol": "bucket.__getitem__",
+          "path": "more_itertools/more.py",
+          "start": 1077,
+          "end": 1081
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "bucket",
+          "start": 1007,
+          "end": 1010,
+          "text": "By default, attempting to select a bucket to which no items belong  will exhaust the iterable and cache all values. If you specify a validator function, selected buckets will instead be checked against it.",
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "recall": 1,
+      "complete": true,
+      "allSupported": true
+    },
+    {
+      "question": "What happens to the callback's return value in side_effect?",
+      "type": "symbol",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "side_effect",
+          "start": 1287,
+          "end": 1288,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "hybrid",
+      "hits": [
+        {
+          "symbol": "callback_iter.__exit__",
+          "path": "more_itertools/more.py",
+          "start": 3905,
+          "end": 3907
+        },
+        {
+          "symbol": "callback_iter",
+          "path": "more_itertools/more.py",
+          "start": 3839,
+          "end": 3889
+        },
+        {
+          "symbol": "callback_iter.__enter__",
+          "path": "more_itertools/more.py",
+          "start": 3902,
+          "end": 3903
+        },
+        {
+          "symbol": "callback_iter.__init__",
+          "path": "more_itertools/more.py",
+          "start": 3890,
+          "end": 3900
+        },
+        {
+          "symbol": "callback_iter._reader",
+          "path": "more_itertools/more.py",
+          "start": 3928,
+          "end": 3963
+        }
+      ],
+      "answers": [],
+      "recall": 0,
+      "complete": false,
+      "allSupported": true
+    },
+    {
+      "question": "What exception does sort_together raise if strict mode sees unequal lengths?",
+      "type": "symbol",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "sort_together",
+          "start": 1834,
+          "end": 1836,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "hybrid",
+      "hits": [
+        {
+          "symbol": "sort_together",
+          "path": "more_itertools/more.py",
+          "start": 1793,
+          "end": 1863
+        },
+        {
+          "symbol": "grouper",
+          "path": "more_itertools/recipes.py",
+          "start": 376,
+          "end": 413
+        },
+        {
+          "symbol": "chunked",
+          "path": "more_itertools/more.py",
+          "start": 162,
+          "end": 194
+        },
+        {
+          "symbol": "_batched",
+          "path": "more_itertools/recipes.py",
+          "start": 940,
+          "end": 957
+        },
+        {
+          "symbol": "zip_equal",
+          "path": "more_itertools/more.py",
+          "start": 1723,
+          "end": 1751
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "sort_together",
+          "start": 1834,
+          "end": 1836,
+          "text": "If the strict keyword argument is True, then UnequalIterablesError will be raised if any of the iterables have different lengths.",
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "recall": 1,
+      "complete": true,
+      "allSupported": true
+    },
+    {
+      "question": "What causes is_sorted to reject neighboring equal items?",
+      "type": "symbol",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "is_sorted",
+          "start": 3814,
+          "end": 3815,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "hybrid",
+      "hits": [
+        {
+          "symbol": "is_sorted",
+          "path": "more_itertools/more.py",
+          "start": 3804,
+          "end": 3832
+        },
+        {
+          "symbol": "sort_together",
+          "path": "more_itertools/more.py",
+          "start": 1793,
+          "end": 1863
+        },
+        {
+          "symbol": "all_equal",
+          "path": "more_itertools/recipes.py",
+          "start": 203,
+          "end": 226
+        },
+        {
+          "symbol": "iequals",
+          "path": "more_itertools/more.py",
+          "start": 3524,
+          "end": 3541
+        },
+        {
+          "symbol": "zip_equal",
+          "path": "more_itertools/more.py",
+          "start": 1723,
+          "end": 1751
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "is_sorted",
+          "start": 3814,
+          "end": 3815,
+          "text": "If strict, tests for strict sorting, that is, returns False if equal elements are found.",
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "recall": 1,
+      "complete": true,
+      "allSupported": true
+    },
+    {
+      "question": "Which direction do circular_shifts rotate for negative steps?",
+      "type": "symbol",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "circular_shifts",
+          "start": 3001,
+          "end": 3002,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "hybrid",
+      "hits": [
+        {
+          "symbol": "circular_shifts",
+          "path": "more_itertools/more.py",
+          "start": 2995,
+          "end": 3022
+        },
+        {
+          "symbol": "_islice_helper",
+          "path": "more_itertools/more.py",
+          "start": 2538,
+          "end": 2631
+        },
+        {
+          "symbol": "numeric_range",
+          "path": "more_itertools/more.py",
+          "start": 2103,
+          "end": 2156
+        },
+        {
+          "symbol": "peekable._get_slice",
+          "path": "more_itertools/more.py",
+          "start": 396,
+          "end": 420
+        },
+        {
+          "symbol": "islice_extended",
+          "path": "more_itertools/more.py",
+          "start": 2492,
+          "end": 2517
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "circular_shifts",
+          "start": 3001,
+          "end": 3002,
+          "text": "Set steps to the number of places to rotate to the left (or to the right if negative).  Defaults to 1.",
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "recall": 1,
+      "complete": true,
+      "allSupported": true
+    },
+    {
+      "question": "What happens in grouper if incomplete is set to ignore?",
+      "type": "symbol",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "grouper",
+          "start": 391,
+          "end": 391,
+          "path": "more_itertools/recipes.py"
+        }
+      ],
+      "mode": "hybrid",
+      "hits": [
+        {
+          "symbol": "grouper",
+          "path": "more_itertools/recipes.py",
+          "start": 376,
+          "end": 413
+        },
+        {
+          "symbol": "chunked",
+          "path": "more_itertools/more.py",
+          "start": 162,
+          "end": 194
+        },
+        {
+          "symbol": "_batched",
+          "path": "more_itertools/recipes.py",
+          "start": 940,
+          "end": 957
+        },
+        {
+          "symbol": "one",
+          "path": "more_itertools/more.py",
+          "start": 513,
+          "end": 577
+        },
+        {
+          "symbol": "zip_equal",
+          "path": "more_itertools/more.py",
+          "start": 1723,
+          "end": 1751
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "grouper",
+          "start": 382,
+          "end": 383,
+          "text": "The keyword arguments incomplete and fillvalue control what happens for iterables whose length is not a multiple of n.",
+          "path": "more_itertools/recipes.py"
+        }
+      ],
+      "recall": 1,
+      "complete": false,
+      "allSupported": false
+    },
+    {
+      "question": "Why can map_reduce need significant storage before producing a summary?",
+      "type": "symbol",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "map_reduce",
+          "start": 3134,
+          "end": 3135,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "hybrid",
+      "hits": [
+        {
+          "symbol": "map_reduce",
+          "path": "more_itertools/more.py",
+          "start": 3091,
+          "end": 3155
+        },
+        {
+          "symbol": "distribute",
+          "path": "more_itertools/more.py",
+          "start": 1658,
+          "end": 1692
+        },
+        {
+          "symbol": "always_reversible",
+          "path": "more_itertools/more.py",
+          "start": 2634,
+          "end": 2649
+        },
+        {
+          "symbol": "windowed_complete",
+          "path": "more_itertools/more.py",
+          "start": 3966,
+          "end": 4003
+        },
+        {
+          "symbol": "unzip",
+          "path": "more_itertools/more.py",
+          "start": 1866,
+          "end": 1912
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "map_reduce",
+          "start": 3134,
+          "end": 3135,
+          "text": "Note that all items in the iterable are gathered into a list before the summarization step, which may require significant storage.",
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "recall": 1,
+      "complete": true,
+      "allSupported": true
+    },
+    {
+      "question": "How do iequals and all_equal differ in what they compare?",
+      "type": "symbol",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "iequals",
+          "start": 3525,
+          "end": 3526,
+          "path": "more_itertools/more.py"
+        },
+        {
+          "symbol": "all_equal",
+          "start": 205,
+          "end": 205,
+          "path": "more_itertools/recipes.py"
+        }
+      ],
+      "mode": "hybrid",
+      "hits": [
+        {
+          "symbol": "iequals",
+          "path": "more_itertools/more.py",
+          "start": 3524,
+          "end": 3541
+        },
+        {
+          "symbol": "all_equal",
+          "path": "more_itertools/recipes.py",
+          "start": 203,
+          "end": 226
+        },
+        {
+          "symbol": "longest_common_prefix",
+          "path": "more_itertools/more.py",
+          "start": 2421,
+          "end": 2428
+        },
+        {
+          "symbol": "is_sorted",
+          "path": "more_itertools/more.py",
+          "start": 3804,
+          "end": 3832
+        },
+        {
+          "symbol": "zip_equal",
+          "path": "more_itertools/more.py",
+          "start": 1723,
+          "end": 1751
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "iequals",
+          "start": 3528,
+          "end": 3529,
+          "text": "The function is useful for comparing iterables of different data types or iterables that do not support equality checks.",
+          "path": "more_itertools/more.py"
+        },
+        {
+          "symbol": "all_equal",
+          "start": 205,
+          "end": 205,
+          "text": "Returns True if all the elements are equal to each other.",
+          "path": "more_itertools/recipes.py"
+        }
+      ],
+      "recall": 1,
+      "complete": false,
+      "allSupported": false
+    },
+    {
+      "question": "How can I insert a filler element after every n original items?",
+      "type": "behavior",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "intersperse",
+          "start": 812,
+          "end": 813,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "hybrid",
+      "hits": [
+        {
+          "symbol": "intersperse",
+          "path": "more_itertools/more.py",
+          "start": 811,
+          "end": 834
+        },
+        {
+          "symbol": "filter_map",
+          "path": "more_itertools/more.py",
+          "start": 4866,
+          "end": 4877
+        },
+        {
+          "symbol": "repeat_last",
+          "path": "more_itertools/more.py",
+          "start": 1639,
+          "end": 1655
+        },
+        {
+          "symbol": "doublestarmap",
+          "path": "more_itertools/more.py",
+          "start": 4965,
+          "end": 4980
+        },
+        {
+          "symbol": "partial_product",
+          "path": "more_itertools/more.py",
+          "start": 4771,
+          "end": 4793
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "intersperse",
+          "start": 812,
+          "end": 813,
+          "text": "Intersperse filler element e among the items in iterable, leaving n items between each filler element.",
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "recall": 1,
+      "complete": true,
+      "allSupported": true
+    },
+    {
+      "question": "Which helper generates every possible subset of my input?",
+      "type": "behavior",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "powerset",
+          "start": 463,
+          "end": 463,
+          "path": "more_itertools/recipes.py"
+        }
+      ],
+      "mode": "hybrid",
+      "hits": [
+        {
+          "symbol": "powerset",
+          "path": "more_itertools/recipes.py",
+          "start": 462,
+          "end": 480
+        },
+        {
+          "symbol": "powerset_of_sets",
+          "path": "more_itertools/more.py",
+          "start": 4880,
+          "end": 4893
+        },
+        {
+          "symbol": "partial_product",
+          "path": "more_itertools/more.py",
+          "start": 4771,
+          "end": 4793
+        },
+        {
+          "symbol": "set_partitions",
+          "path": "more_itertools/more.py",
+          "start": 3282,
+          "end": 3360
+        },
+        {
+          "symbol": "partitions",
+          "path": "more_itertools/more.py",
+          "start": 3262,
+          "end": 3279
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "powerset",
+          "start": 463,
+          "end": 463,
+          "text": "Yields all possible subsets of the iterable.",
+          "path": "more_itertools/recipes.py"
+        }
+      ],
+      "recall": 1,
+      "complete": true,
+      "allSupported": true
+    },
+    {
+      "question": "How do I yield the indexes of items satisfying a predicate?",
+      "type": "behavior",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "locate",
+          "start": 2374,
+          "end": 2375,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "hybrid",
+      "hits": [
+        {
+          "symbol": "exactly_n",
+          "path": "more_itertools/more.py",
+          "start": 2977,
+          "end": 2992
+        },
+        {
+          "symbol": "takewhile_inclusive",
+          "path": "more_itertools/more.py",
+          "start": 4796,
+          "end": 4807
+        },
+        {
+          "symbol": "locate",
+          "path": "more_itertools/more.py",
+          "start": 2373,
+          "end": 2418
+        },
+        {
+          "symbol": "adjacent",
+          "path": "more_itertools/more.py",
+          "start": 2019,
+          "end": 2055
+        },
+        {
+          "symbol": "replace",
+          "path": "more_itertools/more.py",
+          "start": 3201,
+          "end": 3259
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "adjacent",
+          "start": 2020,
+          "end": 2022,
+          "text": "Return an iterable over (bool, item) tuples where the item is drawn from iterable and the bool indicates whether that item satisfies the predicate or is adjacent to an item that does.",
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "recall": 1,
+      "complete": false,
+      "allSupported": false
+    },
+    {
+      "question": "How can I repeat each element a fixed number of times before moving on?",
+      "type": "behavior",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "repeat_each",
+          "start": 1631,
+          "end": 1631,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "hybrid",
+      "hits": [
+        {
+          "symbol": "repeat_each",
+          "path": "more_itertools/more.py",
+          "start": 1630,
+          "end": 1636
+        },
+        {
+          "symbol": "count_cycle",
+          "path": "more_itertools/more.py",
+          "start": 2320,
+          "end": 2333
+        },
+        {
+          "symbol": "ncycles",
+          "path": "more_itertools/recipes.py",
+          "start": 256,
+          "end": 263
+        },
+        {
+          "symbol": "repeatfunc",
+          "path": "more_itertools/recipes.py",
+          "start": 288,
+          "end": 312
+        },
+        {
+          "symbol": "time_limited",
+          "path": "more_itertools/more.py",
+          "start": 3363,
+          "end": 3389
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "repeat_each",
+          "start": 1631,
+          "end": 1631,
+          "text": "Repeat each element in iterable n times.",
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "recall": 1,
+      "complete": true,
+      "allSupported": true
+    },
+    {
+      "question": "How can I keep the delimiting items when splitting wherever a predicate matches?",
+      "type": "behavior",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "split_at",
+          "start": 1394,
+          "end": 1395,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "hybrid",
+      "hits": [
+        {
+          "symbol": "split_at",
+          "path": "more_itertools/more.py",
+          "start": 1378,
+          "end": 1419
+        },
+        {
+          "symbol": "countable",
+          "path": "more_itertools/more.py",
+          "start": 4345,
+          "end": 4362
+        },
+        {
+          "symbol": "exactly_n",
+          "path": "more_itertools/more.py",
+          "start": 2977,
+          "end": 2992
+        },
+        {
+          "symbol": "quantify",
+          "path": "more_itertools/recipes.py",
+          "start": 229,
+          "end": 236
+        },
+        {
+          "symbol": "adjacent",
+          "path": "more_itertools/more.py",
+          "start": 2019,
+          "end": 2055
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "split_at",
+          "start": 1394,
+          "end": 1395,
+          "text": "By default, the delimiting items are not included in the output. To include them, set keep_separator to True.",
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "recall": 1,
+      "complete": true,
+      "allSupported": true
+    },
+    {
+      "question": "What does the sliding window helper with a fillvalue do when the window exceeds the length of the input?",
+      "type": "behavior",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "windowed",
+          "start": 877,
+          "end": 878,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "hybrid",
+      "hits": [
+        {
+          "symbol": "_sliding_window_deque",
+          "path": "more_itertools/recipes.py",
+          "start": 820,
+          "end": 826
+        },
+        {
+          "symbol": "sliding_window",
+          "path": "more_itertools/recipes.py",
+          "start": 829,
+          "end": 851
+        },
+        {
+          "symbol": "windowed",
+          "path": "more_itertools/more.py",
+          "start": 870,
+          "end": 925
+        },
+        {
+          "symbol": "_sliding_window_islice",
+          "path": "more_itertools/recipes.py",
+          "start": 812,
+          "end": 817
+        },
+        {
+          "symbol": "convolve",
+          "path": "more_itertools/recipes.py",
+          "start": 741,
+          "end": 760
+        }
+      ],
+      "answers": [],
+      "recall": 1,
+      "complete": false,
+      "allSupported": true
+    },
+    {
+      "question": "Which extended slicing helper supports a negative start, stop and step?",
+      "type": "behavior",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "islice_extended",
+          "start": 2493,
+          "end": 2494,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "hybrid",
+      "hits": [
+        {
+          "symbol": "islice_extended",
+          "path": "more_itertools/more.py",
+          "start": 2492,
+          "end": 2517
+        },
+        {
+          "symbol": "_islice_helper",
+          "path": "more_itertools/more.py",
+          "start": 2538,
+          "end": 2631
+        },
+        {
+          "symbol": "numeric_range",
+          "path": "more_itertools/more.py",
+          "start": 2103,
+          "end": 2156
+        },
+        {
+          "symbol": "numeric_range._len",
+          "path": "more_itertools/more.py",
+          "start": 2259,
+          "end": 2273
+        },
+        {
+          "symbol": "peekable._get_slice",
+          "path": "more_itertools/more.py",
+          "start": 396,
+          "end": 420
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "islice_extended",
+          "start": 2493,
+          "end": 2494,
+          "text": "An extension of itertools.islice that supports negative values for stop, start, and step.",
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "recall": 1,
+      "complete": true,
+      "allSupported": true
+    },
+    {
+      "question": "Which utility returns the nth item, falling back to the last available item?",
+      "type": "behavior",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "nth_or_last",
+          "start": 254,
+          "end": 255,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "hybrid",
+      "hits": [
+        {
+          "symbol": "nth_or_last",
+          "path": "more_itertools/more.py",
+          "start": 253,
+          "end": 267
+        },
+        {
+          "symbol": "nth",
+          "path": "more_itertools/recipes.py",
+          "start": 190,
+          "end": 200
+        },
+        {
+          "symbol": "nth_combination",
+          "path": "more_itertools/recipes.py",
+          "start": 684,
+          "end": 723
+        },
+        {
+          "symbol": "repeat_last",
+          "path": "more_itertools/more.py",
+          "start": 1639,
+          "end": 1655
+        },
+        {
+          "symbol": "nth_permutation",
+          "path": "more_itertools/more.py",
+          "start": 4072,
+          "end": 4113
+        }
+      ],
+      "answers": [],
+      "recall": 1,
+      "complete": false,
+      "allSupported": true
+    },
+    {
+      "question": "What production memory budget does our team allocate to bucket caches?",
+      "type": "absent",
+      "split": "fresh",
+      "gold": [],
+      "mode": "hybrid",
+      "hits": [
+        {
+          "symbol": "bucket",
+          "path": "more_itertools/more.py",
+          "start": 988,
+          "end": 1023
+        },
+        {
+          "symbol": "bucket._get_values",
+          "path": "more_itertools/more.py",
+          "start": 1043,
+          "end": 1067
+        },
+        {
+          "symbol": "bucket.__contains__",
+          "path": "more_itertools/more.py",
+          "start": 1030,
+          "end": 1041
+        },
+        {
+          "symbol": "bucket.__iter__",
+          "path": "more_itertools/more.py",
+          "start": 1069,
+          "end": 1075
+        },
+        {
+          "symbol": "bucket.__init__",
+          "path": "more_itertools/more.py",
+          "start": 1024,
+          "end": 1028
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "bucket",
+          "start": 1004,
+          "end": 1005,
+          "text": "The original iterable will be advanced and its items will be cached until they are used by the child iterables. This may require significant storage.",
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "recall": null,
+      "complete": false,
+      "allSupported": false
+    },
+    {
+      "question": "Which release engineer approved the new sorting behavior?",
+      "type": "absent",
+      "split": "fresh",
+      "gold": [],
+      "mode": "hybrid",
+      "hits": [
+        {
+          "symbol": "interleave",
+          "path": "more_itertools/more.py",
+          "start": 1127,
+          "end": 1138
+        },
+        {
+          "symbol": "unique",
+          "path": "more_itertools/recipes.py",
+          "start": 543,
+          "end": 559
+        },
+        {
+          "symbol": "is_sorted",
+          "path": "more_itertools/more.py",
+          "start": 3804,
+          "end": 3832
+        },
+        {
+          "symbol": "interleave_longest",
+          "path": "more_itertools/more.py",
+          "start": 1141,
+          "end": 1154
+        },
+        {
+          "symbol": "sort_together",
+          "path": "more_itertools/more.py",
+          "start": 1793,
+          "end": 1863
+        }
+      ],
+      "answers": [],
+      "recall": null,
+      "complete": false,
+      "allSupported": true
+    },
+    {
+      "question": "How many downloads did the Python package receive last month?",
+      "type": "absent",
+      "split": "fresh",
+      "gold": [],
+      "mode": "hybrid",
+      "hits": [
+        {
+          "symbol": "last",
+          "path": "more_itertools/more.py",
+          "start": 224,
+          "end": 250
+        },
+        {
+          "symbol": "_batched",
+          "path": "more_itertools/recipes.py",
+          "start": 940,
+          "end": 957
+        },
+        {
+          "symbol": "repeat_last",
+          "path": "more_itertools/more.py",
+          "start": 1639,
+          "end": 1655
+        },
+        {
+          "symbol": "nth_or_last",
+          "path": "more_itertools/more.py",
+          "start": 253,
+          "end": 267
+        },
+        {
+          "symbol": "quantify",
+          "path": "more_itertools/recipes.py",
+          "start": 229,
+          "end": 236
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "last",
+          "start": 225,
+          "end": 226,
+          "text": "Return the last item of iterable, or default if iterable is empty.",
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "recall": null,
+      "complete": false,
+      "allSupported": false
+    },
+    {
+      "question": "What latency guarantee do paying customers get for subset generation?",
+      "type": "absent",
+      "split": "fresh",
+      "gold": [],
+      "mode": "hybrid",
+      "hits": [
+        {
+          "symbol": "powerset_of_sets",
+          "path": "more_itertools/more.py",
+          "start": 4880,
+          "end": 4893
+        },
+        {
+          "symbol": "powerset",
+          "path": "more_itertools/recipes.py",
+          "start": 462,
+          "end": 480
+        },
+        {
+          "symbol": "numeric_range._get_by_index",
+          "path": "more_itertools/more.py",
+          "start": 2312,
+          "end": 2317
+        },
+        {
+          "symbol": "numeric_range.__eq__",
+          "path": "more_itertools/more.py",
+          "start": 2200,
+          "end": 2213
+        },
+        {
+          "symbol": "numeric_range.__hash__",
+          "path": "more_itertools/more.py",
+          "start": 2242,
+          "end": 2246
         }
       ],
       "answers": [],
@@ -5652,13 +9451,6 @@
           "end": 199,
           "text": "Return the first item of iterable, or default if iterable is empty.",
           "path": "more_itertools/more.py"
-        },
-        {
-          "symbol": "last",
-          "start": 225,
-          "end": 226,
-          "text": "Return the last item of iterable, or default if iterable is empty.",
-          "path": "more_itertools/more.py"
         }
       ],
       "recall": 1,
@@ -5915,15 +9707,15 @@
       "answers": [
         {
           "symbol": "sliding_window",
-          "start": 830,
-          "end": 830,
-          "text": "Return a sliding window of width n over iterable.",
+          "start": 835,
+          "end": 835,
+          "text": "If iterable has fewer than n items, then nothing is yielded.",
           "path": "more_itertools/recipes.py"
         }
       ],
       "recall": 1,
-      "complete": false,
-      "allSupported": false
+      "complete": true,
+      "allSupported": true
     },
     {
       "question": "Which exception does filter_except propagate from the validator?",
@@ -5973,15 +9765,15 @@
       "answers": [
         {
           "symbol": "filter_except",
-          "start": 3585,
-          "end": 3586,
-          "text": "Yield the items from iterable for which the validator function does not raise one of the specified exceptions.",
+          "start": 3596,
+          "end": 3597,
+          "text": "If an exception other than one given by exceptions is raised by validator, it is raised like normal.",
           "path": "more_itertools/more.py"
         }
       ],
       "recall": 1,
-      "complete": false,
-      "allSupported": false
+      "complete": true,
+      "allSupported": true
     },
     {
       "question": "How can interleave_evenly accept inputs without a known length?",
@@ -6211,9 +10003,9 @@
       "answers": [
         {
           "symbol": "flatten",
-          "start": 282,
-          "end": 282,
-          "text": "See also collapse, which can flatten multiple levels of nesting.",
+          "start": 277,
+          "end": 277,
+          "text": "Return an iterator flattening one level of nesting in a list of lists.",
           "path": "more_itertools/recipes.py"
         },
         {
@@ -6225,8 +10017,8 @@
         }
       ],
       "recall": 1,
-      "complete": false,
-      "allSupported": false
+      "complete": true,
+      "allSupported": true
     },
     {
       "question": "How can I remove only serial duplicates and preserve order?",
@@ -6334,15 +10126,15 @@
       "answers": [
         {
           "symbol": "flatten",
-          "start": 282,
-          "end": 282,
-          "text": "See also collapse, which can flatten multiple levels of nesting.",
+          "start": 277,
+          "end": 277,
+          "text": "Return an iterator flattening one level of nesting in a list of lists.",
           "path": "more_itertools/recipes.py"
         }
       ],
       "recall": 1,
-      "complete": false,
-      "allSupported": false
+      "complete": true,
+      "allSupported": true
     },
     {
       "question": "Which utility divides input into parts while maintaining order?",
@@ -6508,15 +10300,15 @@
       "answers": [
         {
           "symbol": "distinct_permutations",
-          "start": 671,
-          "end": 675,
-          "text": "Duplicate permutations arise when there are duplicated elements in the input iterable. The number of items returned is n! / (x_1! * x_2! * ... * x_n!), where n is the total number of items input, and each x_i is the count of a distinct item in the input sequence.",
+          "start": 667,
+          "end": 669,
+          "text": "Equivalent to yielding from set(permutations(iterable)), except duplicates are not generated and thrown away. For larger input sequences this is much more efficient.",
           "path": "more_itertools/more.py"
         }
       ],
       "recall": 1,
-      "complete": false,
-      "allSupported": false
+      "complete": true,
+      "allSupported": true
     },
     {
       "question": "How do I break a stream into lists whose lengths differ by at most one item?",
@@ -6863,6 +10655,1369 @@
       "recall": null,
       "complete": false,
       "allSupported": true
+    },
+    {
+      "question": "If take runs out before filling the requested count, what comes back?",
+      "type": "symbol",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "take",
+          "start": 104,
+          "end": 105,
+          "path": "more_itertools/recipes.py"
+        }
+      ],
+      "mode": "rerank",
+      "hits": [
+        {
+          "symbol": "take",
+          "path": "more_itertools/recipes.py",
+          "start": 98,
+          "end": 111
+        },
+        {
+          "symbol": "time_limited",
+          "path": "more_itertools/more.py",
+          "start": 3363,
+          "end": 3389
+        },
+        {
+          "symbol": "spy",
+          "path": "more_itertools/more.py",
+          "start": 1084,
+          "end": 1124
+        },
+        {
+          "symbol": "side_effect",
+          "path": "more_itertools/more.py",
+          "start": 1283,
+          "end": 1341
+        },
+        {
+          "symbol": "seekable",
+          "path": "more_itertools/more.py",
+          "start": 2787,
+          "end": 2887
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "take",
+          "start": 99,
+          "end": 99,
+          "text": "Return first n items of the iterable as a list.",
+          "path": "more_itertools/recipes.py"
+        }
+      ],
+      "recall": 1,
+      "complete": false,
+      "allSupported": false
+    },
+    {
+      "question": "What does split_into do with trailing items when the requested sizes add up to less than the input length?",
+      "type": "symbol",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "split_into",
+          "start": 1547,
+          "end": 1548,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "rerank",
+      "hits": [
+        {
+          "symbol": "split_into",
+          "path": "more_itertools/more.py",
+          "start": 1540,
+          "end": 1582
+        },
+        {
+          "symbol": "split_when",
+          "path": "more_itertools/more.py",
+          "start": 1495,
+          "end": 1537
+        },
+        {
+          "symbol": "spy",
+          "path": "more_itertools/more.py",
+          "start": 1084,
+          "end": 1124
+        },
+        {
+          "symbol": "distinct_permutations",
+          "path": "more_itertools/more.py",
+          "start": 661,
+          "end": 808
+        },
+        {
+          "symbol": "constrained_batches",
+          "path": "more_itertools/more.py",
+          "start": 4679,
+          "end": 4726
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "split_into",
+          "start": 1547,
+          "end": 1548,
+          "text": "If the sum of sizes is smaller than the length of iterable, then the remaining items of iterable will not be returned.",
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "recall": 1,
+      "complete": true,
+      "allSupported": true
+    },
+    {
+      "question": "How does bucket behave if I ask for a key that has no members and omit the validator?",
+      "type": "symbol",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "bucket",
+          "start": 1007,
+          "end": 1010,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "rerank",
+      "hits": [
+        {
+          "symbol": "bucket",
+          "path": "more_itertools/more.py",
+          "start": 988,
+          "end": 1023
+        },
+        {
+          "symbol": "map_reduce",
+          "path": "more_itertools/more.py",
+          "start": 3091,
+          "end": 3155
+        },
+        {
+          "symbol": "all_unique",
+          "path": "more_itertools/more.py",
+          "start": 4006,
+          "end": 4038
+        },
+        {
+          "symbol": "bucket._get_values",
+          "path": "more_itertools/more.py",
+          "start": 1043,
+          "end": 1067
+        },
+        {
+          "symbol": "filter_except",
+          "path": "more_itertools/more.py",
+          "start": 3584,
+          "end": 3605
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "bucket",
+          "start": 1007,
+          "end": 1010,
+          "text": "By default, attempting to select a bucket to which no items belong  will exhaust the iterable and cache all values. If you specify a validator function, selected buckets will instead be checked against it.",
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "recall": 1,
+      "complete": true,
+      "allSupported": true
+    },
+    {
+      "question": "What happens to the callback's return value in side_effect?",
+      "type": "symbol",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "side_effect",
+          "start": 1287,
+          "end": 1288,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "rerank",
+      "hits": [
+        {
+          "symbol": "side_effect",
+          "path": "more_itertools/more.py",
+          "start": 1283,
+          "end": 1341
+        },
+        {
+          "symbol": "callback_iter",
+          "path": "more_itertools/more.py",
+          "start": 3839,
+          "end": 3889
+        },
+        {
+          "symbol": "prepend",
+          "path": "more_itertools/recipes.py",
+          "start": 726,
+          "end": 738
+        },
+        {
+          "symbol": "callback_iter.__exit__",
+          "path": "more_itertools/more.py",
+          "start": 3905,
+          "end": 3907
+        },
+        {
+          "symbol": "bucket._get_values",
+          "path": "more_itertools/more.py",
+          "start": 1043,
+          "end": 1067
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "side_effect",
+          "start": 1287,
+          "end": 1288,
+          "text": "func must be a function that takes a single argument. Its return value will be discarded.",
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "recall": 1,
+      "complete": true,
+      "allSupported": true
+    },
+    {
+      "question": "What exception does sort_together raise if strict mode sees unequal lengths?",
+      "type": "symbol",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "sort_together",
+          "start": 1834,
+          "end": 1836,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "rerank",
+      "hits": [
+        {
+          "symbol": "sort_together",
+          "path": "more_itertools/more.py",
+          "start": 1793,
+          "end": 1863
+        },
+        {
+          "symbol": "zip_equal",
+          "path": "more_itertools/more.py",
+          "start": 1723,
+          "end": 1751
+        },
+        {
+          "symbol": "_batched",
+          "path": "more_itertools/recipes.py",
+          "start": 940,
+          "end": 957
+        },
+        {
+          "symbol": "grouper",
+          "path": "more_itertools/recipes.py",
+          "start": 376,
+          "end": 413
+        },
+        {
+          "symbol": "chunked",
+          "path": "more_itertools/more.py",
+          "start": 162,
+          "end": 194
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "sort_together",
+          "start": 1834,
+          "end": 1836,
+          "text": "If the strict keyword argument is True, then UnequalIterablesError will be raised if any of the iterables have different lengths.",
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "recall": 1,
+      "complete": true,
+      "allSupported": true
+    },
+    {
+      "question": "What causes is_sorted to reject neighboring equal items?",
+      "type": "symbol",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "is_sorted",
+          "start": 3814,
+          "end": 3815,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "rerank",
+      "hits": [
+        {
+          "symbol": "is_sorted",
+          "path": "more_itertools/more.py",
+          "start": 3804,
+          "end": 3832
+        },
+        {
+          "symbol": "sort_together",
+          "path": "more_itertools/more.py",
+          "start": 1793,
+          "end": 1863
+        },
+        {
+          "symbol": "all_equal",
+          "path": "more_itertools/recipes.py",
+          "start": 203,
+          "end": 226
+        },
+        {
+          "symbol": "iequals",
+          "path": "more_itertools/more.py",
+          "start": 3524,
+          "end": 3541
+        },
+        {
+          "symbol": "unique",
+          "path": "more_itertools/recipes.py",
+          "start": 543,
+          "end": 559
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "is_sorted",
+          "start": 3814,
+          "end": 3815,
+          "text": "If strict, tests for strict sorting, that is, returns False if equal elements are found.",
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "recall": 1,
+      "complete": true,
+      "allSupported": true
+    },
+    {
+      "question": "Which direction do circular_shifts rotate for negative steps?",
+      "type": "symbol",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "circular_shifts",
+          "start": 3001,
+          "end": 3002,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "rerank",
+      "hits": [
+        {
+          "symbol": "circular_shifts",
+          "path": "more_itertools/more.py",
+          "start": 2995,
+          "end": 3022
+        },
+        {
+          "symbol": "islice_extended",
+          "path": "more_itertools/more.py",
+          "start": 2492,
+          "end": 2517
+        },
+        {
+          "symbol": "numeric_range",
+          "path": "more_itertools/more.py",
+          "start": 2103,
+          "end": 2156
+        },
+        {
+          "symbol": "_islice_helper",
+          "path": "more_itertools/more.py",
+          "start": 2538,
+          "end": 2631
+        },
+        {
+          "symbol": "windowed",
+          "path": "more_itertools/more.py",
+          "start": 870,
+          "end": 925
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "circular_shifts",
+          "start": 3001,
+          "end": 3002,
+          "text": "Set steps to the number of places to rotate to the left (or to the right if negative).  Defaults to 1.",
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "recall": 1,
+      "complete": true,
+      "allSupported": true
+    },
+    {
+      "question": "What happens in grouper if incomplete is set to ignore?",
+      "type": "symbol",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "grouper",
+          "start": 391,
+          "end": 391,
+          "path": "more_itertools/recipes.py"
+        }
+      ],
+      "mode": "rerank",
+      "hits": [
+        {
+          "symbol": "grouper",
+          "path": "more_itertools/recipes.py",
+          "start": 376,
+          "end": 413
+        },
+        {
+          "symbol": "chunked",
+          "path": "more_itertools/more.py",
+          "start": 162,
+          "end": 194
+        },
+        {
+          "symbol": "_batched",
+          "path": "more_itertools/recipes.py",
+          "start": 940,
+          "end": 957
+        },
+        {
+          "symbol": "one",
+          "path": "more_itertools/more.py",
+          "start": 513,
+          "end": 577
+        },
+        {
+          "symbol": "zip_equal",
+          "path": "more_itertools/more.py",
+          "start": 1723,
+          "end": 1751
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "grouper",
+          "start": 382,
+          "end": 383,
+          "text": "The keyword arguments incomplete and fillvalue control what happens for iterables whose length is not a multiple of n.",
+          "path": "more_itertools/recipes.py"
+        }
+      ],
+      "recall": 1,
+      "complete": false,
+      "allSupported": false
+    },
+    {
+      "question": "Why can map_reduce need significant storage before producing a summary?",
+      "type": "symbol",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "map_reduce",
+          "start": 3134,
+          "end": 3135,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "rerank",
+      "hits": [
+        {
+          "symbol": "map_reduce",
+          "path": "more_itertools/more.py",
+          "start": 3091,
+          "end": 3155
+        },
+        {
+          "symbol": "distribute",
+          "path": "more_itertools/more.py",
+          "start": 1658,
+          "end": 1692
+        },
+        {
+          "symbol": "always_reversible",
+          "path": "more_itertools/more.py",
+          "start": 2634,
+          "end": 2649
+        },
+        {
+          "symbol": "windowed_complete",
+          "path": "more_itertools/more.py",
+          "start": 3966,
+          "end": 4003
+        },
+        {
+          "symbol": "unzip",
+          "path": "more_itertools/more.py",
+          "start": 1866,
+          "end": 1912
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "map_reduce",
+          "start": 3134,
+          "end": 3135,
+          "text": "Note that all items in the iterable are gathered into a list before the summarization step, which may require significant storage.",
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "recall": 1,
+      "complete": true,
+      "allSupported": true
+    },
+    {
+      "question": "How do iequals and all_equal differ in what they compare?",
+      "type": "symbol",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "iequals",
+          "start": 3525,
+          "end": 3526,
+          "path": "more_itertools/more.py"
+        },
+        {
+          "symbol": "all_equal",
+          "start": 205,
+          "end": 205,
+          "path": "more_itertools/recipes.py"
+        }
+      ],
+      "mode": "rerank",
+      "hits": [
+        {
+          "symbol": "iequals",
+          "path": "more_itertools/more.py",
+          "start": 3524,
+          "end": 3541
+        },
+        {
+          "symbol": "all_equal",
+          "path": "more_itertools/recipes.py",
+          "start": 203,
+          "end": 226
+        },
+        {
+          "symbol": "zip_equal",
+          "path": "more_itertools/more.py",
+          "start": 1723,
+          "end": 1751
+        },
+        {
+          "symbol": "all_unique",
+          "path": "more_itertools/more.py",
+          "start": 4006,
+          "end": 4038
+        },
+        {
+          "symbol": "is_sorted",
+          "path": "more_itertools/more.py",
+          "start": 3804,
+          "end": 3832
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "iequals",
+          "start": 3528,
+          "end": 3529,
+          "text": "The function is useful for comparing iterables of different data types or iterables that do not support equality checks.",
+          "path": "more_itertools/more.py"
+        },
+        {
+          "symbol": "all_equal",
+          "start": 205,
+          "end": 205,
+          "text": "Returns True if all the elements are equal to each other.",
+          "path": "more_itertools/recipes.py"
+        }
+      ],
+      "recall": 1,
+      "complete": false,
+      "allSupported": false
+    },
+    {
+      "question": "How can I insert a filler element after every n original items?",
+      "type": "behavior",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "intersperse",
+          "start": 812,
+          "end": 813,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "rerank",
+      "hits": [
+        {
+          "symbol": "intersperse",
+          "path": "more_itertools/more.py",
+          "start": 811,
+          "end": 834
+        },
+        {
+          "symbol": "filter_map",
+          "path": "more_itertools/more.py",
+          "start": 4866,
+          "end": 4877
+        },
+        {
+          "symbol": "doublestarmap",
+          "path": "more_itertools/more.py",
+          "start": 4965,
+          "end": 4980
+        },
+        {
+          "symbol": "repeat_last",
+          "path": "more_itertools/more.py",
+          "start": 1639,
+          "end": 1655
+        },
+        {
+          "symbol": "partial_product",
+          "path": "more_itertools/more.py",
+          "start": 4771,
+          "end": 4793
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "intersperse",
+          "start": 812,
+          "end": 813,
+          "text": "Intersperse filler element e among the items in iterable, leaving n items between each filler element.",
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "recall": 1,
+      "complete": true,
+      "allSupported": true
+    },
+    {
+      "question": "Which helper generates every possible subset of my input?",
+      "type": "behavior",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "powerset",
+          "start": 463,
+          "end": 463,
+          "path": "more_itertools/recipes.py"
+        }
+      ],
+      "mode": "rerank",
+      "hits": [
+        {
+          "symbol": "powerset",
+          "path": "more_itertools/recipes.py",
+          "start": 462,
+          "end": 480
+        },
+        {
+          "symbol": "powerset_of_sets",
+          "path": "more_itertools/more.py",
+          "start": 4880,
+          "end": 4893
+        },
+        {
+          "symbol": "partial_product",
+          "path": "more_itertools/more.py",
+          "start": 4771,
+          "end": 4793
+        },
+        {
+          "symbol": "partitions",
+          "path": "more_itertools/more.py",
+          "start": 3262,
+          "end": 3279
+        },
+        {
+          "symbol": "set_partitions",
+          "path": "more_itertools/more.py",
+          "start": 3282,
+          "end": 3360
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "powerset",
+          "start": 463,
+          "end": 463,
+          "text": "Yields all possible subsets of the iterable.",
+          "path": "more_itertools/recipes.py"
+        }
+      ],
+      "recall": 1,
+      "complete": true,
+      "allSupported": true
+    },
+    {
+      "question": "How do I yield the indexes of items satisfying a predicate?",
+      "type": "behavior",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "locate",
+          "start": 2374,
+          "end": 2375,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "rerank",
+      "hits": [
+        {
+          "symbol": "exactly_n",
+          "path": "more_itertools/more.py",
+          "start": 2977,
+          "end": 2992
+        },
+        {
+          "symbol": "adjacent",
+          "path": "more_itertools/more.py",
+          "start": 2019,
+          "end": 2055
+        },
+        {
+          "symbol": "locate",
+          "path": "more_itertools/more.py",
+          "start": 2373,
+          "end": 2418
+        },
+        {
+          "symbol": "quantify",
+          "path": "more_itertools/recipes.py",
+          "start": 229,
+          "end": 236
+        },
+        {
+          "symbol": "rlocate",
+          "path": "more_itertools/more.py",
+          "start": 3158,
+          "end": 3198
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "adjacent",
+          "start": 2020,
+          "end": 2022,
+          "text": "Return an iterable over (bool, item) tuples where the item is drawn from iterable and the bool indicates whether that item satisfies the predicate or is adjacent to an item that does.",
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "recall": 1,
+      "complete": false,
+      "allSupported": false
+    },
+    {
+      "question": "How can I repeat each element a fixed number of times before moving on?",
+      "type": "behavior",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "repeat_each",
+          "start": 1631,
+          "end": 1631,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "rerank",
+      "hits": [
+        {
+          "symbol": "repeat_each",
+          "path": "more_itertools/more.py",
+          "start": 1630,
+          "end": 1636
+        },
+        {
+          "symbol": "count_cycle",
+          "path": "more_itertools/more.py",
+          "start": 2320,
+          "end": 2333
+        },
+        {
+          "symbol": "time_limited",
+          "path": "more_itertools/more.py",
+          "start": 3363,
+          "end": 3389
+        },
+        {
+          "symbol": "ncycles",
+          "path": "more_itertools/recipes.py",
+          "start": 256,
+          "end": 263
+        },
+        {
+          "symbol": "intersperse",
+          "path": "more_itertools/more.py",
+          "start": 811,
+          "end": 834
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "repeat_each",
+          "start": 1631,
+          "end": 1631,
+          "text": "Repeat each element in iterable n times.",
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "recall": 1,
+      "complete": true,
+      "allSupported": true
+    },
+    {
+      "question": "How can I keep the delimiting items when splitting wherever a predicate matches?",
+      "type": "behavior",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "split_at",
+          "start": 1394,
+          "end": 1395,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "rerank",
+      "hits": [
+        {
+          "symbol": "split_at",
+          "path": "more_itertools/more.py",
+          "start": 1378,
+          "end": 1419
+        },
+        {
+          "symbol": "countable",
+          "path": "more_itertools/more.py",
+          "start": 4345,
+          "end": 4362
+        },
+        {
+          "symbol": "exactly_n",
+          "path": "more_itertools/more.py",
+          "start": 2977,
+          "end": 2992
+        },
+        {
+          "symbol": "adjacent",
+          "path": "more_itertools/more.py",
+          "start": 2019,
+          "end": 2055
+        },
+        {
+          "symbol": "quantify",
+          "path": "more_itertools/recipes.py",
+          "start": 229,
+          "end": 236
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "split_at",
+          "start": 1394,
+          "end": 1395,
+          "text": "By default, the delimiting items are not included in the output. To include them, set keep_separator to True.",
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "recall": 1,
+      "complete": true,
+      "allSupported": true
+    },
+    {
+      "question": "What does the sliding window helper with a fillvalue do when the window exceeds the length of the input?",
+      "type": "behavior",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "windowed",
+          "start": 877,
+          "end": 878,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "rerank",
+      "hits": [
+        {
+          "symbol": "sliding_window",
+          "path": "more_itertools/recipes.py",
+          "start": 829,
+          "end": 851
+        },
+        {
+          "symbol": "windowed",
+          "path": "more_itertools/more.py",
+          "start": 870,
+          "end": 925
+        },
+        {
+          "symbol": "grouper",
+          "path": "more_itertools/recipes.py",
+          "start": 376,
+          "end": 413
+        },
+        {
+          "symbol": "unique_in_window",
+          "path": "more_itertools/more.py",
+          "start": 4483,
+          "end": 4519
+        },
+        {
+          "symbol": "convolve",
+          "path": "more_itertools/recipes.py",
+          "start": 741,
+          "end": 760
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "sliding_window",
+          "start": 830,
+          "end": 830,
+          "text": "Return a sliding window of width n over iterable.",
+          "path": "more_itertools/recipes.py"
+        }
+      ],
+      "recall": 1,
+      "complete": false,
+      "allSupported": false
+    },
+    {
+      "question": "Which extended slicing helper supports a negative start, stop and step?",
+      "type": "behavior",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "islice_extended",
+          "start": 2493,
+          "end": 2494,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "rerank",
+      "hits": [
+        {
+          "symbol": "islice_extended",
+          "path": "more_itertools/more.py",
+          "start": 2492,
+          "end": 2517
+        },
+        {
+          "symbol": "numeric_range",
+          "path": "more_itertools/more.py",
+          "start": 2103,
+          "end": 2156
+        },
+        {
+          "symbol": "SequenceView",
+          "path": "more_itertools/more.py",
+          "start": 2742,
+          "end": 2771
+        },
+        {
+          "symbol": "iter_index",
+          "path": "more_itertools/recipes.py",
+          "start": 879,
+          "end": 919
+        },
+        {
+          "symbol": "circular_shifts",
+          "path": "more_itertools/more.py",
+          "start": 2995,
+          "end": 3022
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "islice_extended",
+          "start": 2493,
+          "end": 2494,
+          "text": "An extension of itertools.islice that supports negative values for stop, start, and step.",
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "recall": 1,
+      "complete": true,
+      "allSupported": true
+    },
+    {
+      "question": "Which utility returns the nth item, falling back to the last available item?",
+      "type": "behavior",
+      "split": "fresh",
+      "gold": [
+        {
+          "symbol": "nth_or_last",
+          "start": 254,
+          "end": 255,
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "mode": "rerank",
+      "hits": [
+        {
+          "symbol": "nth",
+          "path": "more_itertools/recipes.py",
+          "start": 190,
+          "end": 200
+        },
+        {
+          "symbol": "last",
+          "path": "more_itertools/more.py",
+          "start": 224,
+          "end": 250
+        },
+        {
+          "symbol": "nth_or_last",
+          "path": "more_itertools/more.py",
+          "start": 253,
+          "end": 267
+        },
+        {
+          "symbol": "repeat_last",
+          "path": "more_itertools/more.py",
+          "start": 1639,
+          "end": 1655
+        },
+        {
+          "symbol": "nth_combination",
+          "path": "more_itertools/recipes.py",
+          "start": 684,
+          "end": 723
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "nth",
+          "start": 191,
+          "end": 191,
+          "text": "Returns the nth item or a default value.",
+          "path": "more_itertools/recipes.py"
+        }
+      ],
+      "recall": 1,
+      "complete": false,
+      "allSupported": false
+    },
+    {
+      "question": "What production memory budget does our team allocate to bucket caches?",
+      "type": "absent",
+      "split": "fresh",
+      "gold": [],
+      "mode": "rerank",
+      "hits": [
+        {
+          "symbol": "bucket",
+          "path": "more_itertools/more.py",
+          "start": 988,
+          "end": 1023
+        },
+        {
+          "symbol": "bucket._get_values",
+          "path": "more_itertools/more.py",
+          "start": 1043,
+          "end": 1067
+        },
+        {
+          "symbol": "ichunked",
+          "path": "more_itertools/more.py",
+          "start": 3488,
+          "end": 3521
+        },
+        {
+          "symbol": "bucket.__contains__",
+          "path": "more_itertools/more.py",
+          "start": 1030,
+          "end": 1041
+        },
+        {
+          "symbol": "bucket.__iter__",
+          "path": "more_itertools/more.py",
+          "start": 1069,
+          "end": 1075
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "bucket",
+          "start": 1004,
+          "end": 1005,
+          "text": "The original iterable will be advanced and its items will be cached until they are used by the child iterables. This may require significant storage.",
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "recall": null,
+      "complete": false,
+      "allSupported": false
+    },
+    {
+      "question": "Which release engineer approved the new sorting behavior?",
+      "type": "absent",
+      "split": "fresh",
+      "gold": [],
+      "mode": "rerank",
+      "hits": [
+        {
+          "symbol": "interleave",
+          "path": "more_itertools/more.py",
+          "start": 1127,
+          "end": 1138
+        },
+        {
+          "symbol": "sort_together",
+          "path": "more_itertools/more.py",
+          "start": 1793,
+          "end": 1863
+        },
+        {
+          "symbol": "interleave_longest",
+          "path": "more_itertools/more.py",
+          "start": 1141,
+          "end": 1154
+        },
+        {
+          "symbol": "unique",
+          "path": "more_itertools/recipes.py",
+          "start": 543,
+          "end": 559
+        },
+        {
+          "symbol": "is_sorted",
+          "path": "more_itertools/more.py",
+          "start": 3804,
+          "end": 3832
+        }
+      ],
+      "answers": [],
+      "recall": null,
+      "complete": false,
+      "allSupported": true
+    },
+    {
+      "question": "How many downloads did the Python package receive last month?",
+      "type": "absent",
+      "split": "fresh",
+      "gold": [],
+      "mode": "rerank",
+      "hits": [
+        {
+          "symbol": "last",
+          "path": "more_itertools/more.py",
+          "start": 224,
+          "end": 250
+        },
+        {
+          "symbol": "_batched",
+          "path": "more_itertools/recipes.py",
+          "start": 940,
+          "end": 957
+        },
+        {
+          "symbol": "quantify",
+          "path": "more_itertools/recipes.py",
+          "start": 229,
+          "end": 236
+        },
+        {
+          "symbol": "repeat_last",
+          "path": "more_itertools/more.py",
+          "start": 1639,
+          "end": 1655
+        },
+        {
+          "symbol": "nth_or_last",
+          "path": "more_itertools/more.py",
+          "start": 253,
+          "end": 267
+        }
+      ],
+      "answers": [
+        {
+          "symbol": "last",
+          "start": 225,
+          "end": 226,
+          "text": "Return the last item of iterable, or default if iterable is empty.",
+          "path": "more_itertools/more.py"
+        }
+      ],
+      "recall": null,
+      "complete": false,
+      "allSupported": false
+    },
+    {
+      "question": "What latency guarantee do paying customers get for subset generation?",
+      "type": "absent",
+      "split": "fresh",
+      "gold": [],
+      "mode": "rerank",
+      "hits": [
+        {
+          "symbol": "powerset_of_sets",
+          "path": "more_itertools/more.py",
+          "start": 4880,
+          "end": 4893
+        },
+        {
+          "symbol": "powerset",
+          "path": "more_itertools/recipes.py",
+          "start": 462,
+          "end": 480
+        },
+        {
+          "symbol": "partial_product",
+          "path": "more_itertools/more.py",
+          "start": 4771,
+          "end": 4793
+        },
+        {
+          "symbol": "numeric_range._get_by_index",
+          "path": "more_itertools/more.py",
+          "start": 2312,
+          "end": 2317
+        },
+        {
+          "symbol": "numeric_range.__eq__",
+          "path": "more_itertools/more.py",
+          "start": 2200,
+          "end": 2213
+        }
+      ],
+      "answers": [],
+      "recall": null,
+      "complete": false,
+      "allSupported": true
     }
-  ]
+  ],
+  "transitions": {
+    "bm25": {
+      "dev": {
+        "gained": 0,
+        "lost": 0,
+        "retained": 6,
+        "stillMissed": 2,
+        "absentBefore": 2,
+        "absentAfter": 2,
+        "absentTotal": 2
+      },
+      "test": {
+        "gained": 6,
+        "lost": 0,
+        "retained": 10,
+        "stillMissed": 0,
+        "absentBefore": 4,
+        "absentAfter": 4,
+        "absentTotal": 4
+      },
+      "fresh": {
+        "gained": 5,
+        "lost": 0,
+        "retained": 7,
+        "stillMissed": 6,
+        "absentBefore": 3,
+        "absentAfter": 3,
+        "absentTotal": 4
+      }
+    },
+    "vector": {
+      "dev": {
+        "gained": 0,
+        "lost": 0,
+        "retained": 4,
+        "stillMissed": 4,
+        "absentBefore": 2,
+        "absentAfter": 2,
+        "absentTotal": 2
+      },
+      "test": {
+        "gained": 3,
+        "lost": 0,
+        "retained": 7,
+        "stillMissed": 6,
+        "absentBefore": 4,
+        "absentAfter": 4,
+        "absentTotal": 4
+      },
+      "fresh": {
+        "gained": 3,
+        "lost": 0,
+        "retained": 6,
+        "stillMissed": 9,
+        "absentBefore": 3,
+        "absentAfter": 3,
+        "absentTotal": 4
+      }
+    },
+    "hybrid": {
+      "dev": {
+        "gained": 0,
+        "lost": 0,
+        "retained": 6,
+        "stillMissed": 2,
+        "absentBefore": 2,
+        "absentAfter": 2,
+        "absentTotal": 2
+      },
+      "test": {
+        "gained": 4,
+        "lost": 0,
+        "retained": 10,
+        "stillMissed": 2,
+        "absentBefore": 4,
+        "absentAfter": 4,
+        "absentTotal": 4
+      },
+      "fresh": {
+        "gained": 4,
+        "lost": 0,
+        "retained": 7,
+        "stillMissed": 7,
+        "absentBefore": 2,
+        "absentAfter": 2,
+        "absentTotal": 4
+      }
+    },
+    "rerank": {
+      "dev": {
+        "gained": 0,
+        "lost": 0,
+        "retained": 6,
+        "stillMissed": 2,
+        "absentBefore": 2,
+        "absentAfter": 2,
+        "absentTotal": 2
+      },
+      "test": {
+        "gained": 5,
+        "lost": 0,
+        "retained": 8,
+        "stillMissed": 3,
+        "absentBefore": 4,
+        "absentAfter": 4,
+        "absentTotal": 4
+      },
+      "fresh": {
+        "gained": 5,
+        "lost": 0,
+        "retained": 7,
+        "stillMissed": 6,
+        "absentBefore": 2,
+        "absentAfter": 2,
+        "absentTotal": 4
+      }
+    }
+  }
 }
