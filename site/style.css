@@ -1,0 +1,390 @@
+:root {
+  --ink: #122a29;
+  --paper: #f6f8f6;
+  --line: #c8d5cf;
+  --deep: #123f39;
+  --green: #c4f49b;
+  --muted: #425e56;
+  font:
+    100%/1.5 "Inter",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  scroll-behavior: smooth;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+.shell {
+  width: min(1136px, 92%);
+  margin: auto;
+}
+header {
+  border-bottom: 1px solid var(--line);
+}
+.mast,
+.foot,
+.foot div,
+nav,
+.answerhead,
+.filters {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.mast {
+  min-height: 65px;
+}
+.brand {
+  font-weight: 750;
+  letter-spacing: -0.035em;
+}
+.brand span {
+  color: var(--muted);
+  font-weight: 450;
+}
+a {
+  color: var(--deep);
+  text-underline-offset: 3px;
+}
+.brand,
+nav a {
+  text-decoration: none;
+}
+nav a:hover,
+.brand:hover {
+  text-decoration: underline;
+}
+.intro {
+  padding: clamp(36px, 5vw, 70px) 0 30px;
+}
+.kicker,
+.examples span,
+caption,
+th,
+.answerhead span,
+.symbol {
+  font:
+    600 0.81rem/1.5 ui-monospace,
+    "IBM Plex Mono",
+    monospace;
+}
+.kicker {
+  color: #396357;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+h1,
+.report > h2 {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-weight: 400;
+}
+h1 {
+  font-size: clamp(3.3rem, 7vw, 6rem);
+  letter-spacing: -0.06em;
+  line-height: 1.1;
+  margin: 8px 0 14px;
+}
+.intro p,
+.lede {
+  font-size: 1.12rem;
+  max-width: 680px;
+  color: var(--muted);
+}
+.desk {
+  display: grid;
+  grid-template-columns: minmax(260px, 0.83fr) minmax(0, 1.17fr);
+  border: 1px solid var(--deep);
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fff;
+}
+.controls,
+.answer {
+  padding: clamp(20px, 3vw, 38px);
+}
+.controls {
+  background: var(--deep);
+  color: #f6faf4;
+}
+.desk h2 {
+  font-size: 1.2rem;
+  letter-spacing: -0.035em;
+}
+.controls form {
+  display: grid;
+  gap: 6px;
+  margin-top: 22px;
+}
+label,
+.examples span {
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+textarea,
+select,
+button {
+  font: inherit;
+}
+textarea,
+select {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #869e91;
+  background: #fff;
+  color: var(--ink);
+}
+textarea {
+  resize: vertical;
+  min-height: 72px;
+  max-width: 100%;
+}
+.controls label:not(:first-child) {
+  margin-top: 8px;
+}
+button {
+  cursor: pointer;
+}
+.controls form button {
+  font-weight: 700;
+  background: var(--green);
+  color: var(--ink);
+  border: 0;
+  padding: 11px;
+  border-radius: 5px;
+  margin-top: 9px;
+}
+button:disabled {
+  opacity: 0.65;
+}
+.examples {
+  margin-top: 20px;
+  display: flex;
+  gap: 5px 14px;
+  align-items: baseline;
+  flex-wrap: wrap;
+}
+.examples span {
+  color: #b7d4c8;
+}
+.examples button {
+  background: none;
+  border: 0;
+  padding: 0;
+  color: white;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-size: 0.85rem;
+}
+.answerhead {
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--line);
+}
+.answerhead span,
+.note {
+  color: var(--muted);
+}
+#answer {
+  padding: 23px 0;
+}
+.symbol {
+  display: block;
+  color: #326554;
+  overflow-wrap: anywhere;
+}
+.excerpt {
+  font:
+    1.35rem/1.5 Georgia,
+    serif;
+  margin: 9px 0;
+}
+.citation {
+  font:
+    500 0.85rem/1.5 ui-monospace,
+    monospace;
+  overflow-wrap: anywhere;
+}
+.result + .result {
+  margin-top: 20px;
+}
+details {
+  border-top: 1px solid var(--line);
+  padding: 12px 0;
+}
+summary {
+  cursor: pointer;
+  font-weight: 650;
+}
+details details {
+  margin-top: 8px;
+}
+.rank {
+  margin: 13px 0;
+}
+pre {
+  font:
+    0.84rem/1.48 ui-monospace,
+    monospace;
+  background: #eef3ee;
+  border-radius: 6px;
+  padding: 12px;
+  overflow: auto;
+  max-height: 320px;
+}
+section[id] {
+  scroll-margin-top: 20px;
+}
+.report {
+  margin: 60px 0;
+}
+.report > h2 {
+  font-size: clamp(2.2rem, 4.5vw, 3.5rem);
+  letter-spacing: -0.055em;
+  margin: 6px 0;
+}
+.tablewrap {
+  overflow: auto;
+  margin-top: 22px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: right;
+}
+caption {
+  text-align: left;
+  padding: 8px 0;
+  color: var(--muted);
+}
+td,
+th {
+  padding: 12px 10px;
+  border-bottom: 1px solid var(--line);
+  white-space: nowrap;
+}
+td:first-child,
+th:first-child {
+  text-align: left;
+}
+th {
+  background: #eaf0eb;
+}
+tbody tr:first-child {
+  background: #eff8ea;
+}
+.note,
+.methods p {
+  font-size: 0.94rem;
+  margin: 12px 0;
+}
+.methods {
+  margin-top: 20px;
+}
+.filters {
+  justify-content: flex-start;
+  margin: 20px 0;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.filters label {
+  display: grid;
+  gap: 4px;
+}
+.case summary {
+  font-weight: 500;
+}
+.verdict {
+  font:
+    600 0.76rem ui-monospace,
+    monospace;
+  margin-right: 10px;
+  color: #366248;
+}
+.miss {
+  color: #994a2b;
+}
+.case p {
+  margin: 8px 0;
+}
+.case a {
+  margin-right: 10px;
+}
+footer {
+  border-top: 1px solid var(--line);
+  padding: 25px 0;
+  color: var(--muted);
+}
+:focus-visible {
+  outline: 3px solid #b15f24;
+  outline-offset: 3px;
+}
+@media (max-width: 720px) {
+  .desk {
+    grid-template-columns: 1fr;
+  }
+  .intro {
+    padding-top: 32px;
+  }
+  .report {
+    margin: 40px 0;
+  }
+  nav,
+  .foot div {
+    gap: 12px;
+  }
+  nav {
+    font-size: 0.88rem;
+  }
+  .mast,
+  .foot {
+    flex-wrap: wrap;
+    gap: 5px;
+    padding: 12px 0;
+  }
+  .filters label {
+    flex: 1;
+  }
+  .filters select {
+    max-width: 100%;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    scroll-behavior: auto;
+  }
+}
+.journal {
+  max-width: 790px;
+  padding: 40px 0 80px;
+}
+.journal h1 {
+  font-size: clamp(3rem, 6vw, 5rem);
+}
+.journal h2 {
+  font:
+    400 2.05rem/1.2 Georgia,
+    serif;
+  letter-spacing: -0.035em;
+  margin: 38px 0 14px;
+  border-top: 1px solid var(--line);
+  padding-top: 20px;
+}
+.journal p {
+  margin: 14px 0;
+}
+.journal p code {
+  overflow-wrap: anywhere;
+}

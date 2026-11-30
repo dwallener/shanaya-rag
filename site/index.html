@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#122a29" />
+    <title>Shanaya · Code retrieval lab</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script type="module" src="./app.mjs"></script>
+  </head>
+  <body>
+    <header>
+      <div class="shell mast">
+        <a class="brand" href="#top">Medvedgrad <span>/ Shanaya</span></a>
+        <nav aria-label="Main">
+          <a href="#bench">Benchmark</a><a href="#cases">Casebook</a
+          ><a href="./diary.html">Diary</a
+          ><a href="https://github.com/dwallener/shanaya-rag">GitHub</a>
+        </nav>
+      </div>
+    </header>
+    <main id="top" class="shell">
+      <section class="intro">
+        <div class="kicker">Applied retrieval / Python</div>
+        <h1>Code retrieval lab</h1>
+        <p>
+          Ask a question about <b>more-itertools</b>, follow the answer to its
+          source, and compare four ways to find the evidence.
+        </p>
+      </section>
+      <section class="desk" aria-labelledby="ask">
+        <div class="controls">
+          <h2 id="ask">Ask the codebase</h2>
+          <form id="query">
+            <label for="q">Maintainer question</label
+            ><textarea required maxlength="600" rows="3" id="q">
+What happens to strings inside collapse?</textarea
+            ><label for="mode">Retrieval method</label
+            ><select id="mode">
+              <option value="bm25">BM25</option>
+              <option value="vector">LSA vector</option>
+              <option value="hybrid">Hybrid</option>
+              <option value="rerank">Hybrid + reranker</option></select
+            ><button type="submit" id="submit" disabled>Find evidence</button>
+          </form>
+          <div class="examples">
+            <span>Try a question</span
+            ><button
+              data-q="Which helper yields batches limited by combined size?"
+            >
+              Batch size limits</button
+            ><button
+              data-q="Which database stores the billing history for each subscriber?"
+            >
+              Outside the repo
+            </button>
+          </div>
+        </div>
+        <div class="answer">
+          <div class="answerhead">
+            <h2>Source answer</h2>
+            <span id="timing"></span>
+          </div>
+          <div id="answer" aria-live="polite">Loading the pinned source…</div>
+          <details id="candidates">
+            <summary>Inspect retrieved code</summary>
+            <div id="ranks"></div>
+          </details>
+        </div>
+      </section>
+      <section class="report" id="bench">
+        <div class="kicker">Retrieval benchmark</div>
+        <h2>Finding the code was the easy part.</h2>
+        <p class="lede" id="finding">
+          Comparing retrieval and answer quality on the same labeled questions.
+        </p>
+        <div class="tablewrap">
+          <table>
+            <caption id="caption">
+              Held-out results
+            </caption>
+            <thead>
+              <tr>
+                <th>Method</th>
+                <th>Recall@5</th>
+                <th>Top 1</th>
+                <th>Supported answers</th>
+                <th>p95 time</th>
+              </tr>
+            </thead>
+            <tbody id="metrics"></tbody>
+          </table>
+        </div>
+        <p class="note">
+          Recall@5 measures the share of labeled symbols in the first five
+          results. A supported answer must cite every required passage. Warm
+          search times exclude loading the index.
+        </p>
+        <details class="methods">
+          <summary>Method, limits and failure analysis</summary>
+          <div id="methods"></div>
+        </details>
+      </section>
+      <section class="report" id="cases">
+        <div class="kicker">Evaluation casebook</div>
+        <h2>Read the misses.</h2>
+        <p class="lede">
+          Inspect each recorded answer alongside the evidence the question
+          requires.
+        </p>
+        <div class="filters">
+          <label>Retrieval method<select id="caseMode"></select></label
+          ><label
+            >Question set<select id="split">
+              <option value="test">Held-out</option>
+              <option value="dev">Development</option>
+            </select></label
+          ><label
+            >Question type<select id="type">
+              <option value="all">All questions</option>
+              <option value="symbol">Named symbol</option>
+              <option value="behavior">Behavior</option>
+              <option value="absent">Outside the repo</option>
+            </select></label
+          >
+        </div>
+        <div id="records"></div>
+      </section>
+    </main>
+    <footer>
+      <div class="shell foot">
+        <span>Medvedgrad / Shanaya</span>
+        <div>
+          <a href="./results.json">Raw results</a
+          ><a href="./UPSTREAM-LICENSE.txt">Corpus license</a
+          ><a href="https://github.com/dwallener/shanaya-rag#reproduce"
+            >Reproduce</a
+          >
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
