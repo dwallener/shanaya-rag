@@ -1,0 +1,23 @@
+split	type	question	evidence (symbol@first-last, all required)
+fresh	symbol	If take runs out before filling the requested count, what comes back?	take@104-105
+fresh	symbol	What does split_into do with trailing items when the requested sizes add up to less than the input length?	split_into@1547-1548
+fresh	symbol	How does bucket behave if I ask for a key that has no members and omit the validator?	bucket@1007-1010
+fresh	symbol	What happens to the callback's return value in side_effect?	side_effect@1287-1288
+fresh	symbol	What exception does sort_together raise if strict mode sees unequal lengths?	sort_together@1834-1836
+fresh	symbol	What causes is_sorted to reject neighboring equal items?	is_sorted@3814-3815
+fresh	symbol	Which direction do circular_shifts rotate for negative steps?	circular_shifts@3001-3002
+fresh	symbol	What happens in grouper if incomplete is set to ignore?	grouper@391-391
+fresh	symbol	Why can map_reduce need significant storage before producing a summary?	map_reduce@3134-3135
+fresh	symbol	How do iequals and all_equal differ in what they compare?	iequals@3525-3526,all_equal@205-205
+fresh	behavior	How can I insert a filler element after every n original items?	intersperse@812-813
+fresh	behavior	Which helper generates every possible subset of my input?	powerset@463-463
+fresh	behavior	How do I yield the indexes of items satisfying a predicate?	locate@2374-2375
+fresh	behavior	How can I repeat each element a fixed number of times before moving on?	repeat_each@1631-1631
+fresh	behavior	How can I keep the delimiting items when splitting wherever a predicate matches?	split_at@1394-1395
+fresh	behavior	What does the sliding window helper with a fillvalue do when the window exceeds the length of the input?	windowed@877-878
+fresh	behavior	Which extended slicing helper supports a negative start, stop and step?	islice_extended@2493-2494
+fresh	behavior	Which utility returns the nth item, falling back to the last available item?	nth_or_last@254-255
+fresh	absent	What production memory budget does our team allocate to bucket caches?	-
+fresh	absent	Which release engineer approved the new sorting behavior?	-
+fresh	absent	How many downloads did the Python package receive last month?	-
+fresh	absent	What latency guarantee do paying customers get for subset generation?	-
