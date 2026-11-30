@@ -1,3 +1,4 @@
+import { passageSelector } from "./passages.mjs";
 const stop = new Set(
   "a an and are as at be by can did do does for from how i if in into is it its of on or that the their them there these this to use using what when where which who will with would you your func meth class return returns iterable iterables function".split(
     " ",
@@ -56,6 +57,7 @@ function clean(s) {
 }
 export function createEngine(data) {
   const { docs, model } = data;
+  const selectEvidence = passageSelector(docs);
   const terms = docs.map(documentTokens).map(counts);
   const lengths = terms.map((c) => [...c.values()].reduce((a, b) => a + b, 0));
   const mean = lengths.reduce((a, b) => a + b, 0) / docs.length;
@@ -146,31 +148,29 @@ export function createEngine(data) {
         .sort((a, b) => b.score - a.score || a.i - b.i);
     }
     hits = hits.filter((h) => h.score > 0).slice(0, 5);
-    const answers = [];
-    for (const { i } of hits) {
-      if (answers.length && (!exact[i] || !answers.every((a) => exact[a.i])))
-        break;
-      const doc = docs[i],
-        passages = bestPassages(i);
-      if (!passages.length) break;
-      const selected = passages[0];
-      const coverage = selected.score - (selected.i === 0 ? 0.055 : 0);
-      if (
-        !exact[i] &&
-        (coverage < 0.24 || !words.some((w) => df.has(w) && idf(w) > 1.5))
-      )
-        break;
-      const p = doc.passages[selected.i];
-      answers.push({
+    // Keep v1.0's confidence gate on the leading retrieved symbol. This
+    // isolates passage selection in the paired experiment.
+    if (!hits.length) return { hits, answers: [] };
+    const first = hits[0].i;
+    const leading = bestPassages(first)[0];
+    if (!leading) return { hits, answers: [] };
+    const coverage = leading.score - (leading.i === 0 ? 0.055 : 0);
+    if (
+      !exact[first] &&
+      (coverage < 0.24 || !words.some((w) => df.has(w) && idf(w) > 1.5))
+    )
+      return { hits, answers: [] };
+    const selected = selectEvidence(question, hits);
+    return {
+      hits,
+      answers: selected.map(({ i, p }) => ({
         i,
-        symbol: doc.symbol,
+        symbol: docs[i].symbol,
         start: p.start,
         end: p.end,
         text: clean(p.text),
-      });
-      if (answers.length === 2) break;
-    }
-    return { hits, answers };
+      })),
+    };
   }
   return { search };
 }
