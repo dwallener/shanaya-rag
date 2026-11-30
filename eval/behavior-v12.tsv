@@ -1,0 +1,23 @@
+split	type	question	evidence (symbol@first-last, all required)
+behavior12	behavior	Can I count how many input values pass my predicate?	quantify@230-230
+behavior12	behavior	I need a flag beside every value telling me whether it or a nearby value passes the test. Which helper produces that pair?	adjacent@2020-2022
+behavior12	behavior	How do I trim matching values off the beginning and end of a sequence?	strip@2476-2477
+behavior12	behavior	How can I get the last n items as an iterator?	tail@133-133
+behavior12	behavior	How do I check that precisely n elements satisfy a condition?	exactly_n@2978-2979
+behavior12	behavior	How can I divide an input into two streams, one for values that fail my test and one for values that pass?	partition@436-438
+behavior12	behavior	Which tool advances an iterator by a specified number of steps without collecting the output?	consume@151-152
+behavior12	behavior	How do I return a fallback from a stream with zero items but reject a stream with two items?	only@3414-3417
+behavior12	behavior	What lets me repeatedly traverse a sequence and pair each item with the number of completed cycles?	count_cycle@2321-2323
+behavior12	behavior	How do I suppress items seen inside a recent lookback window?	unique_in_window@4484-4485
+behavior12	behavior	How can I wrap a stream so I can tell how many items have already been consumed?	countable@4346-4346
+behavior12	behavior	How can I get the combination at a specified sort position without enumerating all earlier combinations?	nth_combination@687-690
+behavior12	behavior	Which helper emits all contiguous non-empty slices of an input?	subslices@855-855
+behavior12	behavior	How do I find the longest shared prefix across several sequences?	longest_common_prefix@2422-2422
+behavior12	behavior	How can I determine whether an input contains no two equal elements?	all_unique@4008-4009
+behavior12	behavior	How can I obtain the items exclusive to each input and absent from the others?	unique_to_each@838-839
+behavior12	behavior	How do I form a random subsequence of length r from the original elements?	random_combination@652-652
+behavior12	behavior	Which splitter ends each group with the item that makes the predicate true?	split_after@1458-1459
+behavior12	absent	What retention period did our operations team choose for consumed item counts?	-
+behavior12	absent	How many events per second did our live stream handle during last night's benchmark?	-
+behavior12	absent	Which customer requested the ability to filter neighboring items?	-
+behavior12	absent	How many gigabytes did our deployment reserve for buffering input sequences?	-
