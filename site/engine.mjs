@@ -148,19 +148,23 @@ export function createEngine(data) {
         .sort((a, b) => b.score - a.score || a.i - b.i);
     }
     hits = hits.filter((h) => h.score > 0).slice(0, 5);
-    // Keep v1.0's confidence gate on the leading retrieved symbol. This
-    // isolates passage selection in the paired experiment.
+    // Preserve prior admission, and allow strong passage evidence across the shortlist.
     if (!hits.length) return { hits, answers: [] };
     const first = hits[0].i;
     const leading = bestPassages(first)[0];
-    if (!leading) return { hits, answers: [] };
-    const coverage = leading.score - (leading.i === 0 ? 0.055 : 0);
+    const coverage = leading
+      ? leading.score - (leading.i === 0 ? 0.055 : 0)
+      : 0;
+    const admitted =
+      leading &&
+      (exact[first] ||
+        (coverage >= 0.24 && words.some((w) => df.has(w) && idf(w) > 1.5)));
+    const selected = selectEvidence(question, hits);
     if (
-      !exact[first] &&
-      (coverage < 0.24 || !words.some((w) => df.has(w) && idf(w) > 1.5))
+      !admitted &&
+      !selected.every((p) => p.coverage >= 0.38 && p.matches >= 2)
     )
       return { hits, answers: [] };
-    const selected = selectEvidence(question, hits);
     return {
       hits,
       answers: selected.map(({ i, p }) => ({

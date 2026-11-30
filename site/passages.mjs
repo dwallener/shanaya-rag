@@ -15,6 +15,18 @@ function words(text) {
         " propagate ",
       )
       .replace(/\b(?:throw(?:n|ing)?|threw)\s+(?:them\s+)?away\b/g, " discard ")
+      .replace(/\b(?:indices|indexes)\b/g, "index")
+      .replace(/\bpred\b/g, "predicate")
+      .replace(
+        /\b(?:satisfying|satisfies|satisfy) (?:a |the )?predicate\b/g,
+        "predicate",
+      )
+      .replace(/\bfall(?:s|ing)? back to\b/g, "or")
+      .replace(/\b(?:keep|includes?|included)\b/g, "include")
+      .replace(
+        /\b(?:exceeds?|larger than|greater than|longer than)\b/g,
+        "larger",
+      )
       .replace(/\bsingle\b/g, "one")
       .replace(/\bwithout\b/g, "not")
       .replace(/\b([a-z]+?)ies\b/g, "$1y")
@@ -48,8 +60,6 @@ export function passageSelector(docs) {
   );
   const weight = (t) => Math.log(1 + (count + 1) / ((freq.get(t) || 0) + 1));
   return function select(question, hits) {
-    // Preserve the existing abstention gate. Improvements apply to evidence
-    // choice after the system decides that it can answer.
     const names = new Set(
       question.toLowerCase().match(/[a-z_]\w*(?:\.[a-z_]\w*)*/g) || [],
     );
@@ -78,22 +88,40 @@ export function passageSelector(docs) {
       query = new Set(terms),
       bigrams = pairs(terms);
     const total = [...query].reduce((s, t) => s + weight(t), 0) || 1;
+    // When a caller describes a helper and then asks about an edge case,
+    // give the condition its own coverage score.
+    const condition =
+      /^\s*what\b/i.test(stripped) && stripped.match(/\S.+?\bwhen\s+(.+)/i);
+    const focus = new Set(condition ? words(condition[1]) : []);
+    const focusTotal = [...focus].reduce((s, t) => s + weight(t), 0) || 1;
     const candidates = [];
     for (const hit of pool) {
       const { i } = hit;
       let best;
       for (const f of features[i]) {
         let shared = 0,
-          ordered = 0;
-        for (const t of query) if (f.bag.has(t)) shared += weight(t);
+          ordered = 0,
+          matches = 0;
+        for (const t of query) {
+          if (!f.bag.has(t)) continue;
+          shared += weight(t);
+          matches++;
+        }
         for (const b of bigrams) if (f.bigrams.has(b)) ordered++;
+        const coverage = shared / total;
+        const focusMatch = [...focus].reduce(
+          (s, t) => s + (f.bag.has(t) ? weight(t) : 0),
+          0,
+        );
         const score =
-          shared / total +
+          coverage +
+          (0.65 * focusMatch) / focusTotal +
           (0.32 * ordered) / Math.max(1, bigrams.size) +
           (f.intro ? 0.055 : 0) -
           (f.referral ? 0.34 : 0) +
           0.15 / (1 + hits.indexOf(hit));
-        if (!best || score > best.score) best = { i, p: f.p, score };
+        if (!best || score > best.score)
+          best = { i, p: f.p, score, coverage, matches };
       }
       if (best) candidates.push(best);
     }
